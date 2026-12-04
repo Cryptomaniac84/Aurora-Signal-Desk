@@ -1,45 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Fri 04 Dec 2026 04:24 AM AEDT",
- "fx_audusd": 0.6626,
+ "generated": "Fri 04 Dec 2026 08:14 PM AEDT",
+ "fx_audusd": 0.6577,
  "signals": [],
  "events": [
-  {
-   "key": "canadatakingtrumpsthreatofnewtariffsseriouslynegotiatorsaysr",
-   "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQTE1NTXA5SWczTWNnUTRfdGFkZ05zYWQ2bmtMTjlYTlQ4TUY5VHpsWk92blFacFFlN3hVQ0gwVXNnQTNlU2ROWFUycTNHbUJ5bjJnTHQ3R2ZyQUpKZmRIa2lDSmY4SDhmSmc1d19VMkFxeEw0ZXljRm5kd21teE1ZWG1OQlFDM1NwZDJ6QWRjOHc3WVZ1djN5Nm95TncwVHNHOEc2S2N4MDRrY1BsVndESnBvNHpiRzV0Zmc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "somerepublicanlawmakersskewertrumpsbeefimportsslamcanadatrad",
-   "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpteamrevsupmessagingtosellunpopulartariffsbloombergcom",
-   "title": "Trump Team Revs Up Messaging to Sell Unpopular Tariffs - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1tLWZ3NEt5TFFYT0NHYTd1NEtiTDJvN2Z3MnZMeXZZNGl5RnBwUTJpaEdLZUUzaVQ0RUVxTzBaVFVzYk9nTEVGMFlzVHF2Q2JkSWp4akdxRnZRX2FIMk9xYVNuaHB4TFBLMFJBS1k3NzViRGk0bWQxa05FNA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
   {
    "key": "trumpsexpiredtariffsfacelawsuitfor31billioninrefundsbloomber",
    "title": "Trump\u2019s Expired Tariffs Face Lawsuit for $31 Billion in Refunds - Bloomberg.com",
@@ -53,16 +17,113 @@
    "pts": 30
   },
   {
+   "key": "trumpsexpiredtariffsfacesuitfor31billioninrefunds1bloombergt",
+   "title": "Trump\u2019s Expired Tariffs Face Suit for $31 Billion in Refunds (1) - Bloomberg Tax",
+   "source": "Bloomberg Tax",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVXg5Q3NIRzN3c1MwWDNTRlY3T3dROE1PSEZwZjRyRjhOWnIyOGRINF9hc3dCSjNrODNlMl9VY3llRm55TjhINHZtRkVFajdBU1BjRkI5enpDSm10ZzcwTkotcl9oN1VqbE95TjFxaVJOMGRBQVhwRFpnVTVOZ3hGeDU4MUVSbWdsajJzaWVYUHpic1o4MkthR1dtb3ZZZ3BnaHBMQ0pOdkloakVNSFNEM2Zn?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
    "key": "majorcryptopoliticaldonorslendtrumpmedia450milliontohelprepa",
    "title": "Major crypto political donors lend Trump Media $450 million to help repay debt - CNBC",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf0gGOAUFVX3lxTE5uMm9vRmlwRThTdkpHWW1TblBfbUM2OFFGYlpvQmtmR2drNHZrSktjYmpzQVNKQ2xscDhBYWFjbWxDeXhlRllORld0ODd0S3lmMnBEUVh6U0t1SGZjX2hQdkF2ZVpCbTE5LXJScHFKUXNWTjVXcUJjUEhKWGFRODR2NWhJc1RfYXZ2dk1jRGc?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNUDFwTmlJNHJqOFlQV29EZkJfRE9CZHRfVm53RFNERjdva2J4cTFyeW5MdWMtQUVUeVNjUGExMFpiWXUxeDF4LXFVRUpaN1dyOU1NSjFNZkhhcnl4OXdSNFJKTnBUS0RtckJpX1h0UjFIaE03NDR4TGY5c3Ria2FjbEdYT0pqaVBf?oc=5",
    "themes": [
     "crypto"
    ],
    "trump": true,
    "trusted": true,
    "pts": 30
+  },
+  {
+   "key": "trumptariffsindonesianeedstostayalertforaseancompetitorsjaka",
+   "title": "Trump Tariffs: Indonesia Needs to Stay Alert for ASEAN Competitors - Jakarta Globe",
+   "source": "Jakarta Globe",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObU9hT182dVJhY2NINVhTSVl6ekZJM21fVGJfdk5pUWRLaTdvc1pDdFZOLVZFNWhBQ3AtYXlPSGcxSkpTalVqTmM5bG12VU5iR25yOUJPMGFHcDdWblY5ZmtOLVkzZFE5OWJBZ2ZXbi14MmFSQmJkVWdVVmV6cnlMdkxSNkxWWlJWSUNXSDAxeVdLS3dHbEJobmI2ZUZHTVU?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "importersseek31billioninrefundsoverexpiredtrumptariffspressi",
+   "title": "Importers seek $31 billion in refunds over expired Trump tariffs - PRESS Insider",
+   "source": "PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9Ed3R6VXctWUJoTExPNFI3WVRqUkRZMzhsMWhzU3lfdmZaUnJXQUViRVI4bklVblByUjBuUm5mZWgyX0ZNalI3eW55S3E3OERjS0NBd2FjbzhtT1F3d05FbVhIck8zbkNILXNpaTQxTllJU2twNFB0a2lJdklBdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "carneysaysautoindustrysbiggestissueistrumpstariffsnottheindu",
+   "title": "Carney says auto industry's biggest issue is Trump's tariffs, not the industrial carbon price - CBC",
+   "source": "CBC",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAycTJKQ0h4eVNrY0FTT01SSnZaZExjNk45UmJpTE9qVW9SUmtmZnRhaHdLVVprU0tMcFpmb1ZUZkh1THE5NWR2d0JIZjBGN3R0Y0pzZlFmdE1TZw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpunveilsnewtariffsoverexcessindustrialcapacityundeterred",
+   "title": "Trump unveils new tariffs over excess industrial capacity, undeterred by midterms defeat - \u671d\u65e5\u65b0\u805e",
+   "source": "\u671d\u65e5\u65b0\u805e",
+   "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFBnakJoZ1BlVVZqQTg3NTdGRGpYdzlvRHRGNnFkOXhVUl9Oa0Zadl9lcDc1TjBVSTI0RGNvN2JQVXhqU1ZlVG1SOW9FcmROaG9yLU1LbTFqSXJKRVRjQWc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
+   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRxaTROTkdRdkg1ZXl3WFdSMEtPQ2M3b0xZdTdtU0tUTUxFelBQTXNFTVp2dzVmLU1VSGZKWWxXZUNZd1pqcVdWT1F3LXJTa25qUDZ1aGFVdjYtcGgwYnVaUmEycTJzLU92OWNoWkhGTzBnU2J4aDExc20wU2NUUklWcDRSWmVhVk9IZ3poOVhLeFFKZ1pMMGxrUlZ1eFBfX0dtMk9ZZUV0aUhROVFrSnk2cVdUeDJX?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "uslngproducerseyebonanzaiftrumpandxicaneasetariffsenergynow",
+   "title": "US LNG Producers Eye Bonanza If Trump and Xi Can Ease Tariffs - EnergyNow",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVZYY21XOFZvYkJSZkxRckJGMGQ0VDNpZU1UekcwMTV2eWxPdVBVNUVDNFVZeF8wSHNnenFLeGZJbjJIZ2dnUlhfWjVndHlwYXB2TGV1SXhQdGRCOEhIYkU0M0Q4Sjl5UG5wMU9NNGpNZ3VmampPNlhrVElGTEo1UUUtZ1NLOW5rMjU0UEpoVkN0UXpkbFE?oc=5",
+   "themes": [
+    "energy",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "usimporterssuetrumpadministrationtorecovermorethanus30billio",
+   "title": "US importers sue Trump administration to recover more than US$30 billion in tariffs - \u8054\u5408\u65e9\u62a5",
+   "source": "\u8054\u5408\u65e9\u62a5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNGFXWm5OZnotR29Kc1M5ajJTWkl1SkhEWHE3RUF4TDI0dFJyR2ZCYVdBU2dXdmoyYWtIUDJnY25LU1NiUFRUZGJSN1JiSTVZODFNRnNQR2tjd2RYSG03Q3JiWFhaS0g3QV82OXh3TG92ak5UOHJqVklJWUo4Uzd2a2RYbmNsc2VhOFlaRVFHdFhjNzVzdUpscGZFQVctZ1lwVFdrT0MzaTFFckNSOS12TA?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   },
   {
    "key": "trumppromisediowaanewsteelplantvotersstillpunishedrepublican",
@@ -77,10 +138,10 @@
    "pts": 22
   },
   {
-   "key": "candemocratschallengetrumpstariffsonchinamodernghana",
-   "title": "Can Democrats challenge Trump\u2019s tariffs on China? - Modern Ghana",
-   "source": "Modern Ghana",
-   "link": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9wUDExOE03c3gwbkhCT3VEMWxTT3hqY3NZZ253N3lZWGp0aDVNSzVwT1dkS3cyZmVqTEFqbUVfMm1oS0pUcElEakZ4YWhKTzNoUXRWcFNDNTQ5bGxVakd1etIBXEFVX3lxTFBoVHl3OXhNSFp4TF9LME5oMWJxTi01WGFpS0hsbmJDdi1hZzRmbWo4RGlBN0R4WC0ydC12dVhoRkMwRGdlWGJHd192clI3TWw2Ni1RT0NGQU1xLVRv?oc=5",
+   "key": "adealtosoftentrumpstariffscouldcomesoonsayscarneysdiplomatin",
+   "title": "A deal to soften Trump\u2019s tariffs could come soon, says Carney\u2019s diplomat in Washington - Radio-Canada",
+   "source": "Radio-Canada",
+   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYWlPdnZfblNBYU9ER1kxQnoxRWx3QVhMSjJseFNsTXdVMTFXMy1iQ2t2SkliczlKbHhSZkwzUFViWnMtNmQ4X2ZpbmNRRkcyQXlqa0d6UlJ4MlFkSE84SEIwMWk0NC1MR1JIcnNETEh5eXc1TjNOSWpRdGdNVFlQdXRmVHNiWldFdU5fNFVpRmZId0VvRlN4N0pjaVZJdXplSTRrMGNJZ0EwU1NFQXVNTFM3YXk3bVBQbmFlSWg3dkNYOVVlMG9FYjg5SQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -89,10 +150,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsaystariffswillmakeusrespectedagainoppositiondemocratsv",
-   "title": "Trump Says Tariffs Will Make US \"Respected Again\"; Opposition Democrats Vow to Scrap Them - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9EelV1Y2htempCY2dkSVdKXzZjc1JVaVJCbjFUTFpYb2ZyWDdLOGEtVHNZTUR2VGJWT2VTUUV5R01zY1ZjQlh5OUM5Uk9CbDNKOGl0eElVZjZLWFpuTEthZ3RNajQzd0w4M0NseVdzWVF6eWl4alE?oc=5",
+   "key": "usbusinessesseek31bintariffrefundsinfreshchallengetotrumpadm",
+   "title": "US businesses seek $31B in tariff refunds in fresh challenge to Trump administration - A News",
+   "source": "A News",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQem03cFBvRlhmX3Y3ZWF2MmFUcS1qZlNySzhLT2E4SWNYOG1zYzcxWkZqQjh5eURXVEZUOWNPbEhUbExsMGNYYjVjWmlxdC03SGtlUkQybERZZWJDRVp2dU16WUc1OF9LelRmY1V4ZUhpNEFGa0VxQkNvYUdRTlk0a1ZsNXpvU2tISWRGd2J0Z1M4U3hlSTloVkZPYlJvN1FsTi1RSVYxNE1wVENlQUluZWhMYTByOFFMa1dIUzJ5eU10dlk?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -101,10 +162,10 @@
    "pts": 22
   },
   {
-   "key": "canadatakingtrumpsthreatofnewtariffsseriouslynegotiatorsayst",
-   "title": "Canada taking Trump's threat of new tariffs seriously, negotiator says - The Detroit News",
-   "source": "The Detroit News",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOek9ock91MHN4SXRBRy1Hb1lmaWlnQ3YwWENHTEVNVGgxeXJJb1U0MHJtSDhMU0tDYV9ZX0taUXBqRWoxb3kySVBsRzVucV9QdFFyN0lzZEdDcVdfUWc5emxFMEJzZmdYSkZ5MjR3dzJoZmRmU3MydEZRaDdrbklVdWgzZ0JhakVCc0FGUDFJaGtqajhlbGE0N0FORU05SmpjM3QtVUgyU3E2UTBUWDFENjhvYXJkSlJTWkNIQ2E5VlUtX25VLTRYLTNWelg5QWRMdndxalhrWQ?oc=5",
+   "key": "callsonicctoissuearrestwarrantsfortrumpandrubioovergazaandic",
+   "title": "Calls on ICC to Issue Arrest Warrants for Trump and Rubio Over Gaza and ICC Sanctions - Sydney Criminal Lawyers",
+   "source": "Sydney Criminal Lawyers",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNX2pzVnQzNUdyWHZhNGJYaG4wNm10U18tZmRoWEhuOUx3WWJYTGg1WFR0VS0yQXBqOTh4VGVhR2xzSHRya29TXzdHSVE5NUFXb3hBc1haV2tTY2EyVzNQME5McFJsdEJCTDBxckZFYmVpWFk2WC12V0tBNGlYa19BQlB0U1ZHMm92X216dEJxRHRHV1IxOU9FYllDRHNRSTdhNHkxa0pDSnpBZUlsd1g3MDZZai0tWTlPdTNiVHZQWXpIeDhsNHgtTHFsQnM?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -113,83 +174,10 @@
    "pts": 22
   },
   {
-   "key": "theworldbracesastrumpscanadatariffstandoffescalatesmcgeevere",
-   "title": "THE WORLD BRACES as Trump\u2019s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpslatenighttariffvictorylapmeetsthewindowstickeraveragen",
-   "title": "Trump's Late-Night Tariff Victory Lap Meets the Window Sticker: Average New Car Now $52,144 - Auto Spies",
-   "source": "Auto Spies",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1uUklCQVdjVmF2OF9FS0xjcDJScVNWZnU4TG54ZmdYM25wRUFtSFNlY3NuSTFMY0lYUGtacG40YTR6LS1GM1Z6TERGcEtaUlFtMExqS1BGOHZoUEZxQmV2SzhVcTV0Z0x0Sk5HcGxn?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "donaldtrumpsnewproposedtariffscouldmakekevinwarshsjobharderh",
-   "title": "Donald Trump's New Proposed Tariffs Could Make Kevin Warsh's Job Harder. Here's What That Could Mean for the S&P 500. - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPRWd1VXJCSmk5b1paVVRMRkVDMzVMUnpwQXczMUZRQkJ0aHA0NnBSQW5FZ3d5S2NZeV9CYkk5TDRpdWJjeGF1bG1yTnVtTTFqRVYxbDFpVlZZQVRlUmwzeTJOdzM4bXJJNDYwQkpoUjUyOGJHVzFIN1J2M05Nb3h5MkpCZXNQbnhKT3htdXZyaFZzUU1pamdleFdJQW9sZjUxYTVr?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptariffsmaycomplicatefedpolicyandpressurethesp500primexb",
-   "title": "Trump tariffs may complicate Fed policy and pressure the S&P 500 - PrimeXBT",
-   "source": "PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPVG1Qcm5yWm1nYVZyTmpNRUJnQS1fSkYwV3JhaWREMVVhemFzaTU4TF8zTjZoc2RjVF9zQW5vYUxjclpXdy1wODBXZVprMWNUYUZ3TVpEbnJnWVc0TXhRS0JTeURzaHM5RUx0cXpFVDhRaFdzN0lqUGVrTl9nTUJsVTF2VXR6Q1VwZllEU21UNHZia1ds?oc=5",
-   "themes": [
-    "rates",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsthreattodoublecanadianautotariffsto50fromjanuary1hasot",
-   "title": "Trump\u2019s Threat to Double Canadian Auto Tariffs to 50% From January 1 Has Ottawa Scrambling: \u2018We Have to T - Benzinga",
-   "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNOHlfV1RfcTg4OTNFeU00XzV5dXIxVzR3WnA1aTRWV0NzSmVsZWRtcFNmNzh5aWhKeDFFM3FVcm5uYW5idkJIVjZBem5wTU95Q2tNbnozSm1DbUlTYUNjWVFBX0FTemRPam1HTWl0MVlmRGFoR1NrMldHVHl1X1d1cG55dGU2aHZTU1BqdXBrVjRJQXRNOGRud3NpeHBTYUIzalc0R1UzR21ZZmE0Y1FneV9QamRxb2VGVk4xLVgwZnlFQlZ4S3ZHeENHdVl1Yy1oV01uTFhpUVozVU41TVNKblhWUXg0THJES2tyaEY0R0xnWXVIaTdJRmxSYVIyUW0zYldzM3ZKbkNvTkE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "canadasaysittakestrumps50autotariffthreatseriouslyastradetal",
-   "title": "Canada Says It Takes Trump's 50% Auto Tariff Threat Seriously as Trade Talks Resume - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBwWS1vV21xUFhIOUFSYTdBbG5seUc2SlVRc0lBVTJrUE5wTGdDbG8tYzBPaEd0TFpLNktrd21URnFWTzVQNVZMeEpDRWZaWHlKZS0zb2Y3RzdRWURHSmstaVNVY25UTGtyczdKcDlHaWgtMUZSTWc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpdeniesplanningtosackbadasspentagonchiefhegseththeweekly",
-   "title": "Trump denies planning to sack \u2018Bad Ass\u2019 Pentagon chief Hegseth - The Weekly Times",
-   "source": "The Weekly Times",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxOZEdjVmNDb1JYamE2eUlvV0ZFcUpJUXBGZGlVS0hTa3NzRVRRYmdMWWJxdlVzc2hCeUFsd09sZ1VBczhQU01IcF9EeGV5T2VtRXdNeTVaVXZ4NGNHeWxVaGJUZk41NkdVcDh3Qm80LVFtT25mN2d3NXNOTTREN0l2VmkxNlZwT1lmTXNySVZPaVZ0NW0wR3J2M25oUjVOTm5ZR3p6dnpRY3BOaWhwZml5T0kxREpJbHJEOVRlVkFBRlBhcTFpQXVnUHl0eHdlbkJjRU1HWDl6Um0tTHVyb1k5SXlxWkR6NXpxblQ1VkNR?oc=5",
+   "key": "couldcongressderailtrumpsplansforsteampoweredcatapultsbreaki",
+   "title": "Could Congress derail Trump\u2019s plans for steam-powered catapults? - Breaking Defense",
+   "source": "Breaking Defense",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMEJOMHE3cWRqbHpEakNRVXYtTDg4NzltMmRWYTJRRlZNSlhXUXptV2ZkdTNNMWlnQzNmbjgzNHE4T29iU1c5N2liUk5UT2ZoSEtYX2pVckNreDJJRWRZZFhxcjRfazVtWURVQm5YLTlCZlVjUVY5OXZPc3Y1ekVWdUJINmZsOXRiNHp1ejhBbGVfT1F1MEtiQmZ0VWFyRzF2?oc=5",
    "themes": [
     "defence"
    ],
@@ -198,34 +186,10 @@
    "pts": 22
   },
   {
-   "key": "trumpmediarevealstermsof450millioninbitcoinbackedloansfromco",
-   "title": "Trump Media Reveals Terms Of $450 Million In Bitcoin-Backed Loans From Coinbase And Blockchain.com - Forbes",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNbml4NTFvZzY5aF9TODJISWp0RkswdnBpSFFpbkFzR1IxWVdoRnhuVDREYTAtR2VmUXNHSnZsSFlYV0hMcGF6c29kdUJWNXJQeHozQVdWb3ZKM0w2SFFhdEw0VjY1RWNBbThXSVVCTkRndExHcGRJRHh2UHFVWTlQY3ZXYUZqRXpwVDVkUVNqRWFZMmRWTkRoTjFmSUVHY1ZZMFNlOHlNbDlNbkc3Tk9EY1hrcGtDcDNxVnc?oc=5",
-   "themes": [
-    "crypto"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "topayoffdebttrumpmediaturnstostaunchallycryptocompaniesthene",
-   "title": "To Pay Off Debt, Trump Media Turns to Staunch Ally: Crypto Companies - The New York Times",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPV1h3alFpemdLeDlZWWVZSUNwWUpXZ2ZpS3VYa21oejBBTU5ia295NU1tblptR2tCakpnY2pVeEVnNU9FUko0ZTl5NE5GZlA0WDBzWDZCdjZIaEczWFB3cHpMUEhIOWJFVDJzWU81MnZ6RkJGMV9CR2cwcFVCU2swNXJHbEVpUm9MSmNXY2hKd0E?oc=5",
-   "themes": [
-    "crypto"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpdeniesplanningtosackbadassdefensesecretaryhegsethfreema",
-   "title": "Trump denies planning to sack \u2018Bad Ass\u2019 defense secretary Hegseth - Free Malaysia Today",
-   "source": "Free Malaysia Today",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWHE1UjBuMXVFTDBMNHhpX3g3UmwwOVljdlB5WlFmVktkVGFLZ1Y2YlZ0U3Zhak1WcTZ1VkhVUGRnV3ZFOUJBc0RKNzNRSmdnU2wyUUVkRWd3YjVRTC0tSE9UdnNwcWw2b2JEdGhDc0YtX0YtZk84SkVXaXRQNzNNYVcxWUtuN2RZM1daZ2hORktsTWNDNFB3eEEwcFpESHUzWHRrbmVVYU1iTXpRaGJyTXVjSHVFV2oxa183Mk1PQ1c?oc=5",
+   "key": "trumpdeniesfalsereporthewantstoreplacehegsethasusdefensesecr",
+   "title": "Trump denies \u2018false\u2019 report he wants to replace Hegseth as US defense secretary | Trump administration - The Guardian",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOTTlDMUpDY3hITHV2ZmlwNHExX3FLaFBoMDhyblZxTHpqWThuSFhFeUs1eHg2UTdPUTRoNWVUOGd5MzdicWRxM1hWV1EzZDMzYzBBNkhzTDJVVi1lazJOeUpGZ1lxeTRudHZNZEVjU0h0RTl6V3BzQm43TkgzZURGV2x3X1pzMmQxNmhfZDJB?oc=5",
    "themes": [
     "defence"
    ],
@@ -234,98 +198,154 @@
    "pts": 22
   },
   {
-   "key": "sentomcottonnvidiahasspentmoreonlobbyingagainstchinaexportco",
-   "title": "Sen. Tom Cotton: Nvidia has spent more on lobbying against China export controls than on compliance - CNBC",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOX2Rvb1M0NXF4V295ZEpOOHZrYi0wejhSMUZ3MXB1NU1fQkpUdkJHNlBoa0xibzhCZlEtMm9XT052ZVcyTnpZWjNCbVRBZXdUVEJORlJNM0p1V25MdENGc3pfSnpwRzhndzZCNHkyWDVZNnh5MzdYVzBBQ1I5NmhPWHhZYURScHRYTGQ2VzRnaVBzY1ZEUWZ1UEN5WUhYcmdPZW10WFRNTHhoLUNpTWNMYVVhZW9QLUJpb1BPWlJDamFLbXRETm5XNXd3dkdJcmJnSFJFdlJPNA?oc=5",
+   "key": "trumphasnvidiaceojensenhuangsbackfornowthewashingtonpost",
+   "title": "Trump has Nvidia CEO Jensen Huang\u2019s back \u2014 for now - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
    "themes": [
     "semiconductors"
    ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpmediareceives450minloansfromcryptofirmstopaydowndebtupi",
+   "title": "Trump Media receives $450M in loans from crypto firms to pay down debt - upi",
+   "source": "upi",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQQlRnbzdGUU1kbjh5aGlTX0haWElQam9QWGRscHI2NFNBblFCV3pRY2ZBWlAwdS1hckZrYXo5ZHdXamFNWGQwVXB1S19TV1VfRU9PaXNycEQtT05zR2dtSFJGaktLSW1qYXdvT1VGMjdiWmV3LXBwNDFLQWpwdUZFTHhCUEF6XzVVNFM2TDdkSXdTUdIBlwFBVV95cUxPY2VNWmlCVzJ3TTE0cUJVUVU2S3BqWnFmWWdwZzMxR1pyaElZdjJXelpMa0Znc3NhaHFnV0gxVGFqX21RblZQbGVrbS1DVEVPdkZEWG5NR3Fzd3ZrYTA3ZHF6VjhXdGcyalJSLUdJaUR6Ui1GQjJfdm84cnJvbHZ3RVlaQlFnNTZfeGI4OFZqU3pUSlF6RlBn?oc=5",
+   "themes": [
+    "crypto"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpbackscongressionalinvestigationintonvidiaceojensenhuang",
+   "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang - TechCrunch",
+   "source": "TechCrunch",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOSXFZZ3BwUVRJQ0FycDYxM3JERmliaWFkUHJiTmhreTMwUmFHV1JDWDBCOVBtbGk5ZHpqUHpnZEpxeUJMS0Z2NVdxdDBfamZNdjBVamlGeEF1aFRHLUs0M1lsU3ljOFdxdWtsU0l0NWZCVloyT09mTTQ1Y2pLZVFIXzBiV0VNWC1yNldUZE9PWVBTZmE1LUJtSC1lSktJaTVpbXhXWkdn?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpdeniesseekingpotentialreplacementsfordefensesecretarype",
+   "title": "Trump Denies Seeking Potential Replacements for Defense Secretary Pete Hegseth - Time Magazine",
+   "source": "Time Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxORnc3ZzBwd3pwTGhmbkdqVVhidEo0REVqRTdsdEk4ZFVCR3NCUGVoTVNJaW1UWHdJMkdTZ3AyTGctSThGeFlyNWVQTjF1bWxRMi05UXNRSU5zLUZFNVpEeGE1RnVyb0lKQzVTc2ZaSUM0WnB1MkJCQnlZMXNSRGpnZTJUSktKa3piX245UU13YUVlODJGU2RLazBPVnBDUklaMEE?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 46
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 57
   },
   {
    "sym": "ITA",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 73
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 65
   },
   {
    "sym": "XLE",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 47
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 65
   },
   {
    "sym": "FXI",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 61
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 100
   },
   {
    "sym": "COIN",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 46
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 78
   },
   {
    "sym": "MSTR",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 47
-  },
-  {
-   "sym": "SPY",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 66
-  },
-  {
-   "sym": "QQQ",
-   "why": "volume not confirmed (0.0x normal)",
+   "why": "stale quote / market closed (last price 734 min old)",
    "score": 72
   },
   {
-   "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 733 min old)",
-   "score": 60
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 57
+  },
+  {
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 57
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 242 min old)",
+   "score": 57
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 242 min old)",
+   "score": 57
   },
   {
    "sym": "LMT",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 60
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 57
   },
   {
    "sym": "RTX",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 64
   },
   {
    "sym": "NOC",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 59
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 57
   },
   {
    "sym": "NVDA",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 70
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 66
   },
   {
    "sym": "AMD",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 44
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 80
   },
   {
    "sym": "SOXX",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 52
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 90
   },
   {
    "sym": "TSM",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 38
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 92
+  },
+  {
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 83
+  },
+  {
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 734 min old)",
+   "score": 85
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 242 min old)",
+   "score": 52
   }
  ],
  "paper": {
@@ -339,7 +359,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Fri 04 Dec 2026 04:24 AM AEDT",
+  "last_scan": "Fri 04 Dec 2026 08:14 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
