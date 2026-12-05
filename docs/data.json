@@ -1,21 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Sun 06 Dec 2026 04:41 AM AEDT",
+ "generated": "Sun 06 Dec 2026 10:28 AM AEDT",
  "fx_audusd": 0.6586,
  "signals": [],
  "events": [
-  {
-   "key": "trumpadministrationpaysoutmilestone100billionintariffrefunds",
-   "title": "Trump administration pays out milestone $100 billion in tariff refunds - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
   {
    "key": "houserepublicansvotetorescindtrumpscanadatariffsinrebukeabcn",
    "title": "House Republicans vote to rescind Trump's Canada tariffs in rebuke - ABC News - Breaking News, Latest News and Videos",
@@ -23,30 +11,6 @@
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPSjVmbUJWQzBITTNoSjJxWC1DdENtWV95VzVOQXRJZ0t3TXZzb2poLXhhUEdCM2hoTEZMSWdJS1gza0RrYmpjYWI3NUYxVktxTE00b1ZFX2xXNUlUbS1QMDQ5RnFieUJoNVJPUndmaFVmeVdNdHZubjR1bEtZZ0k3VHI3TDNDdm5hV2RjV3NxUkg4WjNJVlFpOFBpd9IBoAFBVV95cUxQS0lJTHFjWkx3RGhwRFp3MGM5SWpqRzN6YjFvTl9KRWFtREM1S2UxZ0x3djRHbDNOMzItUlBwX3pLS3ZRVnlMMFNZWEhHeXNwYU16OGV3Mkw2MVpsSm9YUHRlUnBDdWdUeElWUmJhbE16b040dmdfOXlSR0s5Y0dmNzUyM3Q1TjduTHFNMzd0dXZCdk96VTZBSDdiQWNucm1Y?oc=5",
    "themes": [
     "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "analysistrumpstotalbackingfornvidiasbosscomeswithstarkpoliti",
-   "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk - BBC",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFAwMlh3NXdKWnZNV2dYa2ZvcTUyQmpFUE9HM0NyOWozLVlkaThVcWM0Z1JzZG5nU0dGWjhPeVVqcTE1aTFPcUY3ZXEwdFlZb1gteEhaaE1HYlgzbU0?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "imadethedealtrumpsaysheconvincednvidiaboardtoreinstatejensen",
-   "title": "'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1BycWdUdWhjNlNFMEs0YlM3NWQ0WnFoSXg3bXFwMW45cUQtNnVzNFZ3Y2pEV2RYMVVzN2JUbXI4ZTFLa2cwc3NMWHlxbXN3NXFGa1dfOGpvR09rRjFqaHZucDVvWFFhOERZbTFCWXVrNGxQUmphWFNrdnRkbFN1OWtNQUdtdWxyODZhZlluUk1aSUtFRUViQ09mZ2h6Xy1FQmZUVTVn?oc=5",
-   "themes": [
-    "semiconductors"
    ],
    "trump": true,
    "trusted": true,
@@ -89,18 +53,6 @@
    "pts": 22
   },
   {
-   "key": "trumpschinatradewarwhytariffsreallywontbringbackamericanmanu",
-   "title": "Trump\u2019s China trade war: Why tariffs really won\u2019t bring back American manufacturing - Vox",
-   "source": "Vox",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumpwarnsmanufacturerstomovetousorfacetariffsofupto300biggo",
    "title": "Trump Warns Manufacturers to Move to U.S. or Face Tariffs of Up to 300% - BigGo Finance",
    "source": "BigGo Finance",
@@ -113,10 +65,59 @@
    "pts": 22
   },
   {
+   "key": "trumpschinatradewarwhytariffsreallywontbringbackamericanmanu",
+   "title": "Trump\u2019s China trade war: Why tariffs really won\u2019t bring back American manufacturing - Vox",
+   "source": "Vox",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPVklWSFdlZnl6T1JzSjJpZ29FRk11TmhYaVRKN1JwNV9ZZEhNWlIxM1pEWWhBMjhOb1ZmMDZfbTh0S2w0cnlod1NmOGp5cHVvTk1NcUM0cjFFTlZVODEwa3R6QkI2eHR2YkR0Tk5qYzVVS0J6a0doU2VIY3hhWFpnbkI2Tjg0RlN3S1VuWW9LTkc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
+   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRxaTROTkdRdkg1ZXl3WFdSMEtPQ2M3b0xZdTdtU0tUTUxFelBQTXNFTVp2dzVmLU1VSGZKWWxXZUNZd1pqcVdWT1F3LXJTa25qUDZ1aGFVdjYtcGgwYnVaUmEycTJzLU92OWNoWkhGTzBnU2J4aDExc20wU2NUUklWcDRSWmVhVk9IZ3poOVhLeFFKZ1pMMGxrUlZ1eFBfX0dtMk9ZZUV0aUhROVFrSnk2cVdUeDJX?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "chinaustradingpartnershitbackattrumpsnewtariffplansthenorths",
    "title": "China, US trading partners hit back at Trump\u2019s new tariff plans - The North State Journal",
    "source": "The North State Journal",
    "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQVGVMamNwSE9vNHZNZmI3X1A4Y3U5a0pzZDNaT19lVGZraldvQkI3NllkR1pkbTZJS3RaUmJvdW9xaDJFTW5YZEFoVnFWTzRncU1sRS1uVHVYQUMwamZvb0hNWXpLN3ZUMDZnaWFmNUZPemV4MExjcTVkN2NwaWpVZHdjdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "uslngproducerseyebonanzaiftrumpandxicaneasetariffsenergynow",
+   "title": "US LNG Producers Eye Bonanza If Trump and Xi Can Ease Tariffs - EnergyNow",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVZYY21XOFZvYkJSZkxRckJGMGQ0VDNpZU1UekcwMTV2eWxPdVBVNUVDNFVZeF8wSHNnenFLeGZJbjJIZ2dnUlhfWjVndHlwYXB2TGV1SXhQdGRCOEhIYkU0M0Q4Sjl5UG5wMU9NNGpNZ3VmampPNlhrVElGTEo1UUUtZ1NLOW5rMjU0UEpoVkN0UXpkbFE?oc=5",
+   "themes": [
+    "energy",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpinvokesreaganashedefendsiranwartariffsamidpoliticalsetb",
+   "title": "Trump invokes Reagan as he defends Iran war, tariffs amid political setbacks - KJCT News 8",
+   "source": "KJCT News 8",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNZ1l6eVdLSkxobmZ5cVFFNEYzMzhURzJYemVfS1JwXzF3ZkhKbTExYmFPZWJXSm9WS28xcGtwTUNLa1gyVTZyRzlUU2EwOXRFZjZZam1WZDdreGRMM1ZFYjg5Ym5aZjMwREhvLUZUNlV5RGxnNWRiZHhpaFZ1aU1MUHNnaElVLWlfQkd5TkF1MVI5Z0ZtakxraHl3a3BKMWJTOVMxWGwtOEJaaDBXek9lOG44THVWTkllR1Zweg?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -149,12 +150,12 @@
    "pts": 22
   },
   {
-   "key": "theworldbracesastrumpscanadatariffstandoffescalatesmcgeevere",
-   "title": "THE WORLD BRACES as Trump\u2019s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPNnYyMXcyZ00wMXQxRHpsWW00VTZsZGhzWTBvQlhQYUJMWHVqZ09CeEFubm5QeEJ5eEdQMmRUSU4zb3pQWGZQLW5DQjByZFVlN3YxYmJUN29iWk1xeFd0bUV1ejhEbEtrX3liN3dkZTVsVmtDZWRqWFhsUklaeWx0UW44VmRvc1NHdURVTE0xcXNuVUtpbkg3VHoxdHhuNk8y?oc=5",
+   "key": "trumptoutsuschipmakingashedefendsembattlednvidiachiefthewash",
+   "title": "Trump touts U.S. chipmaking as he defends embattled Nvidia chief - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOWXZrcl9jQ2RaeHZsc1ZobkNxTlRnNlNfQ2FDNU5rVUtyX3hwbUhZZmhXREVjTUhkaWpaSHNuVVcyc0JVT05tZDRVZjBOc3U5aXFZMEVqZm9JZzNodzQ0MWpHOWt4SXhGdWtQbHEyd1NiQTZEX0NVLUF3ME1pd1ltcE9iOHVneUlUcTJXemFraGZHREx5SHNEY09YdzZPZTVlcDNjYTJsdGJPWGswTUJZ?oc=5",
    "themes": [
-    "geopolitics"
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -165,30 +166,6 @@
    "title": "Canadian politician says Trump\u2019s new tariffs would cost Americans money - CNN",
    "source": "CNN",
    "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQNmJhd2R6LXJKYzhBd2dnaHY1YnFWRkNHVExpNjRZeGFUYlhiRnA5am52Ty1UTlowcnVxaFFfVGJacnZnZ21yUmJIVWhUTzZ3U3J4YXlyUXBsWDA1UVJESmxUT0NBT1dSWC1MM1Z5UWRncFhmYk94X2s3enRnWWhRM3pudXVlTVFyYVNCQ0gxOE5XcGpzeGk4dXpVZ3h5LVVYRnk0SFVFVl9wY1k5ZzMxQURlX0pMdkRHOWpLWk1NTTBTZS1VaEtjb2RWYVZzQnM?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "canadaoutpacesusonjobgrowthdespitetrumpstariffsnewsweek",
-   "title": "Canada Outpaces US on Job Growth Despite Trump\u2019s Tariffs - Newsweek",
-   "source": "Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTA2elFydUV6YnlzU1V1WGFaNE5OWjY2bVlwMDQ4akpmeE5oN0RJWUduRWpacUdtNFEtTDVZSTVjSklVNXV0dFJiV1FGQ2ZYalVIcFlTNGctTWdwSmx6REM3VTU4eHNsVnZlTmRpNm1YYU4wY2lRbjBRa2NIRzhQbUpVNnNzNzlEZElINVN5UnNxLTg?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpreissueswarningaimedatsouthkoreajapanandchinaupto300tar",
-   "title": "Trump Reissues Warning Aimed at South Korea, Japan and China: 'Up to 300% Tariffs Without a US Factory' - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12azB0c3p0R3gyTldtNUxOeGxTaGhPVkI0OVRLX3MtaEpnSFFfVmYxYXlMbGxqdWZQdWZnNG1rQzhhWFJDMFJ3ZlAxTlhUT2d4Z29RZ0YzWnRWS2xHX2R3eTFTRFhrVkhTZks5Qm1xVFVGY3ctMFE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -243,123 +220,132 @@
    "trump": true,
    "trusted": false,
    "pts": 22
+  },
+  {
+   "key": "trumpwelcomesunitedarabemiratesexitfromopecenergynowcom",
+   "title": "Trump Welcomes United Arab Emirates Exit From OPEC - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazFidUtOZ2Z0YUhOa1JCMTF5ajhja2ZyMk9UaGx1RkxvX0t5MkZJMlRrZllnYkdEOEl0T2c2bUxRTTVQbjFScEkwVXNNUTFzTDlidmg3OHVQaTVzU2RydERsb1VPekZYQVJoUnFVcE8yQXA2MC1KYkFNLXJZa0p6emNVUDk3b1NT?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpspeaksattsmcgroundbreakingsleepapneapillcouldgetfdaappr",
+   "title": "Trump speaks at TSMC groundbreaking; sleep apnea pill could get FDA approval | Nightly Roundup - FOX 10 Phoenix",
+   "source": "FOX 10 Phoenix",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxObG9qR25yNjFHc3pYSGo5YzRkSmRaUDBCSFRLUklXbG1HRE5RbWkxNF9WLXJ4NjB1TmFkN2poS0JXZTd6V3EtLXI2b083X0JvUjIyNklVWEd3UnZnRTNRV1lSOHJ3M2VEekc0YW43aFBMOUdrVzRPdkhNbzVnMmIzTnRndFFIVE5kQXdhSElPYlpaVFI2dWdPVlVnR1FSVVRJU29qamNLQm15ZVdfUy1EZFpsUnZkQ1ByUjIwWkpYcw?oc=5",
+   "themes": [
+    "pharma"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 91
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 65
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 100
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 65
-  },
-  {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 87
-  },
-  {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 65
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 64
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 61
-  },
-  {
-   "sym": "COIN",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 56
-  },
-  {
-   "sym": "MSTR",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 63
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 92
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 57
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 2190 min old)",
+   "why": "stale quote / market closed (last price 2536 min old)",
    "score": 57
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 2190 min old)",
+   "why": "stale quote / market closed (last price 2536 min old)",
    "score": 57
   },
   {
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 71
+  },
+  {
+   "sym": "AMD",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 57
+  },
+  {
+   "sym": "SOXX",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 56
+  },
+  {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 53
+  },
+  {
+   "sym": "COIN",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 56
+  },
+  {
+   "sym": "MSTR",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 63
+  },
+  {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 61
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 63
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 77
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 79
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 82
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 84
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 55
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 46
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 1242 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 55
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 2190 min old)",
+   "why": "stale quote / market closed (last price 2536 min old)",
    "score": 52
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 67
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 54
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 1242 min old)",
-   "score": 62
   }
  ],
  "paper": {
@@ -373,7 +359,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sun 06 Dec 2026 04:41 AM AEDT",
+  "last_scan": "Sun 06 Dec 2026 10:28 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
