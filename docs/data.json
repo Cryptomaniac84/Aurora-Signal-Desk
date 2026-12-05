@@ -1,33 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Sat 05 Dec 2026 11:56 AM AEDT",
+ "generated": "Sat 05 Dec 2026 07:46 PM AEDT",
  "fx_audusd": 0.6586,
  "signals": [],
  "events": [
-  {
-   "key": "trumpsettoimposesweepingtariffson60tradepartnersabcnewsbreak",
-   "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "pentagontoallowchinesecriticalmineralsdespitetrumpbanbloombe",
-   "title": "Pentagon to Allow Chinese Critical Minerals Despite Trump Ban - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPUlAzTEMzZEhkV0xFRHAxOFQ4VlZWT0tYaTEzX1E5dVIzR0l2ZXRVYjIyX0hoWU8xMHM2QUdiclhQR0I5X0Qzcm5aQzR4TDlPSzRnbEQ2VmVMaGlDT1ZHLS1qU0lkRTQzZDVaMzZ6a2M0aGVBbVhCQ2RZODZlbEhkeG1fQzVueEUtd2pyUHJYU1Z2LS1YdWxlRnlpY0xrcUIxNFBHLUE2aExSRjc0dExNQ2NR?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
   {
    "key": "analysistrumpstotalbackingfornvidiasbosscomeswithstarkpoliti",
    "title": "Analysis: Trump's total backing for Nvidia's boss comes with stark political risk - BBC",
@@ -41,12 +17,11 @@
    "pts": 30
   },
   {
-   "key": "trumptariffs2027inflationfedratesstockriskswwwequiticom",
-   "title": "Trump Tariffs 2027: Inflation, Fed Rates & Stock Risks - www.equiti.com",
-   "source": "www.equiti.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOZ3RQTHA1azE5Uk1LWmJtYnpmRlQ0eEJEWnBsS1lYazl2THRsSFdtTVJtT2tGWER6VElya1JFRVhtc0JfZUZhY2VhMUNYaXllTDFEd1gtdkFLWU93X2pqTVM1Wi1BWEltdlY4N1M0ZEoxYzBuTmgtaWp5c3FVZEhnRGM1dEJiNmdLcU9lYjYwRVR2TWpLTFUwQWpZRUp0elJD?oc=5",
+   "key": "trumpreissueswarningaimedatsouthkoreajapanandchinaupto300tar",
+   "title": "Trump Reissues Warning Aimed at South Korea, Japan and China: 'Up to 300% Tariffs Without a US Factory' - BigGo Finance",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE12azB0c3p0R3gyTldtNUxOeGxTaGhPVkI0OVRLX3MtaEpnSFFfVmYxYXlMbGxqdWZQdWZnNG1rQzhhWFJDMFJ3ZlAxTlhUT2d4Z29RZ0YzWnRWS2xHX2R3eTFTRFhrVkhTZks5Qm1xVFVGY3ctMFE?oc=5",
    "themes": [
-    "rates",
     "geopolitics"
    ],
    "trump": true,
@@ -58,6 +33,54 @@
    "title": "Trump\u2019s tariffs have a congressional Achilles\u2019 heel - The Hill",
    "source": "The Hill",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOUnBZamhsVDhBMkJBRC1iU2U2aE52VzZ3Z29JT0tudHFaejUxeWJMdkdwR3dYUTF5X2FxbUN3Q3ZkdzJlR3EtNWpVVjNoSjJ5NktPNGdINU44WlFxem1wUVNrM0tZdXh5NlFWdHl2NDZVSmJOcnpHMHdiR1o0RU5qLXoxMGE4SnMzelBYTHA4Z3PSAZYBQVVfeXFMT1dvSTg0Z1Z5RlZScHVtcmpNcVJudXlEUVktOTFJWHFHcTktZUFmaUxWSW55VnBwcXpCZndBNFViZlZoR2ZLeXlTcmp5bzFuUzYtLTVrSHpNR3hLa05sSFE4SGFCTTNaSm9qOXIyOEpQS2ZTdjhOdWF3RnFNekdWTFMtbUxKdDI3RGl4NVJmLS1jOWp2cE5B?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpclaimsagainthatthreatoftariffsstoppedindiapakistanconfl",
+   "title": "Trump claims again that threat of tariffs stopped India-Pakistan conflict - The Hindu",
+   "source": "The Hindu",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPaFE5b3RuYjdwWFhaMUxnbVIydVh5cUpmSWd2N2FOdG9zdmZHRlBfNkpsQ2ZkbjY3VzNFQzJnN20zZTNYV2VhdmdQcFBMMTVMVVNpREQybmJwZGVRMzlhN0RrT0R6NTRUTWVnLWwxVnZBMGd2d3hNb2lFWnJRU0o5Q2FGRGRoUzhheks3cUd5WmNfNkJVUkk2WnhPZ1NlTVFQSW8tM016V2xfVTR3U3gybEdBRzFHOE1WQ1RJU0ctMFIxcjV3aERMbnF3THpMR0paWXk40gHaAUFVX3lxTFA0OElweDIwZUlyQzZpQ0JONmdwLURocno0TWhlTFBORHdJRDNCRXNldFJaSlgwQ2pGVk1IMnhiYzZmdzNSRU5LajY4d0IzczRLbzdDMGkyZWJER2FMdG5Hc2ZFZ0lCV1dFVzg0TXM4R3oxcEZwM21yV01uN1RtQ0s3SnMtV3hua0JkQ01sSkpGWnktbjljQjFkaWEzc3drU2RSU0tVa3NHVUlVSzBqa0YtTVAzZGlINy1PVVlHWURJTGgwSmdkZ3RhNWpTREVtZ3hqZkxTWXZIdURB?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpwarns300tariffsforthosenotbuildingusfactories",
+   "title": "Trump Warns 300% Tariffs for Those Not Building U.S. Factories - \uc870\uc120\uc77c\ubcf4",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVmlTU2lmbnFHS09XcE5Zc0dJQWtLX3hQaFJrNFdVNml6Mk1ITm03QTFDdFZkbUoxS2tTNkxSOEdYWmE1UXExcllLSW5NT2ZWdkJlUUhSVE1KR1FfZW51cnVDaTlyVkRLeDBIN1hLX25DWHplRXR1Q3NiUTIzWVRWUUMyVE8?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsaysforeigncompaniescouldfacetariffsofupto300iftheydont",
+   "title": "Trump Says Foreign Companies Could Face Tariffs of Up to 300% If They Don't Build US Factories - bloomingbit",
+   "source": "bloomingbit",
+   "link": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBpZk85dFN1eW9qQVdXN1dFQWRNQ2VxTFFGTmZyR203em1zTjhPakFGajhKWGhvN0xMcXFkSUJ1MmlDR2V3Q1VBNXB3X1ZadklaWDBzNQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "carneysaysautoindustrysbiggestissueistrumpstariffsnottheindu",
+   "title": "Carney says auto industry's biggest issue is Trump's tariffs, not the industrial carbon price - CBC",
+   "source": "CBC",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFAycTJKQ0h4eVNrY0FTT01SSnZaZExjNk45UmJpTE9qVW9SUmtmZnRhaHdLVVprU0tMcFpmb1ZUZkh1THE5NWR2d0JIZjBGN3R0Y0pzZlFmdE1TZw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -78,6 +101,18 @@
    "pts": 22
   },
   {
+   "key": "canadaoutpacesusonjobgrowthdespitetrumpstariffsnewsweek",
+   "title": "Canada Outpaces US on Job Growth Despite Trump\u2019s Tariffs - Newsweek",
+   "source": "Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTA2elFydUV6YnlzU1V1WGFaNE5OWjY2bVlwMDQ4akpmeE5oN0RJWUduRWpacUdtNFEtTDVZSTVjSklVNXV0dFJiV1FGQ2ZYalVIcFlTNGctTWdwSmx6REM3VTU4eHNsVnZlTmRpNm1YYU4wY2lRbjBRa2NIRzhQbUpVNnNzNzlEZElINVN5UnNxLTg?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "canadianpoliticiansaystrumpsnewtariffswouldcostamericansmone",
    "title": "Canadian politician says Trump\u2019s new tariffs would cost Americans money - CNN",
    "source": "CNN",
@@ -90,10 +125,22 @@
    "pts": 22
   },
   {
-   "key": "canadaoutpacesusonjobgrowthdespitetrumpstariffsnewsweek",
-   "title": "Canada Outpaces US on Job Growth Despite Trump\u2019s Tariffs - Newsweek",
-   "source": "Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPOTA2elFydUV6YnlzU1V1WGFaNE5OWjY2bVlwMDQ4akpmeE5oN0RJWUduRWpacUdtNFEtTDVZSTVjSklVNXV0dFJiV1FGQ2ZYalVIcFlTNGctTWdwSmx6REM3VTU4eHNsVnZlTmRpNm1YYU4wY2lRbjBRa2NIRzhQbUpVNnNzNzlEZElINVN5UnNxLTg?oc=5",
+   "key": "trumpsayskoreajapanchinaabuseduswithtariffswarnsofupto300seo",
+   "title": "Trump Says Korea, Japan, China \"Abused\" U.S. With Tariffs, Warns of Up to 300% - Seoul Economic Daily",
+   "source": "Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOYXZqYWlZLVFnNHdiVUhVLXZYaUlHaXJrOC1ET2VBem1iNkdRTzVNMGhmZUhQVmVOYnFFTFZsczBMc25XZlRWUk5fYkpRMjZZRGlKZHQwTzR5YmlYUXp0ZVlnOENNU1Z6QWZUc25VX0I1N29BeV9sZmd3WTExdjJOUnF0QkFBTW1MMXFBNnYxUl93MUVBT245UjU4Y2F4Zw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpclaimsagainthatthreatoftariffsstoppedindiapakconflictbu",
+   "title": "Trump claims again that threat of tariffs stopped India-Pak conflict - BusinessLine",
+   "source": "BusinessLine",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSDhlWHN3dU1IcjdEQUpWU0g1NndtdEE5VllRVk5BUUJuSnJ2b2F1NEp1NnB2QVRWNVM4ckpqZ1ZPX2xmSVpnM2J1cnB6czFkTmxMdW5PREV0X18zWkg1WFhjQmx2eklwbHNMMW1PTnJUbjNVdFhHV29CWlN0b1hpbEhlTWQ2dFNwLVZPdXFQdHJMaEgxU1VjakpvT1FGeW1NNHJCYlAtczdlejlFb1BlZ2FUckJKMHB6QlExYVIyRE12ZDRkN2tJUWJB0gHQAUFVX3lxTFAzSG1SMm8wWlNiTU9TajdhM1R2Ty04bzZoSDJBbkdFZ29iLUcybTFWRTJqZzlIbEo5ZDIwcHJvbUhFWi1pSTJLY3VzXzVDS1hVd3cxZ1NySjJVcEpvNTU4bTcyYkFGVE9aRk9WaEZ5X1hZdjV2eXdyMEJzX3BkZi1IZUg3TXN6eHJPbU14MndLaVAyNjREMWQ3clZDUTlrRWxLM2xOMEtyTU1rNFUtdG50R0s2bEMzMkRfMlFkQnJEbEdoTkR4S0RkTFRQWE1fRkE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -114,10 +161,10 @@
    "pts": 22
   },
   {
-   "key": "whytrumpstariffpressuretacticoffersindiaslimgainsatsteepcost",
-   "title": "Why Trump\u2019s tariff \u2018pressure tactic\u2019 offers India slim gains at steep cost - South China Morning Post",
-   "source": "South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQRGJFOEU2ZUgxcEtnbjdFWXNPLVJ4ZFlwdEVFeFBHY1BWWEdaRjI3NHNWNURDLThhRVFHT1JOZzE5Um84eGNfODRzZXZvVkNMUHVpVUo5dXYwV2U1TEFSeWtsM1VGRGVZUTZ2SXQzSnI5WEY5QkRBb09tYlNYZUI0OEloOUxSWm1EOVp0Qko2WG03SUZuSFF6SGs4QlplRkFJaXFWQWtfVE1tcVBGVG5PUWhnNVlTNm5yMlY1dkZ5SE8zdXU4WEhwWm1pWUFmWFpa0gHQAUFVX3lxTE1fT05BTG44UmJkOGNIMGZwb0g5TTlKNUl0cnpSeUVxVTk4Zk9Nck9OSlBmbW92SjNDZjk4Zl9hQ3owMVpDS29naDlQb1RTYk9vWTZXaFRoS1F5YTZ4M2UzV21fRHRmRUcySDNiUkh6NjYybTE1dXotaS1UMGp4OVZvQm05RWtjcVVfVHF3MzB4MkxJVFNoTDBBWmhreXpxRDJZY0F5OEdTX3JfaGtRTlJOczZxVVBIUlBRb0djT25UY3E5d3BpWVdIWEZRbVFwX3c?oc=5",
+   "key": "trumptariffsupto300importtaxwarningforforeignfactoriesthekor",
+   "title": "Trump Tariffs \u2014 Up to 300% Import Tax Warning for Foreign Factories - The Korea Daily",
+   "source": "The Korea Daily",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBNNzVpcVk5eWh6Tm16UjZJMThTT0lwY3FkbUcxRWJnMGhvUjg2VzdPZ3h3UU91VDRSU0xGZzhwZWJscktOZEVKcnhBeUFoMEdVTmpVNjNDTTlwS1o3T0NhSTRINFh0TFpWVFJpMVVfaE8?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -126,10 +173,10 @@
    "pts": 22
   },
   {
-   "key": "trumptoutshistariffsattsmcarizonaexpansionastaiwanfirmtoinve",
-   "title": "Trump touts his tariffs at TSMC Arizona expansion as Taiwan firm to invest additional $100 billion - ANI News",
-   "source": "ANI News",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOY3NneDdvWVJ1LVNQaVIzbFoyaVpGdlZ1Q0lneVhFSG8zNlh1bnJ5Q29SQ19tWC1Ga3h2MU9iWXZmZE1ndkFleEVtUzlUeUxNd1Rvc0plWlVkejNrZHFTVWo2MTFZWVIycnBQdWIwOTFlY1lrRmppU29ndURWZmRkcEtjUGExNXhTWWNRbzBIaV9hcVE4QTVveS10OElxb01YR3FlQm5kS1FfRFRFLTR6a3VCa2ZUSzZsYlpGMFFsdm5IV1JLUmFjSlRyb1A1WVRyQ2J5RzlQVm9jelFZSDI0VmJR?oc=5",
+   "key": "trumpagainclaimshestoppedindiapakistanconflictwith300tarifft",
+   "title": "Trump again claims he stopped India-Pakistan conflict with 300% tariff threat - India Today",
+   "source": "India Today",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNMGstb19mX21Cc2JtUGQ0QkxrY2NybFEtS0l0MjAzbmcyVkptWmN4MGdPYkdaZ2paNFNNa09rYkgxQlRqUlNDZzdkVC1sbzIxUHZUeGV5RVJzYmxmRVM2WjRJaW10aGFOVV82TUlTQUFha2xsbEEzREQyX01zWm1RNWtJOHlXR1FSZWlwaENiV3NwM0lGTGxfZU9LOFA0OHlraU1Ba3g4dXptVzZSSGVkTUFZZlc4bEhuNENCRks2ZVNOY0tLX1ozNnJaZkxVZ2RCSnJldXNnV2pMVGxkeGNKWkNn0gHnAUFVX3lxTE1NaElBT0hKcjZxekFJRTB6al9IQzF3YjFpVXlrLWNRMzZhTzVjdXJCV3NYQkp4b0JpX0w5ZWlWRnc0UnVWS1JkYmlRMmhSWl92cmNZQlFWMU1YRmRqMG9NU1lIM053eFU0NTBoOVBqWV9MNnJlU3d0SDhnV04weWtqWXRveXdDOFc4bmI4ZXpMQTE2bDJhWFpaMVlhQldScDZGelRCZWpPQnFIcllBb0Zjd2ZJOUZhODFUTHN4eUNXRzJSS0VBTDdpUGVKY1VEemQtWmFYM2hWdTFiU00xOURURy1JNmttUQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -138,82 +185,10 @@
    "pts": 22
   },
   {
-   "key": "trumptariffsindonesianeedstostayalertforaseancompetitorsjaka",
-   "title": "Trump Tariffs: Indonesia Needs to Stay Alert for ASEAN Competitors - Jakarta Globe",
-   "source": "Jakarta Globe",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxObU9hT182dVJhY2NINVhTSVl6ekZJM21fVGJfdk5pUWRLaTdvc1pDdFZOLVZFNWhBQ3AtYXlPSGcxSkpTalVqTmM5bG12VU5iR25yOUJPMGFHcDdWblY5ZmtOLVkzZFE5OWJBZ2ZXbi14MmFSQmJkVWdVVmV6cnlMdkxSNkxWWlJWSUNXSDAxeVdLS3dHbEJobmI2ZUZHTVU?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsproposedtariffsarethesameolsameolforusfarmersthesouthd",
-   "title": "Trump\u2019s proposed tariffs are the same ol\u2019, same ol\u2019 for U.S. farmers - The South Dakota Standard",
-   "source": "The South Dakota Standard",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdUNRaktYQlo3ZDQxa3RJcnM4LWxhajFfaDdCbU5RUDBzYkhCNDduMmpxNnhJVVZESUExSUNMMXN3YUZQM0lXUWQ2ZGpfOFVocVp2TlRoWUt2UnFsRFhXV0RBMFByalR1cEIxOEpScUU3R2tnX1lCQUV0a1F2a3pPakZaQzdWeFBGQ1ppRVhqTTFRYk1FUFRYbjRINkhKMmJsb0N5MjkzNTlpdU5KN2ZKRU5BRGVKdS1Qejhj?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsthreattodoublecanadianautotariffsto50fromjanuary1hasot",
-   "title": "Trump\u2019s Threat to Double Canadian Auto Tariffs to 50% From January 1 Has Ottawa Scrambling: \u2018We Have to Take Seriously Everything\u2019 - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQV0FwWDAyOVpDLWx6YV9tVWZ2eGlKMlVlRlpYUVhMSWVDdkZaNkxPODJjakpJUWdMV2VvQ09rTEE2VC1aOXRtLWVqMExaazk1TGotWXQ4Z0tHM1lUM1drYVZvNDJTb0VhdmxVTGZ5aWNQSXRuclpSY0JtZ25iZTRKTlc3RFhSUFhEZ3ZvLTY3clV5bkxGU1pMR2I2Y3dLcmM?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "howchinaandtrumpstariffsarefuellingrecordsettingautosubsidie",
-   "title": "How China and Trump\u2019s tariffs are fuelling record-setting auto subsidies in Canada - National Post",
-   "source": "National Post",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOejAtZ2xKQkF6dWpxckJJNW5VM1lvdDdILU5hRWtxYmNNcmhQR09sNXB1cmNoblJHRTJ5aFhhMmVFXzVJbHh1a1M3WFBPSXRXWHR6LXBtRm9waGRkSFlMWk5VSkRpRFA3MERENVJQM3FCdncyMDdzTnNiSHBscDlMSFd5bFlnWlo1cXBXcEdiVkhfa2x0cU40UEF3VmduY1F5N0dpdWZLcE1OblBBT19rR0NGODFkWWV5MzhMcGkyMURZSnpu?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpteamwagesweirdwaroverjohnwayneairportrenamingthenewrepu",
-   "title": "Trump Team Wages Weird War Over John Wayne Airport Renaming - The New Republic",
-   "source": "The New Republic",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE0xSkpzYkpQeC1iNDJjbDNpdlRfYTh0SjFBdjVabWNwSElpWEdkMWpGVGVZQ1BiRXBHaHI5NXFYR0tRdTRYRFRNRVVWZkRQelRXTDZ6NUo3QXl2UW04UkV3?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumphasnvidiaceojensenhuangsbackfornowthewashingtonpost",
-   "title": "Trump has Nvidia CEO Jensen Huang\u2019s back \u2014 for now - The Washington Post",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQdXVuRnZrZkNnVkhqb2tZcmc5eXM0NEJ4U21HTzE1VENjdmotY0V3SmgxaWxPUXpSQVh0QVcyOExpcHRmNkU1LUc2WjdMdVdZWkdQZWZ1eUI1ZC1ub1BRSHhld1FMbmp4UlFraTZ1MjJ2VFhOaXBxTUlZdzU1M013aV9uUlIwcFllTWlUcktBVk5ZeUlZSG01ZjNmR1V4bWYtSURsbUFNbnRUdw?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpmediacouldgetrektasbitcoinbreachesestimatedloanliquidat",
-   "title": "Trump Media Could Get Rekt as Bitcoin Breaches Estimated Loan Liquidation Levels - Decrypt",
-   "source": "Decrypt",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQMkxjS19YNldrWDdyUmhaVDcxanBFUTBRU0Y2Z20wV2E2ank1a0tWaW9SalJvVXdKWk1BRzhZWHZVV2lqRTFzdHN3RmtCN2prbF9NZUhYY1NYSnJyYzZ1T2dySEM3U3h3djE5TmgzM1BoU19QUWFPcnYwNFg4anhzUzRfdThMVkhYZTN2UXhGdkxUSzQzMjlCRFBHZ04?oc=5",
+   "key": "trumpmediaforcedtocoughup25milliontocovermargincallafterbitc",
+   "title": "Trump Media Forced to Cough Up $25 Million to Cover Margin Call After Bitcoin Crash: Report - Gizmodo",
+   "source": "Gizmodo",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxONEtPcjRubUxDNVpTV0dQekpXaEJBbl90TkFqdEF3SnlieTdfOTdRd1gxd3lNM0pZb0pVOXhkREh1RTljWTFwWmxwaG5ZeXlEMEU2S0JQSTlxa1ZGUW5Wb3ZWdElEdF9oVDlnMzhQYVRSSjNwYjBvRktUVkZ1VHFvdjBUY3JKTExPNTJZYjE2WjJpNzY3SjV0c05rV0d0dE5oUE1NelVvalhpaDg0dHNISVZ6WGxNeFJVcXRLbw?oc=5",
    "themes": [
     "crypto"
    ],
@@ -222,10 +197,10 @@
    "pts": 22
   },
   {
-   "key": "btcnewsbitcoinsplungeraisesliquidationriskfortrumpmedias200m",
-   "title": "BTC news: Bitcoin\u2019s plunge raises liquidation risk for Trump Media\u2019s $200 million loan - CoinDesk",
+   "key": "trumpmediareportedlyhitbymargincallonbitcoinbacked200million",
+   "title": "Trump Media reportedly hit by margin call on bitcoin-backed $200 million loan - CoinDesk",
    "source": "CoinDesk",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPd0pTWVdsMDItdDlmamJlMjVaWlVTSUdxTjBua2JmekZmRWQxNHVnVXRQRDZIQWo0dFFzLXRyQmstWnJDNU50dTB1dktaeFNUN05VekZZQklOLXBGMHlqWG5jcWJBTUIyeHJTbUY1c3pzdzZRb3JWaDVOMDJ2NzJmRExLUEh3OVVBemFjVWF6Z3RJRjlIWXV1SGx3QlRUaXQ3eE9DSDk0MGVSdnZzeldxaE4zWnpiLTkzWkE0eHhsbw?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQc0x3U2Qwa25hdkFHSV81NmxRWWxjcUs0LVdLZTBpdThHQl9vMTJMUlRXbE5nbDlCUnBWVHdlN21CeGRSclFLajJNR3VoM05CUDRReHVfTl9rUHlLUlFXRlBuMHBEUklDNWZFUXkyRl8tME5PLUkyNTZjNVRSbGd2UWk3SkZHNUk1UnNOS3hMNkxYbndHOVJwUUtlU2VpWEtKSEZiZXpuMVBWY29RRG1PTTJpXzQwUTZpbzI4RnJYVnhVWVdrTFE?oc=5",
    "themes": [
     "crypto"
    ],
@@ -234,118 +209,142 @@
    "pts": 22
   },
   {
-   "key": "trumpliftsdecadesoldusrestrictionsonazerbaijanopeningthedoor",
-   "title": "Trump Lifts Decades-Old U.S. Restrictions on Azerbaijan, Opening the Door to Defense Cooperation - Latin Times",
-   "source": "Latin Times",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE11V0Z4QlU0M0FJZDhXbV9nLTFDVXFNV0psS0s2eC1vdU9qUUdwTHMyZEp6UGpiUk9rNzk4ZXNWSWFWdld0RngtbUxNbGJfc21KZ3NuVWRaTDAySmgzQUpzSGRDS0oxdS1JdEMydVd0Y0UyREhTLXU2OEIwdGtNYTA?oc=5",
+   "key": "briansullivanwhyoilcouldfallto60abarrelnextyearcnbc",
+   "title": "Brian Sullivan: Why oil could fall to $60 a barrel next year - CNBC",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOTzJqT21EQ3hnTnQ4RUJoa01hc1h5NC14Smg1QXNlUjN0Y2pKTkdsSUZuVDJPOGZTZ2Zub2JMVlpXVnVFQ3VxTk1WTm9KU3ROT3ZjVW1hNGs1Qk0xcjRiRnQtVFVNZUJwZlZpSGVYUWlvTjE5NEJXY0RXWFNMR3VUek13RXZwN0xWV01XMl9LT0FDbDRWbk9vWUV3Z9IBoAFBVV95cUxPOXBKQXI0M0FKdWVHMW1IMnc0WGdvSHVnVUhYd1hTSFFiNVVvWmJOMFNxNTYtLVZSdW51REkzT3pBMExRNl81R3ZqWEJYZEtlUFBWSkJGOTV4NjFId09ld2ltRFdrOGsyTnFVOVV0emV0ZDZGb1V5OGNTdGw1c1dCRjc4YXhFbjl5NmktS21zb0t5R1Z1dTljWGNIMlJQRWNW?oc=5",
    "themes": [
-    "defence"
+    "energy"
    ],
-   "trump": true,
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "whatdoestheweakjobsreportmeanforinterestratesexpertsweighina",
+   "title": "What does the weak jobs report mean for interest rates? Experts weigh in - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOMTBLeW1tNHdocm9VV29xSWpwRUdBVFhHek02SWQ1d3BvbVgxendoelptOU0tZU5EUks3bU1fMWV2bGVHMWczNXc0ZmxqRkM5MVdTajNKV3F1eHI3cW1WUVM0czY0cVNyUHNmRlpsbTA0QnVGZXhKSjJqTUstbWoxbFl4X1Y1NE45QU9oUGJ0alcyV1NHcktsctIBngFBVV95cUxPcFN4VV9JMHpJeDJVdy1ldVJDVTF6TDM0SkVvekhvUmM0aURmWUE2Vm93emJmMzRIaV9XRWJwS1V4aTgxZ2lWTm5fNm5KeldnRF9jQjEzRUhfdW5kajVyLW9FSENlTEFnNVBrN0d3NmFxZWFKY1RVNFhOSXYzckE5U2hfcGQwVExOcWlkRnptWlhxaDhZWVhmaHBVc2x3dw?oc=5",
+   "themes": [
+    "rates"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "proposedtariffscouldbenefitplasticsprocessorshurtresinproduc",
+   "title": "Proposed tariffs could benefit plastics processors, hurt resin producers - Plastics News",
+   "source": "Plastics News",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPZFZfQnVyelU3M0NreXRtTktrbE00eUVTNzJfRnlCeE9tRVFpLVc0eTFSOE5LeF9PeVNKMjBUQ1JUNVNoWTh6ZHU1Qk16YV9ud3lxUU5wVHQ0TG1NdTZNc0Y4Wm9wMFUya0lKZkNEb0UxajJaeDE2blVtd1NqSTVESzA3aHlNUzlOUHhkS09OUTRhdnJHRWVNTWNTZms?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
    "trusted": false,
-   "pts": 22
+   "pts": 12
   }
  ],
  "rejected": [
   {
-   "sym": "GLD",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 87
   },
   {
-   "sym": "ITA",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 59
-  },
-  {
-   "sym": "XLE",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 100
-  },
-  {
-   "sym": "FXI",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 64
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 85
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 70
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 80
-  },
-  {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 73
-  },
-  {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 65
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 64
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 61
   },
   {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 45
+   "sym": "GLD",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 83
   },
   {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 39
+   "sym": "ITA",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 57
   },
   {
-   "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 1184 min old)",
-   "score": 54
+   "sym": "XLE",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 92
+  },
+  {
+   "sym": "FXI",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 57
   },
   {
    "sym": "COIN",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 56
   },
   {
    "sym": "MSTR",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 63
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 236 min old)",
+   "why": "stale quote / market closed (last price 707 min old)",
    "score": 90
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 236 min old)",
-   "score": 52
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 55
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 1184 min old)",
+   "why": "stale quote / market closed (last price 1655 min old)",
    "score": 55
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 1184 min old)",
+   "why": "stale quote / market closed (last price 1655 min old)",
    "score": 55
+  },
+  {
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 55
+  },
+  {
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 55
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 1655 min old)",
+   "score": 52
+  },
+  {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 67
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 54
+  },
+  {
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 707 min old)",
+   "score": 62
   }
  ],
  "paper": {
@@ -359,7 +358,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 05 Dec 2026 11:56 AM AEDT",
+  "last_scan": "Sat 05 Dec 2026 07:46 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
