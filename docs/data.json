@@ -1,170 +1,14 @@
 {
  "mode": "LIVE",
- "generated": "Tue 08 Dec 2026 01:35 PM AEDT",
- "fx_audusd": 0.6567,
+ "generated": "Wed 09 Dec 2026 12:41 AM AEDT",
+ "fx_audusd": 0.6577,
  "signals": [],
  "events": [
   {
-   "key": "trumpsettoimposesweepingtariffson60tradepartnersabcnewsbreak",
-   "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "prepareforpainiftrumpsmanpullstriggeroninterestratesabcnewsh",
-   "title": "Prepare for pain if Trump's man pulls trigger on interest rates - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-   "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1jOGNVMlR1TGdFRERSVVRHNzVfRk5FeGJSa3YwY1RHWUtaTWxSZTd4WmVFQmFRc0VLTlBJUEd4bDlUdzItTW1YRHRnZFhVXzExVF9PbGcwN1ZkRjJnVmh1b3BWRERPMzNMTVQxeno4X25TN0U?oc=5",
-   "themes": [
-    "rates"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "stockmarketsaretuningouttrumpontariffstheeconomist",
-   "title": "Stock markets are tuning out Trump on tariffs - The Economist",
-   "source": "The Economist",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOOFEtdWcxekdjaWVDU0h6bTRMWHplaGZPcnhINU5aNl94MEdfaVJKbkhYX01FVmtXRGlrOHY1ekxhb25uRHd3cDFpYktRZENiaEIxZWtYZHBPM3lzSXBLblk4dTNVMURIZUpkVm9TeXdIeng1R29GQm9FcVZ3em4xRXJSS2FFX2lGZmlBazJYTi1MR2VXVVdxamhlVkVWRlVJcDJ5Y2dnVQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "americanshaverebukeddonaldtrumpstariffsaustraliantrademinist",
-   "title": "Americans have rebuked Donald Trump\u2019s tariffs, Australian trade minister says - Politico",
-   "source": "Politico",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxON3pOLWJRRDZaeDlJQmt4QkdUZEdzQzNnTjBYWV9zeHJsWmkybU80VlBuSWFmSGE1Q2ItRldzakE5MlY0TzlzeVdwY05oZHAyQnM2OUVqel9SeFRuNXpoWGZEaG9BNXFhbmVScXc4bmE5WTJUWkg0OXZpU2NwQXhtY0pxZjNXU0s3TXpGNGdxbnVuT0NKS0tMWVpvV21PY09ZLXpfNVRPSks0c0JBUF81QlM4eG1YTkttY2E0dGd6U21DM2M?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptariffskeepkiasglobalelectricvanoutoftheusforbes",
-   "title": "Trump Tariffs Keep Kia\u2019s Global Electric Van Out Of The US - Forbes",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcHVKRktZQ3kxQkU3Zm9SQWh3Y2pIMDZVY1NISnlwQTc2a1FkYjljWUtDeVIzclFiTG1KWTJROG0zZ1lKSG9HTmhzUnlQdTFyaXpQSGhKN3Zzd3hFQUF4RGh4aEtKY0t2cVlOVDh2WHc1SHdjYktGaDQzOWdwZGNpZ1FPb3Y0QWZ3em5aMUJURkdOblR1S2FnTU5ocnhLT0E0MUVub0Etbzk2LUdQQVBjWWhB?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "isjohndeereexitingusandmovingtocanadacitingtrumpstariffssnop",
-   "title": "Is John Deere exiting US and moving to Canada, citing Trump's tariffs? - Snopes",
-   "source": "Snopes",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9PTUpDVF9GTTZBV3RGcHE5eDdkUzhkTU9tZURKQm82a3lUZ2RVU0pIZjVCLVFVd3NhVUljZ0NfNjByeFhjak9MUEFZUVNjZWNISS1kUmt3Q1ZILWxUZUZ3RXI3Qkc1N0xwTWFWSGh5cw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "newbcpremierbackscarneyonscrappingtrumpssection338tariffswoo",
-   "title": "New BC Premier Backs Carney on Scrapping Trump\u2019s Section 338 Tariffs - Wood Central",
-   "source": "Wood Central",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBoc2FIalRrTkVjaEkteXlQa3dBNDdDSTc5LVIzVjNNeGNlcnBkbGRVT2RpQ1hxazZRZkhDYXF6TnpVY25zZkxWRDhLN1J4OU5HcjJpQTVNWUR6bnVqTDBpcjVHNk9sSkNoalE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpstariffsdontworkamericanenterpriseinstituteaei",
-   "title": "Trump\u2019s Tariffs Don\u2019t Work - American Enterprise Institute - AEI",
-   "source": "American Enterprise Institute - AEI",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE11c25Ycm80Z1NYU0RaN2JZUEcyTFk0SDBrSXZwMkhrTzJQNFl2N2pjWTRhb1VhWDJGX3hHSHd2NXRYeGw2a3ZzQkMwS3pYX1llSXA4RUg1MXlVXzZtbEl2N2dMQzlRWWs?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptariffskeepkiasglobalelectricvanoutoftheusyahoofinances",
-   "title": "Trump Tariffs Keep Kia\u2019s Global Electric Van Out Of The US - Yahoo Finance Singapore",
-   "source": "Yahoo Finance Singapore",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQY0NRVi15YjNkcW9PWGtncU5VeXhWWmpROTV0a2lVNU9SRjlHamprUW5PVHlLcTlQV1hVMmF2M2ljRTdKX2g4M3loN184bzB3SEs5SXRvMVBTYXRjYVRPbmdONFZfV0UwdElZdFYxLXRQMFRHbTNpRy11ajU1b0FJUW5lSkI?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "aheadofregainingtophouserolerichardnealtalksaboutapproachtot",
-   "title": "Ahead of regaining top House role, Richard Neal talks about approach to Trump, tariffs and health subsidies - WBUR",
-   "source": "WBUR",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNZEZ3dW1WMVk2QmVja1Q3N3cwTV8yYnhsbnkwa2VtQUxmTFhaY1pkcXZBUHJ1dkJCVGowaHlDT3VwMHR5bDlaVU5zRXJEREJOTWlGTVdNYmtJa19zYjlybTZLZ2JLVFVSeXY1U3VtbzVzYkEzbG9ZemZSOU9MajVFRXMzdFhaVXVNMmg3MUN6VHNQMzBHQ21melhlSWlOQQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "motormouthistrumpsgriponautotariffsweakeningdriving",
-   "title": "Motor Mouth: Is Trump\u2019s grip on auto tariffs weakening? - Driving",
-   "source": "Driving",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdXlGc2hqMW1GRV9Wd1Z1WG1sczJFZHNmQ1M2cXdlU3NCdEtjWWNDbC1rYmNFbUl4NGd1MXpfM3ctMlBORWNod1JWSkxqZXhSdHRNUlYydFhZc05waEZQRUhrU2RaZ3kyMmJsSW1Db1p1VUw5aHVtNUl2enNsejEzSjJDUW1yMWRIeDR5YnhNZGk1Zw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpimposesdoubledigittariffsondozensofcountriesashis10levi",
-   "title": "Trump imposes double-digit tariffs on dozens of countries as his 10% levies are set to expire Friday - KGW",
-   "source": "KGW",
-   "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxOYmRIZmtQOS1PNTYySUprb19CUEtRTzhud09Lb0hUbmZSTkFLNzcyZEJSbVhJdV9QNXYtNWx6MlJFSnIteEMxTUlQVmw4LXdLc0FXUDEtTzZSN292SHB5Z0Z1MnRReEd4Q1NTb0c5NDh0X0w2RmJaTlRJMUNOZWVvQlBsNXNlYzNONEFxXzEwS3RKS2ZNcm1vSUFsVWJLTU1pdkZEcmlTM1paU3hHbXlDcl84UVcwMDd3NEQwRnR3WENrSE44cElxNE9mS0RpT2hzTWlUcUNHUFM0cGZaakJoRVk5WVNjZFlzZnctc21QRGlDWm16Ung0UjdhOUhBRjByMkJCV25YTEdyUW9SaS1fRkRxWW1GUExHNXZ6N2pWVU4tdw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpseuropeanwinetariffsthreatenthesparkleofitalysproseccot",
-   "title": "Trump\u2019s European wine tariffs threaten the sparkle of Italy\u2019s prosecco - The Times",
-   "source": "The Times",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNRjVMN0J6WGFRelZGRTkzZHN0LTZES3NqV2JILV9ldXZhcGFsTlR2QnhoLWJDX2RsSXBucVpDYnlTRHdMTWdsZ2hGSUFadUE0NUx6S3NMX2taNnVRbDU2R0NqMjVCUlNhZGJ6RTZjQk81c0l1dElqUndvdkFncFV5RUluUzc3ZHVORzNtS1VzVlBockZ2bnBUVVV5a3lGVHEzd3ZjX2xmZTZRc05MWWc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsaysashutdownwouldforceustroopshomepentagonguidancesays",
-   "title": "Trump says a shutdown would force U.S. troops home. Pentagon guidance says otherwise. - Axios",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPZnVtNzhHRWtRUm53aFJ1SEszS1NmLTdheVpKUmgyOGpQNnpfbS1DVE1GRjBkLUg4UlBTdTlUV3hTazFMdU9lZWVMUXFXQTFreGJIaEV1Rzc3bVNzcGZsRkduWnpFMF81SmJ2NEprby1sWlpOYndFVHA3dUw0Nnk3WG44NktmMWFh?oc=5",
+   "key": "jimmykimmelquestionstrumpsdefenseofdeceasedracistjohnwaynero",
+   "title": "Jimmy Kimmel Questions Trump's Defense of 'Deceased Racist' John Wayne - Rolling Stone Australia",
+   "source": "Rolling Stone Australia",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb0doTG1ucWR3dWxsSjVta3JJTi1pYzFFMEVMdUZBek5QRXB6Tll0OWdoUjlaeFlYWU5nRnJfdWN1dmk0Ylcyb0NrYjZNRllRZWkwSTI5Nm9DbEFaa0tmdk1taDB1bTFndXlTMkdFWUpTeG5FYnBacFBUakx6V2l6UlNHZUgzWmtPWjg2ak1WS2ZFXzlqcXRDQzU1ZnpMYlU?oc=5",
    "themes": [
     "defence"
    ],
@@ -173,10 +17,10 @@
    "pts": 22
   },
   {
-   "key": "uspresidenttrumps300tariffthreatpilespressureonsamsungskhyni",
-   "title": "US President Trump\u2019s 300% tariff threat piles pressure on Samsung, SK hynix - Asia News Network",
-   "source": "Asia News Network",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQVVl2SU01dzZtenFZWmZNWmQyUVVEc19BYUdoenNmYWRxdFJDc19EelhaMlhzMFBtYlJRVGVzLVVXYlh6YTlzeGV3UUJfQ0VWQ1pGcHhHM0VUMFhTZFVaNnJZUlNnVHo5Zl8xaERUdzNsczROZGh2ZmprZHJVTDIySWVTZmJCeVJ3b0o0dW44d1RRQmhGSDR0V2pCMHhnWVE?oc=5",
+   "key": "worldisgettingusedtotrumpstariffsandthatstheproblemasiatimes",
+   "title": "World is getting used to Trump\u2019s tariffs \u2013 and that\u2019s the problem - Asia Times",
+   "source": "Asia Times",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPUXFTdG0zbnA3R2VwY1JoQ1YwN3ExOTN2R0t5TTVLWW5xN0RUMklyX2d5ajRFcE1rZUpBQlBLQWNwa1QxUjVlT0UtbFVPTkVBbHVzcHNuSjRPMi0wT3paazZ0bnhESk9RYjdiRG9UN1lKeWRET0RZdVdrYUhpZDBLczAwZm9QUjBTb3EwR1VEV2hmdVpqZXQ4?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -185,12 +29,12 @@
    "pts": 22
   },
   {
-   "key": "trumpwelcomesunitedarabemiratesexitfromopecenergynowcom",
-   "title": "Trump Welcomes United Arab Emirates Exit From OPEC - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazFidUtOZ2Z0YUhOa1JCMTF5ajhja2ZyMk9UaGx1RkxvX0t5MkZJMlRrZllnYkdEOEl0T2c2bUxRTTVQbjFScEkwVXNNUTFzTDlidmg3OHVQaTVzU2RydERsb1VPekZYQVJoUnFVcE8yQXA2MC1KYkFNLXJZa0p6emNVUDk3b1NT?oc=5",
+   "key": "fedchairriskstrumpswrathaheadofexpectedraterisethebankercom",
+   "title": "Fed chair risks Trump\u2019s wrath ahead of expected rate rise - TheBanker.com",
+   "source": "TheBanker.com",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5SRDhRbGRFcHJtMFRNWHRYQzN6eGlER3lraTZpWmFWM2E4dndDcERsMjdaZGVhcXpRX0l6QXNSWDNqVUpDU2Fyd0ZScmFjcnQ5RU1qT2M1X2twOTg1aWYzZkg1cHFGRm5EZVJHMFlEVFdwX21QZHVlSFh3?oc=5",
    "themes": [
-    "energy"
+    "rates"
    ],
    "trump": true,
    "trusted": false,
@@ -209,18 +53,6 @@
    "pts": 22
   },
   {
-   "key": "audiboardbacks4billiongeorgiaplanttoskirtustariffsbloombergc",
-   "title": "Audi Board Backs $4 Billion Georgia Plant to Skirt US Tariffs - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOSzU3VV9vTmgtcDhXWFFXSXozb3REbl9MZ2gyZG1UaFdxU0RuZ3N1ZUdTdzV1ZGNTbUJxWWYzejJ5TmhrRXJYd2d1NUpLWGkwLVNPYlVhMzZPMG1MZkVVdUlXZ3I1YXVFeEwxOXJQNDMza3FCbzJWMldnY1NmVDZMQmYwX1ltaThYZk4ySmxGeDlKMXVBNFdvNWdGa2g1aUhaNmZaUEU1M1A0VVhPcUZzbg?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
    "key": "opecscrudeproductionslippedonsaudisetbacksurveyshowsbloomber",
    "title": "OPEC\u2019s Crude Production Slipped on Saudi Setback, Survey Shows - Bloomberg.com",
    "source": "Bloomberg.com",
@@ -233,108 +65,276 @@
    "pts": 20
   },
   {
-   "key": "amdisunderscrutinyoverchinabutanalystssayitsnotanothernvidia",
-   "title": "AMD is under scrutiny over China, but analysts say it\u2019s not another Nvidia - CNBC",
+   "key": "rbaboardleavescashrateonholdinunanimousdecisionabcnewsheadli",
+   "title": "RBA board leaves cash rate on hold in unanimous decision - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+   "source": "ABC News & Headlines \u2013 Australian Broadcasting Corporation",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOZXZEeS1IS1VOSDR1M3RSTnBlU1UyYXRzbEt3cW5rd3lpRUo1Y1hmdFUwZlZRMUhrVFEyRjdsMDA3bDdVbEFCSl9UZmowR2xJNUNUWWZiQzd1dEVVNjZuMUFLdjNDal9qNk1qZXlUeEE4RVJhckZna0JBZGdsUk11cGhucmlzWURhLTV0dlk0OEhtcVdVeDJjaw?oc=5",
+   "themes": [
+    "rates"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "rbaholdskeyratetogaugeimpactofearliertighteningbloombergcom",
+   "title": "RBA Holds Key Rate to Gauge Impact of Earlier Tightening - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOal8teXhzal9WWldmcDlnelVpQ01xMVNsOGtwN0lFWG9fNjlnTDQyTVVYWVRPY21CLUw4QVlXUHJoYXhySmJOQjZsdDlKQjFDZ2tFdGRndlFlanZsSWlTM0NRd29MVGZnWlJkQWJOZW42SGxnaUxDeUxiQzFJbi1WY1NmZjUtMmFjOFdIaGxmbWFtd3NYWXlGc1NCUkJNaElxS1p3MGNsSXdYbXVQU0Y4OWRKUQ?oc=5",
+   "themes": [
+    "rates"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "nvidiachipsellersfavorusdatacenterdealsaschinacurbshitsource",
+   "title": "Nvidia chip sellers favor U.S. data center deals as China curbs hit, sources tell CNBC - CNBC",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE00TnFLRlh4ZnY5c2o2VFBiNzgyeFRSMmk2ckNENUgwdzA2YnN4RWlpTC1aS0UycFF1X2JmYXJsc245MjVnSTA2VFVSQ2RHdnc3MW9uUFY1NkxaSjk2MEE1WF9nbWlmbGxKV3A4RTdhV0JhMkY5clNIcdIBfkFVX3lxTE53UG5VUnktMjB4dDhuaUQ3VUozMXRpVFNOcl9Ram9ZNDRNUkJyN3p0Y3hDNmwxU0duSEZxVmZtYnVpQ184ejhBMTc0UkFYTThnUXB6NEhBb2owaWk5VG12RTN6TERLdkJTWC1mbmxzMmNHWG4wbjlSN0dyQ25qUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1KVUhKWlpadXBRTFhjb3dtYTRSVjl5b2dsS1V6eS1fUWJRbzMwV0xMSHNCandJV0VlZW01WDJsVXFpRGh5cjgxZnZQU1RQNzM0SDVGaU5tRDJtbHJlbUs1Yklqci1zSDVqYnFqdFVROW5GbEZNRUFGSTNLSG7SAYIBQVVfeXFMUGoyeFNWMVlVdkQ5NGlzNlZMNjZjRDdMVEp5Y3gwVU5scjlLOVJWcnB0LUNkemRCYWdxdTZMaVlxU2x3LVJHNGY4SzdEek92NFdwczFKa25oQ0VwaDNQWkJnUmh6cVlmSzZZYWwwRk1ybld4YVh1NE9QVkpCOHBvVXAxZw?oc=5",
    "themes": [
     "semiconductors"
    ],
    "trump": false,
    "trusted": true,
    "pts": 20
+  },
+  {
+   "key": "draftpentagonorderthreatenstocutoffukrainepulltroopsfromeuro",
+   "title": "Draft Pentagon order threatens to cut off Ukraine, pull troops from Europe if government shuts down - CNN",
+   "source": "CNN",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxNN0hUTk1rcGdDeF9IT2kycEJRcUxReGZTQl9zbVNEdHpOcUU1dnVuMFkxbENOYVVTOW44Z0NzdVJ6d094dTJ1cTZrYnk3MV8wUUs3dm5SZWNydkFCeWJYYzRvOHpVLXRLOWNOOEtJVDdoLVJPQ3lhczBsLXFmSEpjYg?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "viasatsecures80maustraliandefencesatellitegroundstationsusta",
+   "title": "Viasat secures $80m Australian Defence satellite ground station sustainment contract - space & defense",
+   "source": "space & defense",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOdzEwbzU2QVNKNzB3RWNJV3AwbmtralpweFdmUmZzQjA1MVlkNktteTR6anpXOGpncFhRNHM3dHp0bldaVmFrMlV0YXN3SDhxUGRVWkNjaUVnMzVYQktRc0ZqSmotaGtNVDVIa2JPTFNJMTBNRUZScU5oN0JRamt1aHBwNGRyZTJVZVVnZEI1TDh1cExWUUZpU3lYVVQ2djJ3WlFxUDFfaHhzX2JZT0RLaQ?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "hypersonixwinsuscontractforseconddartaehypersonicvehicleaust",
+   "title": "Hypersonix wins US contract for second DART AE hypersonic vehicle - Australian Defence Magazine",
+   "source": "Australian Defence Magazine",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxObjFnSkV1OVRYU0hHMXJ2cGhBSkxpXzdNa2ItYzlnbmVFVmxDaGN0MkVTc05sc1h2M3pybmdFYWRVZ3NtalBBa3dhWTMxMXl5Wnpfd05tZE1OMEsxaEFzTDBSOEhuamdaaDg4U0VnVE1nUm02U3NEd2t3bUozTy1VdUdfcU9OMk9HS1dyM3d3a0o2YXNUQWNnZDFwNkc4bThZZ3JtZWM2VE1ENnVhSFdVYXNB?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "viasatwins80maudaustraliadefencesatellitecontractinvestingco",
+   "title": "Viasat wins $80M AUD Australia defence satellite contract - Investing.com",
+   "source": "Investing.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNSm5hR3NqUkpKWGJaRDY1WmZaZUxBN21BWFJpczVkaS1fTmR3TUlwZFNMVjZvR0NtRVFfS29iaTVhSHlDTVBOZjRrQUN0blpCaU53WHE3cTlVM0pfaUd3Z1pQWTJmTG91amF3SUtZMi1DdzdzRWZTVnFiVDY3cVFHUmNPYU94bmo2NlhOOUgxMnk2Ymg5RXIzOWRRcFRwVmZJQ2hUVnpzaUlaWm1DYWVrbFM0NA?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "viasatwins80maudaustraliandefencesatellitegroundcontractstre",
+   "title": "Viasat wins $80M AUD Australian defence satellite ground contract - StreetInsider",
+   "source": "StreetInsider",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNMkNIcFlfS1hVOU9hbncyQkpyVXZ1SWlSZkxIZkwwbE1uWEpTRkI1S1otc0JRdUJRRURuNDNOYkphQkQ1RGM1VUVfMW1GUWM1elR2YWFfVFAzeVlKaUVKdnhFQVp1MTdOOUhUSWhLQkdicktuS3RJbGNFcExmQktsdzlYR19QRnE4RWVvcTZJOGRWaXNnVW9jZGpUZ0pBQng4dWZFX2dwa2hvNWpxMXJVQjNQbUsyQ1pydlhRdUVJOTFUQWU2?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "clateralwinsdefencecontractforbattlefieldbloodtestingbusines",
+   "title": "\u00e9clateral wins defence contract for battlefield blood testing - Business Matters",
+   "source": "Business Matters",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOTEU3akRfbFpsUWZlRWQyeFk2T21FUExtNXBmc1lPTm5DZHZMS1BSWWZyak1YY1VobmJjNjlkdEJEbWtYNDh6MTNnRjVwSGRraUQyeW1PeXZ5QmZGdDFJdXM3ZUVtaXN6NFppaDdFMFhWTGpVOXE1VHhWajh5R1NCd3UzWW9yOEo2ZkhSRi1oWnY?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "manchestercitylawyerscitejerseycourtrulingindefenceagainstsh",
+   "title": "Manchester City lawyers cite Jersey court ruling in defence against \u2018sham\u2019 contract claims - Jersey Evening Post",
+   "source": "Jersey Evening Post",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNU0FncnctS1hLRDlmSElqN2U1WDZTM1lxNGd4ZDdrRXQ1ODhaQkRyOGJJeDEyeGhUd3JaSURJV09yR1J2ZVdkaVNMVmVSTUdUV0ZralQzQ1hkXzM1VUd5MDQ2dDgwVjJKWGNBQUNNSmJCYVN5YU95QURpajRUcFhxdkFlQlZPREd6MDdKWUdFNWVpVFgzMHNWQXBtUGYtY1R6OFhHS25XWWRHVzZBa2lmUVJWT2VDQlZWTGlWYTg5TTFFdGN3MlRXNlpTOGNPU09E?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "dominiondynamicswinscontracttobuildmcmusvforrcnjanesdefencei",
+   "title": "Dominion Dynamics wins contract to build MCM USV for RCN - Janes Defence Intelligence",
+   "source": "Janes Defence Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPaEhxSFdiUXZTbnhtMmRFbUhoeHJoQkZDZzdfZU1YcTNDb3JuWHY0S1BuSm5Dc2hhdkFJdHd5TDNDSmhCQ3o5WWl6ZFZ2UHRBZi1nOVg3WmJITzFadEpxWjA3bkZOY00yYV81aVRGaXoxb2JPdThXbEdxTDBHakp1TndSYzBZRDhiV29zN29XWUF6QVZfTlhNa2JsbjB5dDJjLTJzaXBuNDdob0hoSnQxdThUdGYyVGY2b2VOT2pGQWh3MTA?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "munsterdefencecoachdenisleamyhassignedaoneyearcontractextens",
+   "title": "Munster Defence Coach Denis Leamy has signed a one-year contract extension. - wlrfm.com",
+   "source": "wlrfm.com",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNU9nNkQydXdmLVFtV1dTZnZxbTBHeFJWR0lFdW9nSGU5S3FibjFHV0dya1otVXk2Nkh5VEZJaGRGUFc4WVZXWDVzZkxOSU13LWctbTdKWEFXMWYzclFnUkRwdURoRThPdk9nRVRZODcyRE00bTQwUjBEOUVpZWxaS3BqcXhnUzhwUlo1U2ZDZ20tYVE0UnNxSWJvTWFNRmRJSkI1TzFkOFVvdG8?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "kingslynncivilengineeringsupportcontractcoastaldefencelensfo",
+   "title": "King\u2019s Lynn civil engineering support contract: coastal defence lens for engineers - Geomechanics.io",
+   "source": "Geomechanics.io",
+   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQOFoxR21LSC1KU0M1eDB0MFU3eWRwVWVpNUVmRmU3Z25QQnA2ZGdhbXBPX0RMUnl0T2pwZ0t3Mk42eVdER2FGbUtBdm9qYi1aUnB2c0NZalM1cWptVHRQX3UydEI2YTRENVdHbGRaVWNOcVZLQ1FZVDdqV08wM3FnbEtyODBTLWVRN1I5aWQ4bmR6bGt6TGJfeHEwMlRUc2dGdUswV3V2STFmaFNNUl9PODBrT3Jrc3ZTY1VUTUhB?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "germanarmyreestablishesarmyairdefencebranchdefensehere",
+   "title": "German Army re-establishes Army Air Defence branch - Defensehere",
+   "source": "Defensehere",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOVnEzWGFZZ0RfelNlNjRIM0p2NmlNVFd6UVFiVy1BdFJwVVNPWUFGUTRFdHVOSzd5Yk83UjA1MzROejNSQzd5bEdSTW82cWdlb2NGTm91V2tpcFpCc2pkZGw5Q3V0VFRBUUN5blhsUTZyeDAwZlBjRHBBbk8tQVVIcTR0eXE?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "indianequitymarketsopensubduedasdefencegroupwinsadvancedairc",
+   "title": "Indian equity markets open subdued as defence group wins advanced aircraft contract - India Today - India Today",
+   "source": "India Today",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxNUm1PMWs5emtGWHByRXg5alp6Qi1BNWFSUjRmWE9lcTI5M1pTNGdXV180Nl9Oa21uQkYybm5kVHZuV3d5b2l1Mi1IMTRiMzNEZGhNU0lJYllzcnp3SkxQUTBNbzNUQy05LXBNbUx1aGZxQmQzdmhfejVQT18yZjBrZTMyVFNXbUtseXNiUUs0UlM0QlNmUTlsTVdmTGswTXA5anhEVXBKcXRUSm9qX0pLejdpRlE2a3E0RTBtbVFiZHdNRlpoTFRQV2dpTkRrVTZiVTN0ZTNNdVhtZ3NXMEhndkV5MWvSAeoBQVVfeXFMUE80OXJrUURnQ3lkbEYzcEVhcEVqS3NnODg0X0dISWY2NjMwOExEeVFYNW5XM0F2S013UlJEY1NESzEwRFYwcmtXMlhOT0N3WlRSam1xMk82TkVEUTRjNjVhYkFGNS1uTk5Va1l5d19tM0VLck1MUV9uWV9aUFVoMGJQRmMxdTRfdF9UMWdScFl3U1h3NWsxYzc2SC00YW4tQ0tnY0ozQ3JqaVk2V2xWMmJpcHVhSnl1dTZ3SUFKSWtmS3pLTGU5NENEZklwazZmbF9rUlZJZ0hZbDZQcXY2RnpPbk9pME8tSXFB?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
   }
  ],
  "rejected": [
   {
-   "sym": "GLD",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 81
-  },
-  {
-   "sym": "ITA",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 80
-  },
-  {
-   "sym": "XLE",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 65
-  },
-  {
-   "sym": "FXI",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 80
-  },
-  {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 80
-  },
-  {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 77
-  },
-  {
-   "sym": "IVV.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 73
-  },
-  {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 72
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 72
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 57
   },
   {
-   "sym": "XOM",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "sym": "ITA",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 72
+  },
+  {
+   "sym": "GLD",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 73
+  },
+  {
+   "sym": "XLE",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 57
   },
   {
-   "sym": "CVX",
-   "why": "stale quote / market closed (last price 336 min old)",
-   "score": 57
+   "sym": "FXI",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 72
   },
   {
-   "sym": "WDS.AX",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 65
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 72
   },
   {
-   "sym": "STO.AX",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 38
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 69
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 512 min old)",
+   "score": 92
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 71
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 90
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 92
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 336 min old)",
+   "why": "stale quote / market closed (last price 1002 min old)",
    "score": 72
+  },
+  {
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 55
+  },
+  {
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 1002 min old)",
+   "score": 55
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 510 min old)",
+   "score": 90
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 510 min old)",
+   "score": 70
   }
  ],
  "paper": {
@@ -348,7 +348,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Tue 08 Dec 2026 01:35 PM AEDT",
+  "last_scan": "Wed 09 Dec 2026 12:41 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
