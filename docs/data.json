@@ -1,14 +1,26 @@
 {
  "mode": "LIVE",
- "generated": "Fri 11 Dec 2026 04:05 AM AEDT",
- "fx_audusd": 0.653,
+ "generated": "Fri 11 Dec 2026 07:31 PM AEDT",
+ "fx_audusd": 0.6521,
  "signals": [],
  "events": [
   {
-   "key": "congressrejectstrumpsdepartmentofwarnamechangeabcnewsbreakin",
-   "title": "Congress rejects Trump\u2019s Department of War name change - ABC News - Breaking News, Latest News and Videos",
+   "key": "trumptariffserodingusstandinginglobalsouthsurveyshowsbloombe",
+   "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRlY0MGNVeW0xQXF4UTBWc0Y2X2ZuODFub3NEbFlJRXpmbVdyT0RzQWczVEJ5RDNUNF9ucXpScFhwSU9YcVF5UHlCaU1HcmhnV3ZpWVlEY2lOVDFtUUdZTm51VFExY3d3Z3h1dFZsWG9mVWdvRlIzSDJPcHFhUnBXRl80U190R2pRdG5wV1A1UXMzZFBUdEJvZEc3MmZFQktUVU1ONXpaS2pBd1J0VHFPZm4wZw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpsettoimposesweepingtariffson60tradepartnersabcnewsbreak",
+   "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
    "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPUEx0dmF0VWRPWWIxTU9ndkFhTy1qVTJ1VEZaWk9WbWlTTDZuNHFYQnJJUFktcUFIN3c5S2Y1NTdaeEZuNDFmWldtd1Q5ZVV3bTUycU5nVTZuck1EZ1N2Mld1a0JMR052RVZkVmxvSVJUVlNyT1ZSZ05TT0QtSzUtc1JiaXZKN3JVd19MalNjNzNraGUtSzU3adIBngFBVV95cUxQVWtSaUFYYU8ycld3emVGYnhzODJwQXlWUDlLY2FjSlV6cnpVRVpYMUVmTk5FeDBMdWV6THlJMFVDNXRNa1VicjhabExjR2hkLTU3cFZSRmJxUnJwU1oxT1NmbU5uNzdOd3dRc3NBVzh4bDhndGNxc3EzNFhBUFBDZnJLNER1djVqb09JWC15UFN3RkUtN2lVTDh5UjVoUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -29,10 +41,10 @@
    "pts": 30
   },
   {
-   "key": "modiheadstoeuropecanadaformegatradedealsundertrumptariffshad",
-   "title": "Modi heads to Europe, Canada for mega trade deals under Trump tariff shadow - Al Jazeera",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOWWNmZE1hVFFvM2dEMXkwMzJGNEttUzhyWmY0cUdYNHlDZ2lnTXRTNVVYVzFGZlB3WnNhZV9RTjZ3aUdGWFNGcWpQNF9weTdpdUk4T3o1NTU5U244U0UxczY3a2dHRWlFRHNQQ1o4LTlkdGd4aGcwSDhvNGtKZEZodmVOLWRQZmREYjZPWngxcEw2TUFCSGhCUTlGWmd4d1RFZWVkNl96Y0FSTWpoVVNnVk91QmI3WknSAbwBQVVfeXFMUHE4M0R6clFmeGh0dUN3TnRGdDRPS0ZpNmlFNVpkMlNMUzFDSGNJc2Q4QzZPUjJzYms4WC1qRE5sRG9ZYjdwc1FabWk4eDNvSjZwdkpQaVdkYlZjeFhlbFB0RHl1MHAxZUk1M2JXdWd0MWdWU2ppNE90dUd2Njl5MFd0S1pJSkFyX29jaEVmRXctZWlMTWV5SHFEV0VWRXBHVGt2cHl1QkduZE91dTlnVGhPbFRYM1ZvNENjblM?oc=5",
+   "key": "aiisburningaholeintrumpstariffagendalowyinstitute",
+   "title": "AI is burning a hole in Trump\u2019s tariff agenda - Lowy Institute",
+   "source": "Lowy Institute",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPWjhRcnpsTFhrZXQxWUpES3g1YVhyS0NvRXRZVGFuOFpDWTBLYVlXV05ueWpZR0RZdllVUkZPbWV4YmdPWkR2bHVxVlBMaWg0enRBUy1qWFI0N1BKdUp6N2p2dGlhaVBha0pWZlVTTXRzOFdpVUU0MVJGYUNQQUkyMzNhVWx5Z2I3ZzJUNWF5LXNBaS16U0E?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -41,10 +53,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsnewtariffsshiftfocustobalanceofpaymentseconomistsseeno",
-   "title": "Trump\u2019s new tariffs shift focus to balance of payments; economists see no crisis - DD News",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkdqbWtnb3VkSWpPNWFYMkFYa09RM203MTNjLUQ4XzNJNjBGWEtQOUNVT0V5ZEVyMEp5bXdmQ2tieUY0UVNBajk1dmFlVHJDNVpNeVJpRmJGb3o3WlUyRUQ1RVV5SHJPSDFTYzVwTkF3Tms2Y0xJZ08wWnZUc2VueXJvdGV4emx3bVNkZm4tLWpsR1NNSkZKdmlJSmRDODVISkFhRlpMTQ?oc=5",
+   "key": "trumpsfailedimporttariffpolicyamericanenterpriseinstituteaei",
+   "title": "Trump\u2019s Failed Import Tariff Policy - American Enterprise Institute - AEI",
+   "source": "American Enterprise Institute - AEI",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9UMkdXdTFpQlZBWTZvM0pFdlFKb18tbnhUeXpYV1AwbE1naG5jSWNncmc0aVIycHd6U1phSThpOVJ5MXZuMGlEY3h2V1J4aXBJWkhFT1VVVFFFTWxFUU83TEllVEI0ZUJRb1Foa1JRR0JzalE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -53,10 +65,10 @@
    "pts": 22
   },
   {
-   "key": "vitnamconcludesustarifftalksashnifasttracks920milliontrumpto",
-   "title": "Vi\u1ec7t Nam Concludes U.S. Tariff Talks as H\u00e0 N\u1ed9i Fast-Tracks $920 Million Trump Tower Project - The Vietnamese Magazine",
-   "source": "The Vietnamese Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUE1vM3RocGlsOTlfTDhhNGV0UlVZdE55eC1VTmtRUWVrc25QTDh3QzQxbTJnTS0zODNSZmpnQ3BwMURlUDQ5dUc2elBFcGo1bGFLSWNxTlRnT0VnaF9ieF9LUFo2MVhldjdaZGFvUmJRUWg1MHpFX2dZcWlTa3d1XzIzR05vRG8zSmtYb0NXeF9NempTOU5oVTJUdV95VDBhYm9UZDIwVVFtcDVaZXJiZmZlcHJNR2lPUV83aU5iV2Z4UQ?oc=5",
+   "key": "trumptariffsandtradereformbrusselsandbeijingscommongroundcgt",
+   "title": "Trump, tariffs and trade reform: Brussels and Beijing's common ground - CGTN",
+   "source": "CGTN",
+   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOQlowemVaNnFseDBNSTNFYUowdFdYVFBKZU9MM216a3NZNV9mbkN2M29QMVNheDVBclllaEY1R1dfMDVpNUhDN0tqMU1iQUVkWXctSFVNZGt3RVNMZzdTNnVtWTFUb2VyZVRVaHFNMGQxNG1xeEkzUWV2UTB2RTZhUzMxdXNGaGhod2lHeEpOMWIzc0RocTVReDJvUDgxODU3ZFh5Nk5ZREJSQ3VDLVo3M3luZXpFQ3RZc1hfNkNUbFN2VmV0Skx0Y2dtYkJKTmc?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,10 +77,10 @@
    "pts": 22
   },
   {
-   "key": "trumpstariffshammerindiaandchinabruisebangladeshbutfailtosha",
-   "title": "Trump\u2019s Tariffs Hammer India and China, Bruise Bangladesh but Fail to Shake Vietnam - Apparel Resources",
-   "source": "Apparel Resources",
-   "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPMlFaMjZYX2kxbWpfMnJQSk04THlORG9URXd6Ul9MVDEwN2FtazFnMk1INzRXWnlFX3FHSFhvd1RLQkgtYXJRREktSjdkemFwVUR1MVc2WkpNZmRMZUNkRXZHZjdOWnN1Z2xjU1BiMkZoT0w2aHN3WktSWXBFZnNqdnhEQnVVdjZmTjFvaXRiZ3ZkMVB4dmQ5TTlCQ20tOVN1RTlEZ184ckYybi1LcWpGbkdQaEdwY1BaUEYwMk9rWUkyWkJFNGVlM1JSeWtlZ1k?oc=5",
+   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
+   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRxaTROTkdRdkg1ZXl3WFdSMEtPQ2M3b0xZdTdtU0tUTUxFelBQTXNFTVp2dzVmLU1VSGZKWWxXZUNZd1pqcVdWT1F3LXJTa25qUDZ1aGFVdjYtcGgwYnVaUmEycTJzLU92OWNoWkhGTzBnU2J4aDExc20wU2NUUklWcDRSWmVhVk9IZ3poOVhLeFFKZ1pMMGxrUlZ1eFBfX0dtMk9ZZUV0aUhROVFrSnk2cVdUeDJX?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -77,49 +89,24 @@
    "pts": 22
   },
   {
-   "key": "kashpatelboughtriskychipstockfundthedaytrumppausedtariffscbs",
-   "title": "Kash Patel bought risky chip stock fund the day Trump paused tariffs - CBS News",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1PUnBTcmVKYVh2QXZVUk1oOEtTRTRoUHctTVNsc2FzblRMcXo3MnNZYWE0cDFaN3h4VlNUd3FtS2k3bldCTmhnakMxODZBdFh2OTFhbkloMV9ERUtRQlh4ZXpMX0txMHBiSEpBdzRITHdzSlpCb0N1bjRn?oc=5",
-   "themes": [
-    "semiconductors",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsmaninottawasays50canadianautotariffsareahighprobabilit",
-   "title": "Trump's Man in Ottawa Says 50% Canadian Auto Tariffs Are a 'High Probability' for January - AutoSpies",
-   "source": "AutoSpies",
-   "link": "https://news.google.com/rss/articles/CBMibkFVX3lxTE9RQzNPU1dRRWNaZjdyZnRXZWNNSkhPWHhtWkQyOWtycVVNWGIzdl9GZFNPbDJBZDZiV0VXRFR1SHBicU45V0Zkang4N1k2N01FXzl3M1VreHJEMzBNRjBjMmhfUWhGdzB1eXpBUEJn?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "migrantcaravansinmexicobreakupafterdonaldtrumpstariffthreatf",
-   "title": "Migrant caravans in Mexico break up after Donald Trump's tariff threat - Fox Business",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFA2UmdvM01ua0ZEYV82a05Vcm5lMWFHczdKNURfQktCZXdnSjdISWtZUjhxODRLVXF5X2tCQXZ6ZFByUzdtX3VHSU5Zdldhd1VWZ3lJYnBtMF9jRFk?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "fedhikesinterestratesrudelydefyingtrumpsassistantopinionusat",
-   "title": "Fed hikes interest rates, rudely defying Trump's assistant | Opinion - USA Today",
-   "source": "USA Today",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQLWZFbHJleXVUVGVGZjM5c0FWTlNlMXppdmRYenBsX3hlVXJwdG9aSDBWVGpSdlBIQm9yeHU5Z2EzUjQ3QjBkcjRxMnZMMlNiWGdDdDV6eXVOMWZOS0RLRy1EUTRtcERLdTBlTjBKRVFya0J5X0RuY1psSGNoVmhtc3haNXZzNElpWGMwcnZSb1VlUFhxeWhab1loNkVvLTY0ZE9XRTFLMzVrVVV4RjBPcw?oc=5",
+   "key": "trumpexplodesinangry8wordtruthsocialmeltdownonfederalreserve",
+   "title": "Trump Explodes in Angry 8-Word Truth Social Meltdown on Federal Reserve Interest Rates - The Daily Beast",
+   "source": "The Daily Beast",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGlJM3g3Mzhqdlktd3FKbTdiVDYtVkZSX1I3Nk82dDEzam9Xb1BDVy0tNzRZMkpFMGpiLXZJOVA3WjI5MnN1VUFqUEJUbGpqeVpiRzZqcHhvd3F4VEZ4SDFzeGdxeGNsT0FILTYtS3ZRUGozNnNGb0xYWUNCUGZ4UWo1d0tmejZoc2FKOGtrbnBoQ0hSazNvcFBXNnN3bHhHU0RvOGI3UjFQOFBmdk9GV0lMYWFaaXc?oc=5",
    "themes": [
     "rates"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpmediahitsanotherrecordlowasbitcoinspriceslidesforbes",
+   "title": "Trump Media Hits Another Record Low As Bitcoin\u2019s Price Slides - Forbes",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPNlZwVlJueVJGVWxnSmxQcTJlYVNDMHJHa2gwYjRkTzhHMmJuYUdnS1dqSGdVeWdGUXU2Z0N4UmwtekF0RGh5TTdlS2lEZ3FFdVJheTNrbWV4cENhanEtVk1acUsxQnVDbmJVYTFXN2k2MEpPUFIwOWxkYi1KZzFvbTJkQkJKZXZPQUY3RVJCekFiQmVYQUZJcVBwWWR5UEZtZzVXOWY3SUFGM2lXXzdjRm1KTQ?oc=5",
+   "themes": [
+    "crypto"
    ],
    "trump": true,
    "trusted": false,
@@ -138,10 +125,10 @@
    "pts": 22
   },
   {
-   "key": "fedraisesinterestratesdespitetrumpscallforacuttimemagazine",
-   "title": "Fed Raises Interest Rates Despite Trump\u2019s Call for a Cut - Time Magazine",
-   "source": "Time Magazine",
-   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNTJnLXA5T1NpTGF3X3lFTnJqT0RFdnVkQl9nMm9kUFI3MFM1UDNpcUZybzVvaVpOM05oWF9sQk9SVjdBWE55U3lmaUh1MFJpd0dlZThGdnpUR25JSkJtNFlsNGxxMzdJR0ZPTkp5RWpUWmdfRXkxRTQzYmRhclVBME51RTJBeHpPcjhTaFFhRTZjTmhz?oc=5",
+   "key": "trumpblamesfedsinsaneratespolicyforstockmarketslidethehill",
+   "title": "Trump blames Fed\u2019s \u2018INSANE\u2019 rates policy for stock market slide - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQUkk0TU42TjlHQ3FGYTRodENfdmlWNjlaSXh3NUloN25yS3RpTDBYR2w5VWp2T2hKOWN6WjdaMy1QMjA3RmFHTlNHdWNqNk8zTHdvNmIxUUJnS0ZtSFV1enE1THE5MUwyUHhJTDVMWS1lcVRKcVNpZVBiUWd6bUFFZ3pIdkdKOUXSAYwBQVVfeXFMTlZPX1BlUWtHQzlsYzV5UGt2ZVoydFMxeDRwcTNFTUtpWGtJbGdleW9qbkdjX2R3ejVpa1hmai01NWJjZWx2NFFvTG1TNmpyOEhIMUxOY2dzRVFBWWRxWGdnQjd2YV9FcE1lX2VFNG4xeGdsSGhmYjJNT3E0OElQWjlFT3BQMGZwbTdaYmg?oc=5",
    "themes": [
     "rates"
    ],
@@ -150,10 +137,10 @@
    "pts": 22
   },
   {
-   "key": "trumpfumesafterfailedpressurecampaignonfedinterestratesnbcne",
-   "title": "Trump fumes after failed pressure campaign on Fed interest rates - NBC News",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQcDBtTWdGOHFDZGVyWkgtTnlxMXc2T2ZWZ2ZGVE5WWlpnajNnODFzTl9XckN0TmQzY25qNzBEVkxOYnRfd1NhTkV2X2R4UUxrOV90RzhTODNuV09GckN5VFR6QnlETklzX3psN2ZzbmFpNUdjWlVMOGV1Vm1lTVJQbzJHOFdYcFo4WDRTX1VZc21CR3QtUm5USHR5bWtKXzFIOEVPQmZ3SHZYNDdjSlVFOGk2X0hEamkwSjE3TVJwYw?oc=5",
+   "key": "trumpblastsfedoverratehikewhatitmeansformortgageratesbergenr",
+   "title": "Trump blasts Fed over rate hike. What it means for mortgage rates - Bergen Record",
+   "source": "Bergen Record",
+   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPSEFjNHpCajVKOEVqWmNHRHBsVWZxT2tKRU1BMWNQaFFraUlONHE5bkFFZDJuNDlRR1RVa1htekRPUlM4UWpsZ2U2ZUNlcjJ4aGJnU1FienFkbjlUVFpIbDJoWU9vYkxPaGN1R25HY1BWSVo2bWtBNVNXLUtvWEdlTHRQZU1sM09iWkYtejQ2Y2R5b24xdUFZYVlybGpva1dZSmxIX0J5dUpoNXpGdGwyYlQ4UktTMzNLNkp5Vy1tNU0zWnk4VGNtemZTR2s2NmFNOEF5d3lGUldjejIyNFEwbTBHbmQ4ZHM?oc=5",
    "themes": [
     "rates"
    ],
@@ -162,12 +149,24 @@
    "pts": 22
   },
   {
-   "key": "trumpsaysfedhasinflationyipsafterdefyinghimoninterestratehik",
-   "title": "Trump Says Fed Has Inflation \u2018Yips\u2019 After Defying Him On Interest Rate Hike - Forbes",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPUGNWNnN3RVJlYXdxcFYtcnlBcHVIQmhpdmFuWmxjOEdFQkp1VmJON2pRdUtpSlpVS1B4R2JtcTF2c1FTOTV5eFUzMEthTXlOcXRpY240am1wUU5Rd3pTR1lzZFZjdHhfRDhDUkxRelY4Yl9BRmRCQUhIZTEzR0UyZHJmdmRiTzlWTi1fVHdNcV9jZS1oSVpnenh2Uk94RXRIUVVYbUVaMzNIU1V1RXB5WE5NcVIxb1dUa2I5SVlpOHdfTU8t?oc=5",
+   "key": "trumpsaysthefedisdoingeverythingpossibletokilltheeconomyyaho",
+   "title": "Trump Says the Fed Is Doing \u201cEverything Possible to Kill\u201d the Economy - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkxkc2pOeG1Ea1ROTWhuQWlHUndSaVJBa1FmWkU3Q0F2REQtbHZ1a09DNFJocWExUk5ydkd2N0U3QV9oMC1yUXE4eUt4eXRCTTdRckpkMlphRmx4QWQ2akFyQ2FKZzctZk93LV9HWldLTDF5QU50SHJRU05qT0xxN2dDcFhmOUtONjVzNkllMy1LVnBNdTZkTWlubHY?oc=5",
    "themes": [
     "rates"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpmediahitsanotherrecordlowasbitcoinspriceslidesforbesmid",
+   "title": "Trump Media Hits Another Record Low As Bitcoin\u2019s Price Slides - Forbes Middle East",
+   "source": "Forbes Middle East",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOdE5ZOE5MSEJBdW5UWDcwNlp1Ym5RQ25ZS1VyYTVOWVJ1U3h5X0FfRzl1NHFzaUdaUmxxam5IWm8yNzZnOVRRaE1uTXpBZDhkVnhoclBiRnRlTnB0aW0wWjNka3hPV2l2NXpuQ0VlcXMtTUlYbm1rQy1qc1ZLZldqaWdDN1RoNWVjRlZQcjdvd2owTTdOYTdncW4yandhU05HLXhjQXZB?oc=5",
+   "themes": [
+    "crypto"
    ],
    "trump": true,
    "trusted": false,
@@ -186,10 +185,46 @@
    "pts": 22
   },
   {
-   "key": "donaldtrumpinsistsusmustfinishiranfightasoilrhetoricescalate",
-   "title": "Donald Trump insists U.S. must finish Iran fight as oil rhetoric escalates - Muslim Mirror",
-   "source": "Muslim Mirror",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPX193elBpc2U4QTVaUlprYmNTWmtLNU9UWFgtMGRTUENOMUlCNjBSWlZLVlcxNUwzMDJUcnJaVVpuZ0dzaTVUQk12R0d2NFFKZkZ6U2FreWd3Mzk4NE9jTHBaZ2hBNkpwYnBjNEl1Y0pKZFlYS3FsVHUtR0Z0RmdRQ2hfN05EV1ptUUQ4MzFNT3ZoOEtmREJfVFdURGoxQ3Bx?oc=5",
+   "key": "whathappenedtotrumpsplantoputxrpinauscryptoreserve247wallst",
+   "title": "What Happened to Trump\u2019s Plan to Put XRP in a U.S. Crypto Reserve? - 24/7 Wall St.",
+   "source": "24/7 Wall St.",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOMmZFTzJBQ0t1WEJhaEtIZWdDcWJka056ZHlmWldfaWlSek50V3NfRUs2SDlydUg2YVNNVlhfM2xwZVZlZXlTcUpXQ2Q5UlY2VnpMZ2ViVjVfTW9iMU04OWc0LUZNZWNvd3dHakhEaWZXWUNwVjV4ZEg2b2lVWm4zenVJUFRwUmhjLVN2dzBDRW1ld2JGcHFSNjByQ25yN0hDVmtyMGRlTUJ6c2R6S2trWTdRdTVTV1hqTTRQeUMzRQ?oc=5",
+   "themes": [
+    "crypto"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "watchtrumpweighsinonfedratehikeepsteinfilesbillaocssenatebid",
+   "title": "WATCH: Trump weighs in on Fed rate hike, Epstein files bill, AOC's Senate bid - PBS",
+   "source": "PBS",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOYlNScFcySlpHNUd6eE91dk1kSV83RUI2WVU2b29DTkF5bFpvM2plM2loMWtsUG45ODQ4cEI0dFl3X191eUdxQU1YRmxza0VsVFFiMWZfVmpMZXNTSXQ3Y214RDN6N2JYTVY5WEVmbElUNzFTeG9ja044TzJGaV9mZllmZTY3Z251YmR1NDNIS084SVhzdVFHTE10MmxhbjFnc0REUmNoWE01cXJaQ2FCZQ?oc=5",
+   "themes": [
+    "rates"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whitehouseconfirmstemporary10percenttariffforindiaafterussup",
+   "title": "White House confirms temporary 10 per cent tariff for India after US Supreme Court ruling | Akashvani News - News On AIR",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUVtOUxmV0ZtMHh0M01NWDRQN0ItVlNBd3ZvZVI0bUJLRnEyT3p2Xy1Hb1N6ZDdmME1LVUt6NzRkNzVyTmdydGxQS3VkSm5iTWY4N0JOWThfLWw0Y0VxVkFDSTZrSzhSZHNiZFZpQmVaai1JOUFqQVQ2MmNNREVRTGI2YTJ0NmVYY1VPSHNoc1g2bWxRU01jMFVtWWNtMVJpWXFMbmhWOA?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayshedidnotjumpthegunonsouthkoreaalaskalnginvestmentan",
+   "title": "Trump Says He Did not \u2018Jump the Gun\u2019 on South Korea Alaska LNG Investment Announcement - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOVmRIa2xUQ0p6Vk9VVVpESWc1OHU4WjhJWV96LVhreUNVbTk0azBub2RhLTdYQ0cwdWYzUXZfUjUwNzdnY2g5Xy13T3lrWjcwcG1tWWIwZks5dXpfMHN3cnZsUDFNNjJ4ZDNzSzhnNGFlc25XblZFTjlsU0NSWFBFbU84ZFdsNUZxLXdVMGZKemd3aHN6N29ncVFRMDdCN2xPbE81ejlOWVlVOHpieHQzbGRRa0g4QQ?oc=5",
    "themes": [
     "energy"
    ],
@@ -198,49 +233,12 @@
    "pts": 22
   },
   {
-   "key": "trumpaccusesfedofdoingeverythingpossibletokilltheeconomypoli",
-   "title": "Trump accuses Fed of \u2018doing everything possible to kill\u2019 the economy - Politico",
-   "source": "Politico",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPREduZkNJc29YNkUxU0RfcHhUblFrWHBVM0t0a3NWVkdCeHFlVzJYa2tpSWRjWkQzNFE1empBRUY2Q25MV1RtUFNlVlVyeDhMTllJTnV5UkZqSHJ4WWhsLVZwOFRLR0NCVGEzSzR1Y2dWUGV5S1JxdUZZNzB3aWxNNzlLYkFNNFdmb08tMTlGYW1xd1BLMjBFY05abTUzUHV5cXJ4NVo1Y1gxdjFpYTBNcFpYZmVHR3M?oc=5",
+   "key": "trumpwelcomesunitedarabemiratesexitfromopecenergynowcom",
+   "title": "Trump Welcomes United Arab Emirates Exit From OPEC - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPazFidUtOZ2Z0YUhOa1JCMTF5ajhja2ZyMk9UaGx1RkxvX0t5MkZJMlRrZllnYkdEOEl0T2c2bUxRTTVQbjFScEkwVXNNUTFzTDlidmg3OHVQaTVzU2RydERsb1VPekZYQVJoUnFVcE8yQXA2MC1KYkFNLXJZa0p6emNVUDk3b1NT?oc=5",
    "themes": [
-    "rates"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpblastsfedfortryingtokilltheeconomythehill",
-   "title": "Trump blasts Fed for trying to \u2018kill\u2019 the economy - The Hill",
-   "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOcWRYRXdVcmFVZlZMb1NxdUpfTEtSZFgwNnZGdmNlam9ELXZqTnptUUI2MTlOM25OVVVMLXpEXzhDTWcyXzg1cFlxTjZWNWJxcXE0RUQ0MHVZeUluaXlkWU5lbVFBTFdKajlJSkdxamZPc1ZvYkFYT295eWNGbUI3enJ1YljSAYoBQVVfeXFMTTY1cmVURnM1X2JheHRDUE1TSTlabzZidW5MdnpaUldIaVQtU2tXTzJrSEJkY0ZjNWVlSGpqdVpxb0VxWTJpODNYNkcwZ0RjUXdHSUk3NmJEYVpaX2dUM2ZiaS02V0RnX2VUeVRWblBKMEF5ZjJEcWlTd3ltSXN0anFiOThRTkVQS1ZR?oc=5",
-   "themes": [
-    "rates"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsaysfediskillingeconomyafterratehikewhilebitcoinholdsne",
-   "title": "Trump Says Fed Is Killing Economy After Rate Hike While Bitcoin Holds Near $50,000 - BeInCrypto",
-   "source": "BeInCrypto",
-   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1zUkFRa19neG1saTVvYktzNXdFdEdSbHhfOW5fLU83Q1N0bDBXXy05U2s0OXg5TGRPb3VsSlU1RWUzSjFiLW1MSFFqdGY2ZFQ5VW5yY25uNlhTTG1sckMzZDV2alZYSkVjTkxR?oc=5",
-   "themes": [
-    "crypto",
-    "rates"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "uscentralbankhikesinterestratesdefyingtrumpscallsforcutssbs",
-   "title": "US central bank hikes interest rates, defying Trump's calls for cuts - SBS",
-   "source": "SBS",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPZk1mY2F4c1ZNOTF0bW9tYmxONVo0eHRCNlVsTXR5SXVsanZic0dSVU9aWEhreVFibV9sRG9iZU8zdFROelMtNzkyU2VwbkllTDdpeTUzVUJBWk40RnhpWE1SYXR4U3RnVjF3NEdUbFotWGJyZ2xJY2RydFhvb3dobXd3NA?oc=5",
-   "themes": [
-    "rates"
+    "energy"
    ],
    "trump": true,
    "trusted": false,
@@ -250,103 +248,103 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 53
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 61
   },
   {
    "sym": "ITA",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 64
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 59
   },
   {
    "sym": "XLE",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 64
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 80
   },
   {
    "sym": "FXI",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 54
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 62
   },
   {
    "sym": "SPY",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 55
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 65
   },
   {
    "sym": "QQQ",
-   "why": "price not above VWAP and 20-bar average",
-   "score": 70
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 60
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 46
-  },
-  {
-   "sym": "NVDA",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 53
-  },
-  {
-   "sym": "AMD",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 54
-  },
-  {
-   "sym": "SOXX",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 54
-  },
-  {
-   "sym": "TSM",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 54
-  },
-  {
-   "sym": "XOM",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 56
-  },
-  {
-   "sym": "CVX",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 55
-  },
-  {
-   "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 716 min old)",
-   "score": 64
-  },
-  {
-   "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 716 min old)",
-   "score": 72
+   "why": "stale quote / market closed (last price 200 min old)",
+   "score": 47
   },
   {
    "sym": "COIN",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 54
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 72
   },
   {
    "sym": "MSTR",
-   "why": "volume not confirmed (0.2x normal)",
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 72
+  },
+  {
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 72
+  },
+  {
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 64
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 200 min old)",
+   "score": 72
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 202 min old)",
+   "score": 57
+  },
+  {
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 54
+  },
+  {
+   "sym": "AMD",
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 57
+  },
+  {
+   "sym": "SOXX",
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 57
+  },
+  {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 692 min old)",
    "score": 53
   },
   {
    "sym": "LMT",
-   "why": "volume not confirmed (0.9x normal)",
-   "score": 76
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 55
   },
   {
    "sym": "RTX",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 73
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 55
   },
   {
    "sym": "NOC",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 692 min old)",
+   "score": 55
   }
  ],
  "paper": {
@@ -360,7 +358,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Fri 11 Dec 2026 04:05 AM AEDT",
+  "last_scan": "Fri 11 Dec 2026 07:31 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
