@@ -1,6 +1,6 @@
 {
  "mode": "LIVE",
- "generated": "Sat 12 Dec 2026 12:55 PM AEDT",
+ "generated": "Sun 13 Dec 2026 03:24 AM AEDT",
  "fx_audusd": 0.6526,
  "signals": [],
  "events": [
@@ -29,6 +29,18 @@
    "pts": 30
   },
   {
+   "key": "betsontrumptariffuturnslashcostofaluminumforusbuyersminingco",
+   "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
+   "source": "Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "democratseyewaystorepealtrumpstariffsandrestricttradewarthen",
    "title": "Democrats Eye Ways to Repeal Trump\u2019s Tariffs and Restrict Trade War - The New York Times",
    "source": "The New York Times",
@@ -41,10 +53,46 @@
    "pts": 22
   },
   {
-   "key": "betsontrumptariffuturnslashcostofaluminumforusbuyersminingco",
-   "title": "Bets on Trump tariff U-turn slash cost of aluminum for US buyers - Mining.com",
-   "source": "Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbUhrQ0Y5ZkZPUTE5alY5bmtleDBrcTVDbVhaTVY2cUhaNGtTODlhT1FiY2dhRmQ5SjdBMFVpU0p6NVRTWVJhak94aFNGcUJzNVJ5d0I4SE5LcHV1TFZfcWRfbV9pWDhDUTAxVTdoTFJCYV9JODlhN09KSHBJcW1KenB6Z2kybFhIcEVDd2NULTJ1UHQ0enFJ?oc=5",
+   "key": "lilleyunleashedthethreatoftrumpstariffsyahoonewscanada",
+   "title": "LILLEY UNLEASHED The threat of Trump\u2019s tariffs - Yahoo News Canada",
+   "source": "Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc1NZYVVDUFVUckZfM2FKUHA1UldBeThUbWNHOHlLWHRRWkNIRWl4cXpWLWEzRVlzNkdvbXJfc2NuWHV1emZ1Y1VESnQ3N1FncE1wSXF4MWxCei1kcngtOFo3Ym1RVzVfS01qTXFIYWdUVzdRd3NfM19mdVBWYUtyWlZlVHI?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "theworldbracesastrumpscanadatariffstandoffescalatesmcgeevere",
+   "title": "THE WORLD BRACES as Trump\u2019s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "modihailsnewerawithcanadaastrumpstariffsdrivetradeshiftnewsw",
+   "title": "Modi Hails \u2018New Era\u2019 With Canada as Trump\u2019s Tariffs Drive Trade Shift - Newsweek",
+   "source": "Newsweek",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "ismoditurningtrumpstradewarintotradedealsindiacanadaresettie",
+   "title": "Is Modi turning Trump\u2019s trade war into trade deals? India & Canada reset ties - Al Arabiya English",
+   "source": "Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNM3dDMDJjS1JnMzZvUmc0SDJDQmhQX0FUcFlNcnpjNldZdDI0UjRqRkhtRFk3TkZRWGVObGR6ZDdGUXU3c3JuN201UElRYjdsbGhsZTgyQ0hYSjZ3WnptMld0U0xjeFM1bHZ3ZTQ2eU5rMGw2RGh2V1ZhZTRBWU9QU3RGdVVIazVtWkNvY2dwOU1uelRtQ3JZTi1MQVJCTFZUQkg2S085a1BKUjhILXFYYkViMW1Nbk1lZWpUbWdpLWp4dUR2NV9Pb3JIUGF1SkpNdURn0gHYAUFVX3lxTFBJVDU4aDZkRUhDS2NiN3NzRjFwN2JLODdCbUY1WTRtQ2lhWmRRLUc2aU1yNjd4TlZadE1pZFNjbXZQZGlXUWI5MmwxVXkyVEU0QjcySUZ6NmxhUDMwYUxzNnBEY3Rlalh2Y3owbl9xdlgxajVCQV9tT1VsQ0ZFUlNDWHBCZUY0NHRWY3ZGM1BnSldZQ2VRWTROenlwUDhpLUNyUjRmb1lfek51cUhDcnlBUHZUQmtmZTBmRTVIV0o5UkRVY2Q1Wi1nZmktYmdmWWNHWWdkMGkyUg?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,10 +113,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsettoaddnewsweepingtariffsundeterredbymidtermsdefeatrep",
-   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSS1fR1dvTXJhVFN4Y044a3IwMXAzME5VeUtHYWdHNVA3eGlwT1daV0dIdk93eGZtSndTR1NETF9FTHI3WEw1azFlYTllWEcxSk9ZRTFGSzRvcnlOMEdDaERXWUhlRUQxME9NQ1RnS0JkY1FaM2RsMjRvSXFtT0p6Rldzd2tueEVUSVJPUy1ZNjFDODVHdXFIaA?oc=5",
+   "key": "markeyvowstotargettrumptariffsonoversightpanelgloucesterdail",
+   "title": "Markey vows to target Trump tariffs on oversight panel - Gloucester Daily Times",
+   "source": "Gloucester Daily Times",
+   "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUEpTVXpiaVpBQ2ZEX3VGVzNRekJjdmtMVXBESFpMc0JQeVdodUR4dWtfNnJtNktwV3NobXVqb1hEdlA3UlRwa0Z0S2dmb1p4dEh1QlNQX0p1TGNWeHp1NDdxTTk5UEdUMkJlOVVWZkhJWmtGdnhyMFp3YTFuMHN4OFIxdnBKeEVMcnAyQzZlbnB0VUUyVDJCZ2tyRzNieE9Hb28walM1OE9tOWo3MHR6bU1xZmo3MUF4RFR1QzlRQVlSQ2RoWFpPVVhFN2thV1pBMmQyWFJDMmNaR1pkcDNETVZ0bFQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -89,84 +137,12 @@
    "pts": 22
   },
   {
-   "key": "indiaandcanadahopetostrikeanewtradeagreementamidtrumpstariff",
-   "title": "India and Canada Hope to Strike a New Trade Agreement Amid Trump\u2019s Tariffs - Newsweek",
-   "source": "Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQcU9VNlZWeWVHWHZMQ2IycDlQaWVfSWhUOE1Kckc2bS11YmpVclBBX01wRkIzWkxHOXJRU1RQeHlwR2t2UVhiNUYyLXZRTVBiTDBvQmdpc3M2QmhuRW13clUycmkxM2Q2Y25sMVBOeDJ0dV80QUduZDE3eFkzRTVwU3BVVm5mSTdHQzF0R25n?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptariffserodingusstandinginglobalsouthsurveyshowsyahoofi",
-   "title": "Trump Tariffs Eroding US Standing in Global South, Survey Shows - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNRUtXX0EyNmQ2UjVFbnNmaHVhS1V6X3E3MlZnVE5XbjBLUUJFNU5vak96RTBxWmFXMlRvdzZqTHFfUkJ1R2Q3NVptUXRYeDQ2SmJ5WDFkX1JBWWY2dkxWOUtCclB6enFRMzB0a1k2QXRWdFZzVU56TFdDbEJMUm9zdWpWQWc1S2F3bEdXVGJDRWVqa05EQ3VVbzBxdkR3S2M?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "uscanadatradenegotiatorsmeetaftertrumpsetsnewtariffdeadlinee",
-   "title": "US, Canada Trade Negotiators Meet After Trump Sets New Tariff Deadline - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFXR09yZWZFb0g0RTUycGVURG83NHFKR2xGZm96U2lzT000cnRTMmplcnIxd2h5QXU5cEtwdUpreWg1NlZpWXg4TnBDWEs1UjgzT3VIeXNZMnljUTdkR0Z1djZtMTFaODBVOWJIZ1hsZVUxREx5TkVIcmtQLWFOTnJtbGZFVzZUWUQ0SFNCV3prNl9odjlBQ2pJQk14N1BhZ2c?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "betsontrumptariffuturnslashcostofaluminiumforusbuyersidahost",
-   "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers - Idaho Statesman",
-   "source": "Idaho Statesman",
-   "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1KYllKcWJkLWN4YUw5cVpocnhUbVcwSTZvaURMajJRMlFRUTVCN1czeGlfUU9VRmstcXVfRHJIMkt3UDJUci1yWlJLTlVaV1FpY3hISFVLOTNOWlJBQ09hTUxXdVpKYS1CTVZQbFpHMDM3VEtY?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "aluminiumcostsforusbuyersfallonbetstrumpwillcutcanadiantarif",
-   "title": "Aluminium costs for US buyers fall on bets Trump will cut Canadian tariffs - PrimeXBT",
-   "source": "PrimeXBT",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOc29YbXp5M0dOT24zZTJGbHNna29oX1ZhdkxlNW5ySGk4UTFmaGE5UWozSkNvX3B3WGpRZmgwNXIxckVoMHJYeWhHdnJSZ1F6SWNzMlFjY1ZiY1BvNzRMMFYzQjNuamZxRmtxWjBpQ1hsU01QVEh2Y045b2gwaWZhVmI4SkNreVlId1lreXA0NnR4ZXdlMWRjbWhEeFdXSHNxNUNN?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "ldfcondemnstrumpexecutiveorderthatwouldpredictablydrivemassi",
    "title": "LDF Condemns Trump Executive Order That Would Predictably Drive Mass Incarceration - Legal Defense Fund",
    "source": "Legal Defense Fund",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR2pEWUliX0NLdGhGTmRKbXg2b09NTEJvM0ZKbk5HbXBhUEc3VEdHZE1kUFBkd0xKdmpyeVhnQ1FlTk9nRUp3d19PdE5KQ05iQnVhaGdqYVJDTWZkWm9xaUl6RG8ybkFRWjJJcEl3Uk5PUDVkaVhqRFdqWXlqSnNra0lwR1RtazlubG1XSUZFVDUzVnNYTnkzaENDakpJNjcxdDhCUmU5M1NvRzlZeTRwN0phMA?oc=5",
    "themes": [
     "defence"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpexplodesinangry8wordtruthsocialmeltdownonfederalreserve",
-   "title": "Trump Explodes in Angry 8-Word Truth Social Meltdown on Federal Reserve Interest Rates - The Daily Beast",
-   "source": "The Daily Beast",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQRGlJM3g3Mzhqdlktd3FKbTdiVDYtVkZSX1I3Nk82dDEzam9Xb1BDVy0tNzRZMkpFMGpiLXZJOVA3WjI5MnN1VUFqUEJUbGpqeVpiRzZqcHhvd3F4VEZ4SDFzeGdxeGNsT0FILTYtS3ZRUGozNnNGb0xYWUNCUGZ4UWo1d0tmejZoc2FKOGtrbnBoQ0hSazNvcFBXNnN3bHhHU0RvOGI3UjFQOFBmdk9GV0lMYWFaaXc?oc=5",
-   "themes": [
-    "rates"
    ],
    "trump": true,
    "trusted": false,
@@ -197,18 +173,6 @@
    "pts": 22
   },
   {
-   "key": "zelenskyyagreestotrumpsyearendandnewyearceasefire",
-   "title": "Zelenskyy Agrees to Trump's Year-End and New Year Ceasefire - \uc870\uc120\uc77c\ubcf4",
-   "source": "\uc870\uc120\uc77c\ubcf4",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSi1nenRENFZnN2w1cjZHVklZLXpFLTRYNEtUOHlfdkZkb01qV2FQLWJJQjd1eU80VGRydWNBVnN3bzIycF9faWpKQUFHNHZzelRGWlZwSzJZSjVBOURiTmRfT2NBRHNTdUhUdjhjZWd5TTRfLW5WVENoVFl6aVVYZDl2M2U?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "donaldtrumpvladimirputinagreetoholidayceasefireinukraineinph",
    "title": "Donald Trump, Vladimir Putin agree to holiday ceasefire in Ukraine in phone call, leaders say - The Jerusalem Post",
    "source": "The Jerusalem Post",
@@ -221,10 +185,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsaysputinagreestoukraineceasefireduringholidaysaxios",
-   "title": "Trump says Putin agrees to Ukraine ceasefire during holidays - Axios",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBsTWhqd0s0RzFIZ2hJbTFkRGRtQ1Y5aEh4Sk1tQ0JnNGNSNFg0REcwUjJsZjZ0OGZxZjhUSVRWRm1qQndYLXBHWUh4czcxX2ozc1ZvV3hlMTdNdXpGY2RyMEVxNlNIb3Rza3UxNjNPYkFMYnhVR1ZqeUcwOA?oc=5",
+   "key": "zelenskyyagreestotrumpsyearendceasefireproposal",
+   "title": "Zelenskyy Agrees to Trump's Year-End Ceasefire Proposal - \uc870\uc120\uc77c\ubcf4",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQSi1nenRENFZnN2w1cjZHVklZLXpFLTRYNEtUOHlfdkZkb01qV2FQLWJJQjd1eU80VGRydWNBVnN3bzIycF9faWpKQUFHNHZzelRGWlZwSzJZSjVBOURiTmRfT2NBRHNTdUhUdjhjZWd5TTRfLW5WVENoVFl6aVVYZDl2M2U?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -243,98 +207,149 @@
    "trump": true,
    "trusted": false,
    "pts": 22
+  },
+  {
+   "key": "trumpexpectedtoannounce54billionsouthkoreainvestmentinalaska",
+   "title": "Trump Expected to Announce $54 Billion South Korea Investment in Alaska LNG, Sources Say - EnergyNow",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPQUd3TFQyV1FNM01RczAwbmJkZ3BtempxazZqblpxOC02TzRzWVFjRWtHMFVNdm5jRExOWkxndGhmeW1wZDJReXp0bG9MdWV5Zlk0YVhxWk91SUlWaHB1UDk0YU9iZ1MxNU5ENlI2bUZNb2pSTVFKZ1ZUWHFUZzhDblU1cV9JcVN5NVBibWQwRl90a1ZYTEljUDQzNnloQTc0SXFkRmhSRTF6dkJPMFplRHdsUnFSaGs?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "nvidiachipstochinatimelineofwhattrumpadministrationofficials",
+   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
+   "source": "Just Security",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "nvidiaceoscloutwithtrumpblamedforslowcommercedepartmentprobe",
+   "title": "Nvidia CEO's clout with Trump blamed for slow Commerce Department probe into export controls involving China: Report | Hindustan Times - Hindustan Times",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMirgJBVV95cUxOWUZCaVdCYmM5VFpQM0dxWmJWTXFaVXJYNnFkNE04bjA0VTQwaXkxNGRSY1AtT29fZGFQd3FST2tKd1lGVkhDazYzUUQ3VXpBdm1UeTVDR2dyU2gydXdSMEhfWmJ4TDFVUEtNUFY2UFBtZ0dMWERnUi1mbUVsQl9rVmp6ZDdrR0tjb21ZMzRuVENwTXQ2c2FjTWRPdk9UeXhGVFBHZmtDTDg2dzZUSFBwSG9CSTdicDRFS2Vnb0R0UUFuTnhTdGtjSndsbjVLQTdaSHlqUTlyNlRTblpETHlJQW04S3JSQ2dhRFVJMWVwT1RFSzItaEF3aERyU25pSDJxeEpIc1M1VVhlYk9oeDh2bUNVTzNiTUY0cmNNYWcwYjJUQWRLVEFfSHBnanZPZ9IBswJBVV95cUxOT1hLck5uLUkyMmlWODlzYUg5MVA5cTB1RDVKZW5ocGFJaU9mb3VXbzBpV2NiQk9PcFhuMTZUa19tMVZ0cnN3TzBEZUVVaHZjZU5UeVpYN2lyenRpT2ZBUjZJOTZILXBkMWRwUG9Ucm5qX3kyczd2bzB3NWRGOUtQVkpZY0tERldWYnoxOTc3clNLck5WcW5sOHV4Y0U1VjNFMVNkN2NHM0lGaFFOZ1p0ZHllQmltMlRZZWJaLVctUGE3dG54bEVOWUk3N1ZDVF9XMkZEbFF3T0dTOVFFWFNmNE1wSkZITDFzNk12V1F0NXF2VzhxMnNfZzd4anV0WE8yT1Nnd1o1Y0xFVm5rM1hadDZtcVJwb2p2dmpubVBmMUtyQXBmWFFXM0tWdzEwUVJfWEtF?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 92
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 69
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 72
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 54
-  },
-  {
-   "sym": "FXI",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 57
   },
   {
+   "sym": "FXI",
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 65
+  },
+  {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 59
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 64
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 57
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 72
   },
   {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 41
-  },
-  {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 60
-  },
-  {
-   "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 1243 min old)",
-   "score": 39
-  },
-  {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 57
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 57
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 1243 min old)",
+   "why": "stale quote / market closed (last price 2113 min old)",
    "score": 72
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 1245 min old)",
+   "why": "stale quote / market closed (last price 2115 min old)",
    "score": 57
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 39
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 52
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 80
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 92
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 295 min old)",
-   "score": 70
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 74
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 295 min old)",
+   "why": "stale quote / market closed (last price 1165 min old)",
    "score": 85
+  },
+  {
+   "sym": "XBI",
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 62
+  },
+  {
+   "sym": "LLY",
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 70
+  },
+  {
+   "sym": "PFE",
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 55
+  },
+  {
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 55
+  },
+  {
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 1165 min old)",
+   "score": 62
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 2113 min old)",
+   "score": 37
   }
  ],
  "paper": {
@@ -348,7 +363,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 12 Dec 2026 12:55 PM AEDT",
+  "last_scan": "Sun 13 Dec 2026 03:24 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
