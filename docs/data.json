@@ -1,171 +1,159 @@
 {
  "mode": "LIVE",
- "generated": "Mon 14 Dec 2026 09:05 PM AEDT",
- "fx_audusd": 0.6502,
+ "generated": "Tue 15 Dec 2026 06:38 PM AEDT",
+ "fx_audusd": 0.6464,
  "signals": [],
  "events": [
   {
-   "key": "betsontrumptariffuturnslashcostofaluminiumforusbuyersminingw",
-   "title": "Bets on Trump tariff U-turn slash cost of aluminium for US buyers - Mining Weekly",
-   "source": "Mining Weekly",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOSkZPV0xLVFhSX29DblpFTGd2WTJCNzV5d1NCU1pOcF9Db3NhRTB0LUdlUjRrQm5MdmdMcWhYLWhCNzliTWhOWmJPXzRYcE5VaVVyNm1mcnhKUE1UbWNUZVBobGo3dFVoY2Zqa3hNVURlcmdodnhkNjZHc3JFd28zODJPUnVralhKalpWTG1KNUpHSzBTQWFzak13VHFYNDY1UHloNy1qb0RBbzdNUVpIaElLNA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "latesttrumpximeetingcomesasnvidiafalloutleavesarockierpathfo",
-   "title": "Latest Trump-Xi meeting comes as Nvidia fallout leaves a rockier path for U.S.-China relations - PBS",
-   "source": "PBS",
-   "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNc0Z0RExMTDQ3MkRqYVhXUVhjcGVTRXdINmpqTmoyaUNtSHNUTTZEeVZIdlFLS1k0WVYyWUdXNTJoVENSX09Zcjl0dkhjaUZESnAzMl9uMXp5ZlZCV3owM2hiNUZMSFB1SjRsT2x2azRCbm5hRmtnN2hsczQxZEVldnR4UFp1LWFabzlwbFpHWjB6TG9BTW81ZEJVUlVNM3VYS05fTUdPazVKUGYteFJxUW1XWE1XbGtLcXpmOVJHZWxkMmVpNGpz?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "dollardepartedfromitssafehavenpatternaftertrumpstariffannoun",
-   "title": "Dollar departed from its safe-haven pattern after Trump\u2019s tariff announcement - CEO Magazyn",
-   "source": "CEO Magazyn",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9qV1RaZWlia2NqR2tfMlhVdGpSNFBkN2ROanJtLUVRM0xoQ3VZNlBaam9qT3ZQeHlhbHk4OTJENkxlaWFfbXlhV09SLV9VQ05KQkd2MkprTmR3aGlQTUZxTHhnTS1SaVFBN0M1YUtNRkMyOWktdlE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "chinas269t5tstatesupportrivalstrumptariffscsisreportfindsnew",
-   "title": "China's $2.69T-$5T State Support Rivals Trump Tariffs, CSIS Report Finds - News and Statistics - IndexBox",
-   "source": "IndexBox",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxONFhINUp1dUd1Q2s5SG9KXy1HenZUemFmeW52LUFzVzNtTl8tVk5UZTVTV2pVeXRXTm1SemdYTy1FVjVzZ0NBek4wUHJpMVpfajhqTTFSQ1NkaVBGUEJZMDN1UEl6aEkweEwwYk5HRFB5SGREUFNFaWlReG5mR2JHMGNic0F3alJJc0dFa1N3QW5TU091eV9yQmo0NG0tTXlCVXRQZk90Ty15cDA2bEJhQ2hIaw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "letterstrumpstariffsandsenselesswararethereasonsforinflation",
-   "title": "Letters: Trump\u2019s tariffs and senseless war are the reasons for inflation - NOLA.com",
-   "source": "NOLA.com",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaGZoTVN3OFp1MUMyVFVxcHdvMExxeGI5cWFCc05MTDZ5UWpCWnRSSU5rLVpfekdoUWFjVmgyWUlLaUU3SVNESTB3UmtnREs3OGJ5bjdmQ2l3V0QySmF4U3BDQUM1X1pVR1lfdm90WjR1Q3dYNkFCR25ZWTJYaldXdHd6UWoydGR1QzlZeEVyQXU0YVFrR05IMFFybG5BUHpzMElNczhpbzBFa2NaVlRTWTV2RVRXMVVhQ2kzU0ktMNIBxAFBVV95cUxNWS1FN1pkUE5KYjk3a25JUXRyYXZOYTBtWi1VdWloMzVfRUROYkJ2ZXBpRV9qajM2b3RCU0xiRVVMa3JpQVlvWHhoaHVqbE9UMldrMUZDYW5OQVRaeWh3RnVlak10NHlsdlhJQjM1VzV3c1JqQm5xUVctckx2MVdsUW5CYTZqdGNCOG0tTlFQeDlldG96SUF0UFlfZ1NSUXFSN1lMT05mSkhaRld1SDctamV5ODVlNzJoV1dycDZGdjFKS3U1?oc=5",
-   "themes": [
-    "rates",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpnewstodaydecember132026spendingbillsignedgolfcourseruli",
-   "title": "Trump News Today, December 13, 2026: Spending Bill Signed, Golf Course Ruling and Nvidia Hearings Ahead - Around Prague",
-   "source": "Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOS0c5MmhzdDdrbWxvRnZZS1hmNC1LN1R1UTdRVmpVbDJUOFpoa3k1S01lTFlfUEhSSUIyRXdCTU0zVmc5RXM4Wl9nZHh5Q1Bvei1GWGNBaW5teHRMWUY2eEpaZXBGRzh0UjNVVzYybU50Q0c5cE9pR2RwOURwOTl3N0xGOWg3Z2hqbm9ESGlVanQxUlc1SFVOU0JSU1RRSGpjVzNEc0gxbmcwLVlmWk5wUzN3?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "hitbyharshwindsincryptoandpoliticstrumpspivottohotnewmarketw",
-   "title": "Hit By Harsh Winds in Crypto and Politics, Trumps Pivot to Hot New Market - WSJ",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOTXVEcXlLWWRYTkdFVDFCNTJuUms3cmdQZm03V1l6ZFEzU0ZtUkNlTUtwZGpQWklRNkc1azJQZEhpUUdQV21sYmNaazQ3clVlZFpFTWZBNmp5Sjk2NzBPSTdOTm5sdWVIQjRuM0dLbzlWTHRnU2Vmcm1lLXZrLV8wS2l6WHVoUU5Va2ljZHJvbkFybTh0d1ZGVVBORS12UnRsUDlkbHpFR2ZyZXRjUVE?oc=5",
-   "themes": [
-    "crypto"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpdemandslowergaspricesfromoilcompanieschideschevronceoen",
-   "title": "Trump Demands Lower Gas Prices From Oil Companies, Chides Chevron CEO - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTFJ6YmgybVVRNmhHYmszYmhFVkw0T1JFQVFNUWk0SlRVMk12T3dZQzl5UmcxX1U0TGVqajI2WUJfRnhJOVhzdWt1XzBoQ3BXQXNuREhoZTg0eExLQjNLenYzd3pJeXZiZkExbG92UGFEbEU3Z2FmbWRTdGRYVURfVVl2NC1EYkIwaDl4V3JaQmRtb3ZHX05yYmRYZklwUEpy?oc=5",
-   "themes": [
-    "energy"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "whydoestrumpmediakeepsendingbitcointobinanceisitsellingtocov",
-   "title": "Why Does Trump Media Keep Sending Bitcoin to Binance? Is It Selling to Cover Debt? - 24/7 Wall St.",
-   "source": "24/7 Wall St.",
-   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQdy1xOE5Ebm9OX2h4MkU2dGlVUmZEWHBqdjlsNmVhUzI0WDgzNVNtcUhSX1B1bXY4dlk4ek5fYURVTkRsNlFpWElhTkRnQmM4b19wTUxDNjMyd3ZfVC0tY3BrbWE4TnZMQjdDNGVjc0xKcTZXb19qSktrci1tT0tUVlg2VUlvN1Jna0ZOVE1oUUJwVUU2dHhrV3RKeVI2YWhzMVZ4cnd2TTBmd1FVR1UtdHpkemoxSlNabWlVb3NkZUhXUU1leFZKVGhyU0U5cEVZZ0dBVXRR?oc=5",
-   "themes": [
-    "crypto"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "whitehouseweeklyreviewhighlightsholidayceasefireeffortscrime",
-   "title": "White House Weekly Review Highlights Holiday Ceasefire Efforts, Crime Initiative and Federal Fraud Investigation - Royal Examiner",
-   "source": "Royal Examiner",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxONE8yUnpKZE0zMUFOdHF5YjRkOFBrMzZDMXdjZGRzUGt1RkxENFZsdE43T3dLdFZNNVZMeHVkUXNMNFBTa2l5eE1HUDUyek0wMGF3SXZpR0RheWNqVEpBWWZTUG9EdU9VbXIzRmRQRWtVckVzRTFiMnhMZWZ5bDljSzNyMk9DT0hLdVM4Rk5uelE4SFhnckZtZktVUklOSzVmamUxZndZcVBqVy1NZjJJSldSdlRMelRLZHZ6enN2TTRVblJhLXdFeXdHSUtsRDZodTBVaQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptradechiefdeniesadministrationwentsoftonchipstomaintain",
-   "title": "Trump trade chief denies administration went soft on chips to maintain China truce - Politico",
-   "source": "Politico",
-   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPMW1EU2hkQWtlNnREUndEVVhibmd0SGo1ZnpYUXNkTU5UY19RbkE3a196VTdoZXdobEpUQ1pQY01qckkxanVGX3VkV2tnZ2FZUHdLRzJlbXpxWWdldzd0a1dBUDlMamJzQWNFa2M3WTAwcWdlVHVVVk9GeVgzOThvZWFVUHZaWEFhNFFHZjlocDNNdkg5RWNYWDVnbUNjUU9LNGU4VkszVHJvUHRaSldRemd2bTBKTGtBdkFfaEdJY1BoLWNDaVNIVU5ScGhFVHgweTZn?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "vietnamtocuttariffsonusindustrialgoodstozeroustradechiefsays",
-   "title": "Vietnam to cut tariffs on US industrial goods to zero, US trade chief says - Reuters",
+   "key": "xitrumpsplitontariffsaheadoftradetalksatg20summitreuters",
+   "title": "Xi, Trump split on tariffs ahead of trade talks at G20 summit - Reuters",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNY3Fra2lfZkx4YU5Ub3JwNUIwSDhMXzhFR1dTYkc5cC1tWnBQWUkzcHFxclcyVUt5azhTTXdOdGpJQkpPMXBTLTFiak5HYmlTM1lmanZkSGhaMkxuZHJEaFBHZEUxMTB2bG1PdGJha3YtZ0FVQ2NjSnFYQVdxclFXSG9yMTN3M19UNTdncFV6RzVwUVhEOWZaWnl4WXBqbEZ6MmRHODlsNmFhblFoaUVudDk3WGExd1lrdGRR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNd3RibGlMTGc1UEpsbVJobDRrcWFjRWF5ZlBZdlV0aGdLcW5qc3RQUFJSMnVlWmdEaTZKelN6YUpqbFVDWmQ1VlY0ajNGbXpnbDF1TV85M0E1OVFGODRzc1dRS2c5YzI4VHI1a1NSVTJYeTlxVnJ1X1VqNThYdldKc0lGaURlUWFCV0xBT0k0V1ZfMXdvZFpFSw?oc=5",
    "themes": [
     "geopolitics"
    ],
-   "trump": false,
+   "trump": true,
    "trusted": true,
-   "pts": 20
+   "pts": 30
   },
   {
-   "key": "usvietnamsetfortradedealashanoiaimstoavert35tariffbloombergc",
-   "title": "US, Vietnam Set for Trade Deal as Hanoi Aims to Avert 35% Tariff - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOZU5SZ3N0M3VpYmM3aFExbGx1Z0J0MEk5OUpvU1JyOG9ZSGdiV2E1WVo0X0V3dm8zTFVrNW81Z3RqaVFEaGM5aEphaDN6bXlSUmFxU1ZlMzlJblViLUV0NFNRWG1GUkJ6SzJlSXRZc0xSUnFtWW05M2hxWUpaZ3lTVWlhLW5jT1RsYlZlNGVVRVN6M1ZBWVFJOGhiYXpkNmZVR0F3bFZuQzByNF9Fb2paMWJHYU5DOG8?oc=5",
+   "key": "trumpxiatoddsovertariffsasg20beginswithcamerasonbloomberg",
+   "title": "Trump, Xi at Odds Over Tariffs as G20 Begins With Cameras On - Bloomberg",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOOVZmUWNOdzIxQ1U5Ylp5LVJoQWREZWVRVzlvUk5oc01IN09nc25Qb1kzT2pOTXR4ZE5Fb1BEdXAzQ1hSSjBSeXIxZldfb1dhWm9UM1NQZjExZXJKVk5KcFVqU3I2Yzc5b194elpVR2VmbkxSZDBnODk2RGlfaExhSWZCU3hYcTRFNWxrSlQzWUpnRGU2ZGNXX1lUcENRZkxqUWF6YXJRZ29qdG9FTk1R?oc=5",
    "themes": [
     "geopolitics"
    ],
-   "trump": false,
+   "trump": true,
    "trusted": true,
-   "pts": 20
+   "pts": 30
   },
   {
-   "key": "iraqsaysitwillremainopecmemberdespiteoilquotasdeadlockbloomb",
-   "title": "Iraq Says It Will Remain OPEC Member Despite Oil Quotas Deadlock - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWZQaW1xWUc0MFN0RUZ3RklLMVltWUl1RHo4QnRLMTVZS0lJQlJoSVRDRkZfaEdCTzFXZDFOLVpfYjU0ejJZNmlXN0FLRFdoNlQ2T2tmREhVZTBFSDF0azh0QmdpeWVHdEVocEphY0lyeERrY25mVmwxVGI4dm0tMGJmeXBOVjc0UkhwZFJjSXpMZHE2ZHprcF93dV9NSUdndFBXQ1Y1SHJySU5WZVk0WHZBc3FqUQ?oc=5",
+   "key": "xisveiledtariffrebukesetsuptrumpdinnertheaustralian",
+   "title": "Xi\u2019s veiled tariff rebuke sets up Trump dinner - The Australian",
+   "source": "The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxNNDIzVHkxbjhBaFY5WERnNEhpakVkS0VkWldKd3E0d2lDZGR0eHhSTjNiMjZjOTA5SUJPaXF1OUtJMm9wa2ZzUlFXaU55UGhfZGgxVlpFV2tOX1I5Z0xPTF9wTmVqaVFQQk9CLTFuUFpEWmtTVWRySVdBSEFoeGJyUmttUTF2d0Z3NWdGZXBsRjJKUXBXM3otVjJmSTVFa3NEeGcxbjRCVlpBSnlZa3AwcGE5a3dETjNHa0FBSEI5TkVvcjVwSHJnS1R6SUVpS0o2NUx6T0xCSkg3SGpCdXc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "hastrumpfoundhislegacytariffforbes",
+   "title": "Has Trump Found His Legacy Tariff? - Forbes",
+   "source": "Forbes",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQLXVTaDFzVkdyZ2VRWWJyckxvOTlXeTZnTGN2SmR1ZjFwMW5wc2d2UU9yQndWZ0o4MVlHc0I0R3A2UjBBYjNxcG1xdlp1NGJSZHBjX3JPVWtycl9tcjFualpqZTVyMHlmSHVRRVVhWDJHMVdzSWg2V0U2NHB2NGRaRkZoUTNzN2FhOERR?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "chinasxirebukesprotectionismaftertrumppraisestariffstranspor",
+   "title": "China's Xi rebukes protectionism after Trump praises tariffs - Transport Topics",
+   "source": "Transport Topics",
+   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5rNS1pU09Hc1FHazJBbzdZUmtXQ2k3dUZCWExIWk03Ti0tMVNFYlI3OVVJRHBsaHh1enY0RG9XWFJBV200eUtlUkxtOXE5bk9BSVRmLW9WYWxNOHBfYUpkX1JfR0xRWUwx?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "xiandtrumpatoddsovertariffsaheadofdec15g20talksnationthailan",
+   "title": "Xi and Trump at odds over tariffs ahead of Dec 15 G20 talks - Nation Thailand",
+   "source": "Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE9kZXA4RmZsVTFxQjY3WkRHRUJiNkVaZzZ6TmxSaHdCTFlYMjRBMDdLWFFveGxHUVQ4dWhidVRXcjd6aUVvSUxORUN0UDh4T0hlczhFUTdENzNmSmdaRTdr?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "vietnamagreestodropalmostalltariffsonusgoodsintrumpsfirstmaj",
+   "title": "Vietnam agrees to drop almost all tariffs on US goods in Trump\u2019s first major deal at G20 - The Independent",
+   "source": "The Independent",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNTGQwblJ2VmM0M0JtZkM2MGc0enZNay1zSTdMY0xpWEhqcXNncGJIdEkyaDZSRGFZOV8wd1RDWlRQZFZxQ01ZT0Z2UXZMVmpLU0VLdnhSbkxfa1oyRzBzQWhwdXJqSmhDMXBCX2w4ejBrVzRCNUNVUGw5WUI0OGVIWkhtOUR0eUtUejk1NnNoOGxHYUdCbmdqa05jQUZtem1lX1I1Mm9kdUNIRlpXY3RHNUpab1E0NC1K?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "nbc6trumpcreditstariffsandtaxcutsforhistoricuseconomicboompr",
+   "title": "NBC 6. . Trump credits tariffs and tax cuts for historic U.S. economic boom\n\nPresident Donald Trump says his administration's tariffs, tax cuts and deregulation policies have fueled what he calls a historic economic boom. Trump claimed his administration has eliminated 129 old regulations for every new one and emphasized that companies manufacturing products in the United States avoid tariffs on those goods.\n\n#USA #Tariffs #economy #G20 #Trump - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPTWdpODVOTHlRVlVVejd1SDJ0MG4yRzdWLW8tV25GZGFHbjJYUlRNOWlWOTd2bzVjY2dkNVdHM1JHWEE0MzRMLWktb0lwOHRzNHR0ZW1xMGFuNHhrN05LNy0xUU51MGVMb0RSR21YVjlRdHB4QVdWSnJ0V0JQYzRJSmNDZ3VsX0dycnB4NEpoSW9OYXhYdnRKOEV6SDRUWVpiby1MZVRQVjJ5UkM1OTk2NEd2eTdRUjBVdDF0SmRMaXhnaHd6WFJ4WlNrbVFFU3JwZVlLMFQtWVlhVEtFUV9lWQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "vietnamtoeliminatetariffsonalmostallusexportsbuyrecordamount",
+   "title": "Vietnam to eliminate tariffs on 'almost all US exports,' buy 'record' amount of US defense equipment: Trump - Anadolu Ajans\u0131",
+   "source": "Anadolu Ajans\u0131",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPb2hDaTZSQjAwLVJxbnFsMjZtdDlTRUhLbkxKR3RPR1pVZ1lRY2Fuc0k4X0hTVVlSS3dMRE5GWW5aR1plV0g1bUg3QmxLRnM4ZGZ1S0lKX2E4d0NvNVJoOTE3bFh5NHR6bTk4R0ExOGpST2dPYmNHVGR5bEdrNGVoSWJTZmhEZ2xBdTBYaWdHcHNxOE5KSHkxZ0xiVjJGekVBU3hXbExiSXZLa3B4Nkl1SVJSbWt6VGJlVmJJeGFsNkQ3NDNKRzdQU2NXTTRPZ3FjUnAyMlRLTmNQZG8?oc=5",
+   "themes": [
+    "defence",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsignsdealwithvietnamcuttingtariffsonusgoodsthemalaysian",
+   "title": "Trump signs deal with Vietnam cutting tariffs on US goods - The Malaysian Reserve",
+   "source": "The Malaysian Reserve",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPMk1mMm9kSmFjTlhGR2VYMVRpc3cwMGE1eGFGR2g0dXhkVTFHMWtCMlJKZkk0Rm1lZDV5dHp4ZURRdmlfQ014SVFkcGl4VHZjSXA4RnBqd2RCTnZuVzBKdWwxazNfeEM0SVlrZzAtbm9BZEZFSGFMZFl0OWRQSlpiUzdUWWxtdnY0U3RKZklGT1BhcUtnSU9uU1pfZFZnaGtQRG9v?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "vietnamsleadercourtstrumptotrytoheadoffsteeptariffsthenewyor",
+   "title": "Vietnam\u2019s Leader Courts Trump to Try to Head Off Steep Tariffs - The New York Times",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNUGFBOUU1VHlKM1p0ZFlTOWp6T2JzbVN2dk94cEV5Y0tENDVHZEdUbFJRRXFzcUZRd2RBMFdXa0RyRk03RGhMNkVaeEpNZGxBQWFGNlRsS3VpNng2ZnAyYVhoT0tJUjB2UExWVGdNU202b0tiWThldzZSTy1KQnVhWnppem9hZVRuTWtRT0NWTUQzYUZJWTRMRy04X1lDSXljbEY1amlqVkJFc1ZfT0p6Ukp3?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "chinasrareearthexportcontrolsloomovertrumpxitalksminingcomau",
+   "title": "China\u2019s rare earth export controls loom over Trump\u2013Xi talks - Mining.com.au",
+   "source": "Mining.com.au",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNaDFRakVLQkRBVjFXa1o1eWlUNGQyTVBpYkhDWFh0VTB5Y210TjFla3htMFNwWGN1YmV6N213QjNieVU5RG90emNzWHBUY0FFWlJ3enozaUdrcmJlWTJwcGhOUmpEMDhWRzVCMlRnQ1o1RExmWi1WaVdibWZDRFNmVlo1ZmFqV3loOVk5S0Nn?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "saudiarabiacutsoilproductionsharplyinnovemberreuters",
+   "title": "Saudi Arabia cuts oil production sharply in November - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQQWhXcWNydDNIdl9Ld2l5WmJIRHpzV2wyOGtxVEU0NWdqZUI1N09lM2tST0h1MEFHdXZIanlzOWU0WU5LX1FHMGxQcmRaVmtILWpZR1VseE1ja2JBMXpwb3UwRFRqODFwN2xnRU1QejVjQzhGT2FwTWd5QUx0czRyU1V2UzlnUHF3T0dYU3IwTnpDaDA1QVQtQU9GWUJBVnJVbXY5RzZ3?oc=5",
    "themes": [
     "energy"
    ],
@@ -174,34 +162,46 @@
    "pts": 20
   },
   {
-   "key": "nabseesrbacuttingratesto385nextyearstartinginmaybloombergcom",
-   "title": "NAB Sees RBA Cutting Rates to 3.85% Next Year, Starting in May - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQSEVBUUNFOXVoY1JUMFRwTzYzWjBXbV9KVTV0bmcxUTNCUTJxbk9SVWVKaDRWaXZwdnJLaElrQmVkektDWlFja0pTUXRWZHRUR0tOYnFhTGRXWEM2RGZGUnBfdVNNTk04V3ZsSkdEd0Q2OTg3MFMzNUdrUmZNRTl6VTZTaEMxcFhLSVUyWnZGdlUwRHRxQ3I2NzAwNHRnYlhKV2U3eW1iemk2V3ZqTmlwTw?oc=5",
+   "key": "saudistellopecthatcrudeproductionretreated12lastmonthbloombe",
+   "title": "Saudis Tell OPEC That Crude Production Retreated 12% Last Month - Bloomberg",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw?oc=5",
    "themes": [
-    "rates"
+    "energy"
    ],
    "trump": false,
    "trusted": true,
    "pts": 20
   },
   {
-   "key": "chinaliftssanctionsongermancompanyinasmlsupplychainbloomberg",
-   "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
+   "key": "nvidiahaltschinashipmentsofaichipsthatcomplywithusexportrule",
+   "title": "Nvidia halts China shipments of AI chips that comply with U.S. export rules, sources say - CNBC",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOOFNHdi16WDl1Z3Nna1V5dkZ1Nm03RnpoNzJHUTNNbHlBclFaY3NmWDA4MENtQjhyYzhYLUYxY0xIb0hOSFZLaUg4dWhEY2tLejBCY25NVlJKU3doc2pqREVCd1d1X1VXaWRfMzk0WnBkeWx3WGdYVHFLb0tfMXFkMksxaTBGNkRXZE5tQnFNQmtfZU1WQVdkVEdEVEFHa2ZRMWM3TmIzeU5lRTBUQm1PMFBZRVVrVWZZVlZXQmF0b9IBxAFBVV95cUxQUklSd1V0bW9iRWxtTFRWeTdQTW0zNkhCREVZUHJwSkVwWTJBNmQ0bWFCdE9SdW52b3BiMEpPYjUzeGJteURlWF9kRGNuUDdUVmFoZUU5Nk9HVDk5Sml1dkJYRW5qZ1VKUEo0TTNwRWNoRU0yLXpGdGRfU1UtRHk0Q1hKbXlvejlUVl8zODNjLVVPVmd0TkpoT1VJcndieWh4SGtoMjV5RVFKR05hM1RRakhFbHdmbVNIcU1XZXVGNkJIazlr?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "watchusandvietnamsigntradedealthatendsnearlyalltariffsonamer",
+   "title": "WATCH: U.S. and Vietnam sign trade deal that ends nearly all tariffs on American goods - PBS",
+   "source": "PBS",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQbFJONnNqbzJrUk1ST2JzTXlPX3VPR2pKMUVlbFFIM181VmoyUmlDdmVFVDFVWDYyNVhMc1BTQkdmcWoyRGZYMV95ZjRlcXFyZk4tOW0zd2lyYmZxZWpnaVNPZWxiYTdJLTJLQ1JnbnNMZTlkVXlvUVVZbGZPN2hYV2VvWEtMSjNFY2p1MFprdFB3NjlscUFXTzRUaERHMG1HOV9QWlI3am95MVdRTmZDdDdMcEhSbW1xUFBHM2RaNA?oc=5",
    "themes": [
     "geopolitics"
    ],
    "trump": false,
-   "trusted": true,
-   "pts": 20
+   "trusted": false,
+   "pts": 12
   },
   {
-   "key": "vietnamtozeroouttariffsonusindustrialgoodsunderdealsetforg20",
-   "title": "Vietnam to zero out tariffs on US industrial goods under deal set for G20 signing - CEO Economy",
-   "source": "CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQeDIyX3JkTHc2aFlVNHpMNkc0ZW9TWHZWcTN5VFFiZXJ3a1BiTF9uVmpJanJsVElhSVJPa2E5VDJudmUyRGdnT0s1Y1RqcE5kN2Z0bGhFVW5NdHZqaUhndlU4VzZlbEF2YmhRWlZRaDRMNkJ5aTllY3JpM3RUTUVfeUtvb19SNzc2VU1HSlJablVhVHdGWlg3SXByS0N4Vzk3WEE?oc=5",
+   "key": "vietnamusconcludetalksonreciprocaltradeagreementnotariffanno",
+   "title": "Vietnam, US conclude talks on reciprocal trade agreement, no tariff announcement yet - TNGlobal",
+   "source": "TNGlobal",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQV2l5VmlLWmo2MW1RUVl5d1B1RTBHT3BKdEFMLS1FUVAyQkR4T18yU28zSlJOUnpNT0JyaHRYN3NmWUdlZExaV3phZ2ItRmJCZ0Q0WDI4M2lRamQtSFRSWXpXTDk5Tml6ckwzbXpSZWRGTXNVMjNnZVppazE4cmkxN3p5VS1PZ3pWZVRRQzcwWHFydlpjbVVHSVhMMkdjZXZnVVZ2Nzg2dHhGaTYxbzBZbWZLcGFSbWRhX1E?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -222,10 +222,10 @@
    "pts": 12
   },
   {
-   "key": "hypersonixsecuresusdefencecontracttomanufacturesecondhyperso",
-   "title": "Hypersonix secures US defence contract to manufacture second hypersonic aircraft - Australian Manufacturing",
-   "source": "Australian Manufacturing",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPSUNMdGpKQkpISmJYa19kQVkyT0ROUFE2dWs1N2k1U1pTcEQ1MkRoazRUYi00MlZkaHFRdl8xZ3M1aGR0NWtkSlB6V3ZwNlJ4d2tsLWJpM3hETm5waVZkOEZ2S1RYcDJMZlJOdGlqci0taVJYeUNRcHhGOGl2UlYtdzVPS1pJV19zRm1hU1p3d1ZNMGl6b25zQ2ZKQ0pRX2VXSTB4NV9Eb0o3OXAxT24tRDcxQXY3UlFOeWVGS2lyTG5Pdw?oc=5",
+   "key": "mareengineeringwinseur15milliondigitaldefencecontractwith24m",
+   "title": "Mare Engineering wins EUR 15 million digital defence contract with 24-month extension option - PropNewsTime",
+   "source": "PropNewsTime",
+   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNYmV3TTFhcmxURUdlaXdSaWFKRXRmanVRd1BHM3FDNWsxdGRaekItOXNNQ0FvSVV0WHlZamlBTk1NYjIwbTBPaHpGeW5mNGtrN3NqYU15OGs5UDU1cV9hOXBTNFVWOHdLTEpveGZHazN6RlhuUHhTdWNPWVhpbVZOQnZyVUw5LVI2QjdNWlF3bUZXT3hwNjRRR3k1NHh1WXdlNmJqckZULW0zUWo5SUlWbXk0ay1CNmphZTBTVFBwSWRCNnRkUVl2SURRUS04RExxZHFxRXRLS3h5RWs2?oc=5",
    "themes": [
     "defence"
    ],
@@ -234,10 +234,10 @@
    "pts": 12
   },
   {
-   "key": "elbitsystemssecures500mnisraeliministryofdefencecontractinte",
-   "title": "Elbit Systems secures $500mn Israeli Ministry of Defence contract - IntelliNews",
-   "source": "IntelliNews",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOR0FyVmNMOGhJQXBpaW9kWGI5eXE4djFpVzRveGJ6WXpMSy1tR2FRMEtqa3FDNzFQSUJsSnFVcUQtRy1JU1VpMmpya1FQM0R6N3ZFS3kxR1BkR2FDNHBVYm1mbHFNcFoyVDJLSEF3OXRGOXVGZm03Q2hTUV9KTEVZa2JvMGF5SmpYNE9lQkdtUFNJazhqZDFiSQ?oc=5",
+   "key": "oshkoshdefensewinssecondsourcecontractforjltvjanesdefenceint",
+   "title": "Oshkosh Defense wins second source contract for JLTV - Janes Defence Intelligence",
+   "source": "Janes Defence Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPMmNiZkdrOFFJX3liZlhqeVcydWVYaUtDU0RpS09XWXhMZlBpbTItSllZV1JWQlVKS3dpbkZtenNua1ZhTENCbV8wZzExVHJhMU5sckEzYUEyMEZEMU1Md0xxZlBPTnlqRmU0TFhNVDJGWDA3TEYtOHFWSnh2QlRDWUVWX0NOSmViRWF6YndqclVrSnNxQmxhc0dRVGwyWERYZDJaSGFlUllpaWc3b1ZwVXcwN0R6ZEVpa2dQTXF5NA?oc=5",
    "themes": [
     "defence"
    ],
@@ -249,103 +249,78 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 84
-  },
-  {
-   "sym": "ITA",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 64
-  },
-  {
-   "sym": "XLE",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 49
-  },
-  {
-   "sym": "FXI",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 57
-  },
-  {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 52
-  },
-  {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 92
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 3666 min old)",
+   "why": "stale quote / market closed (last price 639 min old)",
    "score": 74
   },
   {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 85
+   "sym": "ITA",
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 65
   },
   {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 3666 min old)",
+   "sym": "XLE",
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 65
+  },
+  {
+   "sym": "FXI",
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 80
+  },
+  {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 92
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 639 min old)",
    "score": 57
   },
   {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 3666 min old)",
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 639 min old)",
    "score": 64
   },
   {
-   "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 296 min old)",
-   "score": 39
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 49
   },
   {
-   "sym": "COIN",
-   "why": "stale quote / market closed (last price 3666 min old)",
+   "sym": "AMD",
+   "why": "stale quote / market closed (last price 639 min old)",
    "score": 57
   },
   {
-   "sym": "MSTR",
-   "why": "stale quote / market closed (last price 3666 min old)",
+   "sym": "SOXX",
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 55
+  },
+  {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 639 min old)",
    "score": 57
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 57
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 55
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 57
+   "why": "stale quote / market closed (last price 639 min old)",
+   "score": 70
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 296 min old)",
-   "score": 92
+   "why": "stale quote / market closed (last price 149 min old)",
+   "score": 70
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 294 min old)",
-   "score": 92
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 54
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 47
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 3666 min old)",
-   "score": 62
+   "why": "stale quote / market closed (last price 149 min old)",
+   "score": 55
   }
  ],
  "paper": {
@@ -359,7 +334,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Mon 14 Dec 2026 09:05 PM AEDT",
+  "last_scan": "Tue 15 Dec 2026 06:38 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
