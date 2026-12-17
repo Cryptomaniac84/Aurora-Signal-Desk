@@ -1,12 +1,12 @@
 {
  "mode": "LIVE",
- "generated": "Thu 17 Dec 2026 07:53 PM AEDT",
- "fx_audusd": 0.641,
+ "generated": "Fri 18 Dec 2026 02:35 AM AEDT",
+ "fx_audusd": 0.6425,
  "signals": [],
  "events": [
   {
-   "key": "howtrumpstariffsarereshapingtheirishwhiskeysalesmarketbbc",
-   "title": "How Trump's tariffs are reshaping the Irish whiskey sales market - BBC",
+   "key": "howtrumpstariffsarereshapingirishwhiskeysalesbbc",
+   "title": "How Trump's tariffs are reshaping Irish whiskey sales - BBC",
    "source": "BBC",
    "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
    "themes": [
@@ -17,9 +17,33 @@
    "pts": 30
   },
   {
-   "key": "dollarjumpstohighestsincetrumps2025tariffsunveiledbloomberg",
-   "title": "Dollar Jumps to Highest Since Trump\u2019s 2025 Tariffs Unveiled - Bloomberg",
-   "source": "Bloomberg",
+   "key": "thousandsofusfirmsarestillwaitingfortrumptariffrefundsbloomb",
+   "title": "Thousands of US Firms Are Still Waiting for Trump Tariff Refunds - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNLU5tUnVleXc2SXN0Mk4yYy1Za1QyYVFfZ0k2VjBwOUFCYjZlYS15X3FFSlZ6UUcwb0RCSE5mRjBfd1JXRF83bTlwcVFXSE9Qa19PVGw0U0dxOHRvdnFiT2pKT05lY2J1bEtTeC1LQVNTUnRvaUNONlFHMFJNMHhGYWtzal9mRmE3OHJMS3k2eDJOZw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpslaps100tariffonsomepharmaceuticaldrugsviaexecutiveorde",
+   "title": "Trump slaps 100% tariff on some pharmaceutical drugs via executive order - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVHNjYmZWRzV1Rno1QnBJdlAxR1Jjd1dGLTdTRHlUQnRUQmpCOUFJSDc0cFdCSy1heGE1SUc5R1k3WWJkZGFKZ01vYUQyaTM0bzgxSWJ5R2RVYjdQNjU2NjhVZ2lUZGtUM1Ffa0RQRjFPb2tvOFFCVXN1M1pPUnN1UTYwZVlWdXZWSkppX014QkJPQ0U4VDAzMzJGYnlKRURCemFWMVd6SVZTVGfSAbABQVVfeXFMT3pWWlhKeVJ4NHJNZ3Y4TWNzT0RTYi1UajFQcnJlVDUxLWpOY0N4bTFNWVlRaDVnRjYxaS1tMVVMNkZUYlhmTFJlT1BvSmpEMWVvelhIRXhIeUQtS0d2V2NlZ3ZLTXFpYXlDT0VPQkRLRjA5eXNKZnlzSGRrajJUeEtUUWRYNnhlRHVXYldaU3NBdG1VTVBqcXRtY3ViMHQ1MjJzVlhIRzNFNHhUeVI3dWI?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "dollarjumpstohighestsincetrumps2025tariffsunveiledbloombergc",
+   "title": "Dollar Jumps to Highest Since Trump\u2019s 2025 Tariffs Unveiled - Bloomberg.com",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
    "themes": [
     "geopolitics"
@@ -41,10 +65,10 @@
    "pts": 22
   },
   {
-   "key": "therightwaytoreinintrumpstariffsthehill",
-   "title": "The right way to rein in Trump\u2019s tariffs - The Hill",
-   "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ04zQXZLNHNacHVjUDBFankyZTI0aFEybUtSaUI3dFVrU3l0a2NDOXJVLTBCV2k1cGNCcGlROTRuWmZJRkk2b0hVejdoenBpRGVMMEMwRWVzTXFqMl84ZVRGTlhEbEhsRnNGbENnUEhnZWx1LVk1T201M1VJMDNKVzE0Y9IBiAFBVV95cUxNdFZZcmV1X0Q0OXNiOUlZU2JvbkpEcENVTWZ3enRrLTZWUGhfeUVwR3VLRW9DZExhZDBaZVRVci04NGVHVHROaHgySEF2VWdHLWZSUTMtY05xZHhvNU1OV0tVbk9keHNrZVVZYVFESjFyWmhaWkp6S1VCZDRma05xRlRGbmJZNXgy?oc=5",
+   "key": "canadaisourallysenpattymurraytakesaimattrumptariffspledgesde",
+   "title": "\u2018Canada Is Our Ally\u2019: Sen. Patty Murray Takes Aim at Trump Tariffs, Pledges Democratic Reversal - TradingView",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGtmdmkxMmdqZ0RXYVVBeDNFNWxCT3lxd1dHbGhUM2pKZXFiS0prQUdRZ3FlUjJ3Nmh0S1BxX3RsaTZrcTVwc2o2U1NSQ0tyeGZ4dzNkeUxjTEc5NzJIVVBEamZoeTRYQzJIYlF2ZlJKYy1rdkpEbHc4S0pVY2k0RkVUUjNsS2VoZ1N2Vkk1MEYyMkVDRllGdW5zSTRINDVReTRRYWpQc091XzhfemtSN2N5Z3E5TG1LQVhOSmZReXFGVENyMnUyZmtaQlJPZ1JoLXk5TzhkRHppT0hjTThKd3ZEWQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,84 +89,10 @@
    "pts": 22
   },
   {
-   "key": "dollarinchesclosertoerasinglossesfrom2025trumptariffsyahoofi",
-   "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs - Yahoo Finance UK",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQeWxyWGx3Rk1yT2xtWU5Cd1o5bUFiN21pdkhOYUltZHAtRUVSSzBvaEZHcThrNnpJZ1BmT00wbzBrQTVhX3J0V01HOUFxMnRlUW5ZN1dsbV9tVU8tZlBXOGE2c2RKMWxObmNIX01DNEl5bUJ5dndrak9lcnFCclZSamp1a0c2RUFWZk9YbQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpxitalksendwithtariffsrareearthsandchipsunresolvedtheaus",
-   "title": "Trump-Xi talks end with tariffs, rare earths and chips unresolved - The Australian",
-   "source": "The Australian",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSEVvdkJBQllXZFQ4bmdrV2hBZjZNMzI3MnU1dDd2VlpRRkI0emZOVFhBVmxiUUJodVRNYVVQZWZCd2dDLUNkUGpaQnFLMEE3YXVOc2ptODFJRzlEQXpVNlhTVC1zZEdWZHVXVzgwbkp4bTZvTVBKbWZ6NlByYnpwQXRwZXVtWExQSnVZbEJNMUdsaXV2UUpXUVVtV29vV2dUeUFjNVJsemt0UTFnUnVrYWRSUlI2T1NBNzk4OWhtelRrRF8zUVhGZVVmbk8yOWgyYkZxb2ZoYw?oc=5",
-   "themes": [
-    "semiconductors",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "dollarnowatstrongestlevelssincetrumpsapril2025tariffsoninves",
-   "title": "Dollar now at strongest levels since Trump's April 2025 tariffs - Oninvest",
-   "source": "Oninvest",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVdJcE5MbVpsQk1zWmRaSVU0S3lZei1JWjZlQk9mMDgwNGRnclVqRjBhU0pTQVZLVGZaNXZGRTRtS2dXWDdlTXYwUk5STG1LSDc1aTZndllEMU1GaEIxRnNQNnd5SkUycVpBUDV6cXFQOUoyVlhFVUdPS3hxTW5XZnFCZWtxc2VhanFhQkZza1NtNlE1MmZkMS1fMA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpstariffonpopularjetscouldmakeusairfaresevenmoreexpensiv",
-   "title": "Trump\u2019s tariff on popular jets could make US airfares even more expensive - The Independent",
-   "source": "The Independent",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxNdlNpU3NFRDVYTnNOMDN4akMwLXdyNGpnSnp6bjY1SVdoT21xTkZLZG5zczJLWUJCWGo5NTBYdjViVEx0aW9fbzNRS0pobEYwRm4xa3F2VkJINmNLOVZhNjJvOEUyOEEzUmJ1NTkxY1pxZk5XdGhfYVJZbXJTR1pMel9WX2FKUEJZdldub29GTmJQNTFQQW1BdVVncWo1MzZMVnFEYWR4M0o1aVpUVUVHMUlwcENfZ0FuZnZDbXJVdlRaczhzYmtvRjJxc1c?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "uslngproducerseyebonanzaiftrumpandxicaneasetariffsenergynow",
-   "title": "US LNG Producers Eye Bonanza If Trump and Xi Can Ease Tariffs - EnergyNow",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVZYY21XOFZvYkJSZkxRckJGMGQ0VDNpZU1UekcwMTV2eWxPdVBVNUVDNFVZeF8wSHNnenFLeGZJbjJIZ2dnUlhfWjVndHlwYXB2TGV1SXhQdGRCOEhIYkU0M0Q4Sjl5UG5wMU9NNGpNZ3VmampPNlhrVElGTEo1UUUtZ1NLOW5rMjU0UEpoVkN0UXpkbFE?oc=5",
-   "themes": [
-    "energy",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "carneyvstrumptradetalkswhatthejan150autotariffthreatmeansaro",
-   "title": "Carney vs Trump Trade Talks: What the Jan. 1 50% Auto Tariff Threat Means - Around Prague",
-   "source": "Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEVENmc2Q1ZIdFFUTHd4MEp4czBySENkMmxMdVpod3RvcHhnSGhSSmxFZ2E5THBRX2xwTmJvVlk4V1FEZmh4SDQ2eWwyRDFuYm9aV3B2NlpNX2JtZU5hR0c0TVFhanc1UHBFYndYLXNKUmU1ZDN2b1BHcWlnZWpxME92TVBiMHFYSVBkMHlZczdra0haZ1VRclJzQXU1cE9HWGg5VmZqYkRmTFFZd1Uw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpthanksputinzelenskyenvoysforlargestprisonerswapofukrain",
-   "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill",
+   "key": "therightwaytoreinintrumpstariffsthehill",
+   "title": "The right way to rein in Trump\u2019s tariffs - The Hill",
    "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNZ04zQXZLNHNacHVjUDBFankyZTI0aFEybUtSaUI3dFVrU3l0a2NDOXJVLTBCV2k1cGNCcGlROTRuWmZJRkk2b0hVejdoenBpRGVMMEMwRWVzTXFqMl84ZVRGTlhEbEhsRnNGbENnUEhnZWx1LVk1T201M1VJMDNKVzE0Y9IBiAFBVV95cUxNdFZZcmV1X0Q0OXNiOUlZU2JvbkpEcENVTWZ3enRrLTZWUGhfeUVwR3VLRW9DZExhZDBaZVRVci04NGVHVHROaHgySEF2VWdHLWZSUTMtY05xZHhvNU1OV0tVbk9keHNrZVVZYVFESjFyWmhaWkp6S1VCZDRma05xRlRGbmJZNXgy?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -151,10 +101,58 @@
    "pts": 22
   },
   {
-   "key": "trumpsaidagainthatwewonthewariniranthecontrarian",
-   "title": "Trump Said, Again, That We Won the War in Iran - The Contrarian",
-   "source": "The Contrarian",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVjRYcVlRRVpJRlJ6ZjltUnBreHpxcnBYVmF5WG9MczBWOEZCWE5hNkNSV2lrZGVQR19MNjRBd0F2b3E2aGFNYTlMQzk5RG5HTmhZRDRGTEtORThZZXg4UU83Y3VTSWhaUVNWWVZTT1RXU1E?oc=5",
+   "key": "fromtariffstotraffictrumpisadisruptorletterstotheeditorsunse",
+   "title": "From tariffs to traffic, Trump is a disruptor | Letters to the editor - Sun Sentinel",
+   "source": "Sun Sentinel",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONE9Td29rT0tkTTR0RVhKbF9walZxYVMydFhSUmtlcS1QdVJyaUNiUHRibkw5UUtZT0FRbXRDaEQ4MmZBRDgzYnUyQ3FoLWxDRVVfaExwYXZJQmZzRjBuS0lyWlVsY3pZdEJQMEpoQk1pTks3dnhVN1NEbFNtN2w1RGt4eVdLYWE0NDlVVHpfTnhGbjVCZ0QzdmlkSnFoTGx6UlVTMnZDdXVSaGs?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "noreturntopretrumptariffsbideneraofficialsaystrumpstradepoli",
+   "title": "No Return to Pre-Trump Tariffs? Biden-Era Official Says Trump\u2019s Trade Policy Could Outlast His Presidency - Benzinga",
+   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMirAJBVV95cUxOT1lGM2J0U2VLV3pKa2REcWpxMWVZMFR5LUhjcDdlcmNadEt5S2xqN1hfTmFOSWRSc1VhSmp5VEV3WUcxbUo0ck41MEJhOVFxdWxWcTd4Y2YxWElwNnJyaW5HeFQ3NktSZFVza2UwVjlENXFTb3d4VGJBZnVZLUxBcUxpMWN3Y19TU2NRanROdWtJS2ZzSHdhdEZjOGlSQVhpNTk2aC1Kc2FtLS1xLW40TTYwMkRYM2x2X0toc2UxQkVZZ3lmeko4NHJBS2lheEFaY0x1YjlldlBuRWlPaGl4MzVZMkJhM1kxTTJtUEQwXzMtckJxYlJGa0JYbDVjTXZsa3dvcGd2czZwZ3VNSVZYdG8wY21ydVVwZldNUlJjakw0LUF5cGpRTGpkYzE?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "howtrumpstariffsarereshapingtheirishwhiskeysalesmarketyahoof",
+   "title": "How Trump's tariffs are reshaping the Irish whiskey sales market - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNaGRrVGZjRzd2MF9EUC1lS0NjeWFjdVZ4V1hPc2ZFNDhCOW4xVlJHeWZUemJLaVViTUVPSGpfVFkwa09hd3BOQkFfSW90ZURVbks2YmdMNHUyWU5MWHk2TXdXaFJMb2lKRFMyNEtIN09pT0JnNlA0a2x0X1pFQmp4bWZBTUUwUmZ0UWlSVGotZHJJSGxOcGthWWNHTkx4STRuQVdHZHdR?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "commentarycanadaseconomictroublesbeganlongbeforetrumpstariff",
+   "title": "COMMENTARY: Canada\u2019s Economic Troubles Began Long Before Trump\u2019s Tariffs - EnergyNow",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb3JxU0h5cGpxQ2V3QW9LaDM2SkFhdkJaODRqSjRDYi1vTGJuVnBzMHNUMW0tQjF6NkxSTGJoLUJLd0ZQTGxMSFJXX2NYTkRpTWVUajlSMlJtelo0bjgtZC03Qk9TQnFadFRxTm5haDNnMkJweGNWblV5UjM4dkVRakZ4T2NoaElTSkMtSFVXZGw1dWJqNGlhNXNwWWdHeDVC?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "endtrumpstariffspattymurraychallengestrumpafter90bcanadatrad",
+   "title": "'End Trump's Tariffs': Patty Murray Challenges Trump After $90B Canada Trade Remark - International Business Times UK",
+   "source": "International Business Times UK",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTEweXcySjlhUXplcmZQZ0RsVVdlYk5tOE9sakxjV0ZycXROSkI1VDdIUk1CYVJTWjVadTU4eHptSDk1WXB4MVlKSkhuNzUyNFNKci1hUkZvcFVzMWwtRHdXaEdwMURwQWRzV0UwWmt6T1dZbjlqNC1iclhkVlg3Z3U2c0JKQ3VU?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -175,54 +173,6 @@
    "pts": 22
   },
   {
-   "key": "whitehouseannouncesvietnamsc130acquisitionjanesdefenceintell",
-   "title": "White House announces Vietnam's C-130 acquisition - Janes Defence Intelligence",
-   "source": "Janes Defence Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRmtUSXRRMTVlMXlWYzJDWUM1bExaLU9JWGQ0bnM2ZmQ3TW8xNjlJVkN1eUhXUlh4VDJfQVdoTGdiNjN3YkM5bkpYOTJKZ1JuYTZseUE4ODVldDdDa3BWRmllOVdtbC1jR2EtcE5iUk00azhZcXFFQXFUTWpzTlBaTUZMT3RnT082VGRtTHhLN0NZVHowWGJLV19SUmFUUm00LWpianIzUFh0aVZJc1VvRDY3TTczelJibXpVeFZn?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "whitehouseconfirmstemporary10percenttariffforindiaafterussup",
-   "title": "White House confirms temporary 10 per cent tariff for India after US Supreme Court ruling | Akashvani News - News On AIR",
-   "source": "News On AIR",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUVtOUxmV0ZtMHh0M01NWDRQN0ItVlNBd3ZvZVI0bUJLRnEyT3p2Xy1Hb1N6ZDdmME1LVUt6NzRkNzVyTmdydGxQS3VkSm5iTWY4N0JOWThfLWw0Y0VxVkFDSTZrSzhSZHNiZFZpQmVaai1JOUFqQVQ2MmNNREVRTGI2YTJ0NmVYY1VPSHNoc1g2bWxRU01jMFVtWWNtMVJpWXFMbmhWOA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "chinasaystrumpofferedtosellmoreuschipsincludingnvidiaprocess",
-   "title": "China says Trump offered to sell more US chips, including Nvidia processors, to Beijing - Open Magazine",
-   "source": "Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeWc0dkd0SERVc0IzODl1RXdDV0ZfSEpJeDBZWHZNWVY0QXFZaTQxMDlKVmswOTk5U0ltZzB6YU5ST2xfby1mYVI2NEgzZ2dobHU5UHp0YXZkYlN6cGctTGRoV0lWbUl4UjlLRTBEYklXUGNWT2g4NHJ5S1JfY2NraXBoVVVpVlp5Q0lLOWIzUXlqWE5EdEtoTGs2bUxRLUJTMnVJbUNiOVRoLTVpYVh2UndnY2RxUTN1eEt3?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "amdstockleadschiprallyaftertrumpxidinneraschinasaysusiswilli",
-   "title": "AMD Stock Leads Chip Rally After Trump-Xi Dinner As China Says U.S. Is Willing To Export More Chips To Beijing - International Business Times Australia",
-   "source": "International Business Times Australia",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOcXhWeEZLWi0tbXpQOEdOa1JlU2tKZmdDRi1KWW9lZUVTa2dJOHJGa1I4NmJITjRIV2xzZXVTZ0Uxck9kSTBZMnFGQ0x2Qmp3MjFfMzJPdVZ0RmpYbHhwdjc2dnJ1YkhhZzdBbWFsN1dPOXRrX2M1SXliQ2lWaHZmNA?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "opecchiefrejectswidespreadforecastsforglobaloilsurplusbloomb",
    "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com",
    "source": "Bloomberg.com",
@@ -235,12 +185,61 @@
    "pts": 20
   },
   {
-   "key": "europesmajorcentralbankspoisedtofollowthefedwithyearendrateh",
-   "title": "Europe\u2019s major central banks poised to follow the Fed with year-end rate hikes - CNBC",
+   "key": "westasiaexportsnotopecquotaswilldriveoilpricesin2027energyas",
+   "title": "West Asia exports, not OPEC quotas, will drive oil prices in 2027: Energy Aspects - CNBC TV18",
+   "source": "CNBC TV18",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOTU9ZaHZUSUtxZGZac3JHS2ZvZzlaNUMwN0g3TGtFSTd4dF91YV9NZFBfNnBBdlJTcXNQd3l2aThTQ3dTZjBOYk9MUDdxdk10YWhMajRJRjBEelo2d2FwRjE5S05vVU9BMGNEZjFNeEJrSGs0eTBUQUNzYVVrMHVQOFpzQ1dLUnhvR2IzSzZGNlhibnNOVmtsV1VVX1RZQlBWTTVnYVhqQk5DcUd0Z3UtWExZeXdwQ0FiM1pBUVBpcHJBbTNDVmFMVW1RdWVnMFRMU25BRlBB0gHbAUFVX3lxTE0weWhKbkNzRERsVDlQanhCT2NscTFrSHNjMkRQTFJkNUdWWjVWUkRWQmxsUTZxd1RPZHg2QW0wMG5fQlVtMVdwbFVTZlh4Zjl4OFIwOTZTUUJKT2pwaC01ZUQtSkNTbXIxZTFQTjdKS2c4eTFBNjQxSEtPSVdhb2NXY3J3ZzVUYTBYLTRkWEl0VmJGcWp6Q0k4ZWg3LTVxV3VrRzNudXpHVHZXd29ac3ZJRVFKc1BzbzlsYUo5Z1JETXRTNUpHbUFCaGVxdFN6MW5nc3NmNGdQYjFFbw?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "thefdaapprovedcancertestleavesabigquestionunansweredbloomber",
+   "title": "The FDA-Approved Cancer Test Leaves a Big Question Unanswered - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2EtXzJBMExSSFdiVFdrbzF0ZkFLbUFkc28yYXdYMUVXNVM5MmduUXZNU3cyeXcyWFlSWm9teVhkWVpuNXJ1N1NVYklCU1lPSnUwMkpQU2k3N2o3VTdRYV9yVzBndExHYnlPVUZZU0Yxb1V2WDRNX3lWcU1aN0JnWjBZNkZNdWtwTXNONm9hc0tYUFNmS3pkWE9NMFhVRWo3VnlfZkc3WVhuOGR6MHdxZUNBVQ?oc=5",
+   "themes": [
+    "pharma"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "fdaapprovesmodernasmrnaseasonalfluvaccineabcnewsbreakingnews",
+   "title": "FDA approves Moderna's mRNA seasonal flu vaccine - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
+   "themes": [
+    "pharma"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "europeancentralbankfollowsfedwithratehikeaftersurpriseukhold",
+   "title": "European Central Bank follows Fed with rate hike after surprise UK hold - CNBC",
    "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQMmtJdXNEenRiR3dEdWR1UEdOWUVWdWloQ0NWbEMxcnExT0piMTBCYXhkT2VJSjIzUW9qbHIzeDgyZ1hwaHBVVm5qTncxVV9fR2hxWWNqMU5vbDU0cmFDUGs3SlBJSnFLUGpja3RYM2lCbUxidVhSV2loY0VjeVZrNHM2RGJMemtKbHVhb25jUzg0MFAwaUplU3pR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9Vbi0xVEpaS216Yll6X3ZQbXVGUHhXNlpWZVlJMFBEY3ZtNmUxaENJWnNqR2c4UTBxRDhyRmRMYXFpbk9PeXFIcmtrWWFXbGQyYzBRTlJGRkhEazk0UDliRmx3WW5sazNWTjUtQ2JMVHo?oc=5",
    "themes": [
     "rates"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "europeancentralbankraisesratesbyaquarterpointtocontaininflat",
+   "title": "European Central Bank raises rates by a quarter point to contain inflation intensified by Iran war - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQb05VX0trRmdTaXdXdUFZWngwS2N5RXl3YWlDdVY3U1hGT0ctdE1kX19oRXUyNDRfNFhtODk1LXVWSHpiY2VCUUpwTUdlRFpycmRfNmpoak0tTnltRWFadnFBY28tZC05WlBXeko4NlFyWVFnalM0ZmpnNFBDVkRBYjQ5cGNPNG9sUjZzWXJkQk81V0dNbEpaM3Q1R3BRUF9FdldhZE1vY3ZtSmRLdXBROEVn0gG3AUFVX3lxTE9TYWdmeHZIZEtZUDJGeUNkNk5mRU9vNXJuZDFscF9fME1zTkhHcjNuN09NZ0ZZX1kwQUZ5ZjRGdnJTUC1uMlQzOWZuekZUUlZvVGFfSXlDckJCQV9wMThtWmowUk9lY0U4NE0yUUR5NzZUM2pKaDFiWWdqcjhVQzlhNVU2Wm9mWnFsd0tKUFh6ZXhpTUItXzVGRlYySDlaLV9YMW1ITHRVNlJXNjJHemlqX0lqREhuVQ?oc=5",
+   "themes": [
+    "rates",
+    "geopolitics"
    ],
    "trump": false,
    "trusted": true,
@@ -250,93 +249,108 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 92
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 82
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 61
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 68
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 100
+   "why": "volume not confirmed (0.6x normal)",
+   "score": 69
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 80
+   "why": "volume not confirmed (0.7x normal)",
+   "score": 70
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 83
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 72
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 72
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 64
-  },
-  {
-   "sym": "XOM",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 92
-  },
-  {
-   "sym": "CVX",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 92
-  },
-  {
-   "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 222 min old)",
-   "score": 57
-  },
-  {
-   "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 224 min old)",
-   "score": 64
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 92
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 64
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 64
-  },
-  {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 714 min old)",
-   "score": 62
-  },
-  {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 714 min old)",
+   "why": "volume not confirmed (0.4x normal)",
    "score": 59
   },
   {
+   "sym": "SOXX",
+   "why": "volume not confirmed (0.5x normal)",
+   "score": 60
+  },
+  {
+   "sym": "TSM",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 60
+  },
+  {
+   "sym": "XOM",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 57
+  },
+  {
+   "sym": "CVX",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 57
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 623 min old)",
+   "score": 55
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 625 min old)",
+   "score": 62
+  },
+  {
+   "sym": "XBI",
+   "why": "volume not confirmed (0.6x normal)",
+   "score": 59
+  },
+  {
+   "sym": "LLY",
+   "why": "volume not confirmed (0.7x normal)",
+   "score": 39
+  },
+  {
+   "sym": "PFE",
+   "why": "volume not confirmed (0.8x normal)",
+   "score": 67
+  },
+  {
+   "sym": "SPY",
+   "why": "volume not confirmed (0.5x normal)",
+   "score": 58
+  },
+  {
+   "sym": "QQQ",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 57
+  },
+  {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 222 min old)",
+   "why": "stale quote / market closed (last price 623 min old)",
    "score": 70
+  },
+  {
+   "sym": "LMT",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 64
+  },
+  {
+   "sym": "RTX",
+   "why": "volume not confirmed (0.5x normal)",
+   "score": 65
+  },
+  {
+   "sym": "NOC",
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 55
   }
  ],
  "paper": {
@@ -350,7 +364,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Thu 17 Dec 2026 07:53 PM AEDT",
+  "last_scan": "Fri 18 Dec 2026 02:35 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
