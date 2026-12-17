@@ -1,7 +1,7 @@
 {
  "mode": "LIVE",
- "generated": "Fri 18 Dec 2026 06:58 AM AEDT",
- "fx_audusd": 0.6451,
+ "generated": "Fri 18 Dec 2026 10:27 AM AEDT",
+ "fx_audusd": 0.645,
  "signals": [],
  "events": [
   {
@@ -29,10 +29,10 @@
    "pts": 30
   },
   {
-   "key": "canadaisourallysenpattymurraytakesaimattrumptariffspledgesde",
-   "title": "\u2018Canada Is Our Ally\u2019: Sen. Patty Murray Takes Aim at Trump Tariffs, Pledges Democratic Reversal - TradingView",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGtmdmkxMmdqZ0RXYVVBeDNFNWxCT3lxd1dHbGhUM2pKZXFiS0prQUdRZ3FlUjJ3Nmh0S1BxX3RsaTZrcTVwc2o2U1NSQ0tyeGZ4dzNkeUxjTEc5NzJIVVBEamZoeTRYQzJIYlF2ZlJKYy1rdkpEbHc4S0pVY2k0RkVUUjNsS2VoZ1N2Vkk1MEYyMkVDRllGdW5zSTRINDVReTRRYWpQc091XzhfemtSN2N5Z3E5TG1LQVhOSmZReXFGVENyMnUyZmtaQlJPZ1JoLXk5TzhkRHppT0hjTThKd3ZEWQ?oc=5",
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysth",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Journal Gazette",
+   "source": "The Journal Gazette",
+   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaVBqeFo2Z294eW9NSXBpRGtzYzNPSkF4TkU5U3lDV3dGVjBRWmxZbTFKV3pZaEN6b3d1TmhTcjBiWmFaQVBqMW9makxEVXFDQi1fY0lnWU5rT2Fzd3h6RE1JUzR4TVd2Qi0yNEY4V2NNQ0U5NWVpQTNRRXlRQm1GMmtIcmJYbmJaVDA4U3ZMc282Zy1UV2V0MmVscXdzVEV4dGM2ZktUYm5IdWFncmllR2lJeENFeDZ2WXA3RF9YeGZ1UmJmVjNVSEdrTFU4OUw1RVRUNjIxMU1RR0FyamdIRGp1czdBVDhlS1gtdFpjbkNtZw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -53,10 +53,22 @@
    "pts": 22
   },
   {
-   "key": "trumpcoulddelayjan1tariffhikeiftradetalksprogresshoekstrasay",
-   "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says - Global News",
-   "source": "Global News",
-   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01VEhMQTVSUDRYN2VGa1dvYlEyS3hOODRic1R1b0x3ZVNDdWxXeDUwMDV1MzlTTWxpVHJHdW9vbzRVN0t4UlVxNmRSaHZzd1ROdUlwcHBTbnNxSi1DdXpsX3RvVHJralVzQzFZSzVvbEdHUHB5YlRXNw?oc=5",
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsayspo",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Post Register",
+   "source": "Post Register",
+   "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxPMTRIZkYzR0FVNjFSTVVpZ3p6YlI0clBLTHpwQU5hT21qejRJcjdBenU4X3o2ek9vMGxiZUFtNmQ1MGFkRGFVcEkyaks2ZkJEYnJhOWV3MHhsQk90aGNGM3VmalRLRjFiajRhYkxyTkoxSDFma0FVM0FvYnJoLUJ4dnR3NHhMZzJTNmtVWll3aW95OGxYU0JHMkNLSFJGQVgyV0ItYV9ReXNtcFZFOTJKa1lSSVMyQmtXNVdtZlVfRU8zUHhrRnp0Ri12QjhVNjBFakdTRXl2UUxXYVFuUmszY3U5Y3R2cFp2SHdoOQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "canadaisourallysenpattymurraytakesaimattrumptariffspledgesde",
+   "title": "\u2018Canada Is Our Ally\u2019: Sen. Patty Murray Takes Aim at Trump Tariffs, Pledges Democratic Reversal - TradingView",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQOGtmdmkxMmdqZ0RXYVVBeDNFNWxCT3lxd1dHbGhUM2pKZXFiS0prQUdRZ3FlUjJ3Nmh0S1BxX3RsaTZrcTVwc2o2U1NSQ0tyeGZ4dzNkeUxjTEc5NzJIVVBEamZoeTRYQzJIYlF2ZlJKYy1rdkpEbHc4S0pVY2k0RkVUUjNsS2VoZ1N2Vkk1MEYyMkVDRllGdW5zSTRINDVReTRRYWpQc091XzhfemtSN2N5Z3E5TG1LQVhOSmZReXFGVENyMnUyZmtaQlJPZ1JoLXk5TzhkRHppT0hjTThKd3ZEWQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -77,6 +89,18 @@
    "pts": 22
   },
   {
+   "key": "trumpcoulddelayjan1tariffhikeiftradetalksprogresshoekstrasay",
+   "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says - Global News",
+   "source": "Global News",
+   "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01VEhMQTVSUDRYN2VGa1dvYlEyS3hOODRic1R1b0x3ZVNDdWxXeDUwMDV1MzlTTWxpVHJHdW9vbzRVN0t4UlVxNmRSaHZzd1ROdUlwcHBTbnNxSi1DdXpsX3RvVHJralVzQzFZSzVvbEdHUHB5YlRXNw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumpstariffwarisraelspushtoprotectbillionsofdollarsinexport",
    "title": "Trump\u2019s tariff war: Israel\u2019s push to protect billions of dollars in exports - Ynetnews",
    "source": "Ynetnews",
@@ -89,58 +113,10 @@
    "pts": 22
   },
   {
-   "key": "fromtariffstotraffictrumpisadisruptorletterstotheeditorsunse",
-   "title": "From tariffs to traffic, Trump is a disruptor | Letters to the editor - Sun Sentinel",
-   "source": "Sun Sentinel",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxONE9Td29rT0tkTTR0RVhKbF9walZxYVMydFhSUmtlcS1QdVJyaUNiUHRibkw5UUtZT0FRbXRDaEQ4MmZBRDgzYnUyQ3FoLWxDRVVfaExwYXZJQmZzRjBuS0lyWlVsY3pZdEJQMEpoQk1pTks3dnhVN1NEbFNtN2w1RGt4eVdLYWE0NDlVVHpfTnhGbjVCZ0QzdmlkSnFoTGx6UlVTMnZDdXVSaGs?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpadministrationhasopenedsixsection301tariffprobeslegis1",
-   "title": "Trump Administration Has Opened Six Section 301 Tariff Probes - Legis1",
-   "source": "Legis1",
-   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTFB3enF1bG5ERFl3UXk3VDFwZFlYZ0RGX05VaVlkV3hnZ3VRV1ZoYkM2ajR5UGNGaVpacGVOSFdhaDhEOEgzVTJkVDlHUW1aeXlaNkxQVlFJQW8tM3p3WnRseXdBdk9YWG8xY0tnVmZSenV2QjZNRW5V?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "commentarycanadaseconomictroublesbeganlongbeforetrumpstariff",
-   "title": "COMMENTARY: Canada\u2019s Economic Troubles Began Long Before Trump\u2019s Tariffs - EnergyNow",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPb3JxU0h5cGpxQ2V3QW9LaDM2SkFhdkJaODRqSjRDYi1vTGJuVnBzMHNUMW0tQjF6NkxSTGJoLUJLd0ZQTGxMSFJXX2NYTkRpTWVUajlSMlJtelo0bjgtZC03Qk9TQnFadFRxTm5haDNnMkJweGNWblV5UjM4dkVRakZ4T2NoaElTSkMtSFVXZGw1dWJqNGlhNXNwWWdHeDVC?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "endtrumpstariffspattymurraychallengestrumpafter90bcanadatrad",
-   "title": "'End Trump's Tariffs': Patty Murray Challenges Trump After $90B Canada Trade Remark - International Business Times UK",
-   "source": "International Business Times UK",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNYTEweXcySjlhUXplcmZQZ0RsVVdlYk5tOE9sakxjV0ZycXROSkI1VDdIUk1CYVJTWjVadTU4eHptSDk1WXB4MVlKSkhuNzUyNFNKci1hUkZvcFVzMWwtRHdXaEdwMURwQWRzV0UwWmt6T1dZbjlqNC1iclhkVlg3Z3U2c0JKQ3VU?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumps50autotariffshitjan1with27000canadianjobsonthelineasca",
-   "title": "Trump's 50% auto tariffs hit Jan. 1 with 27,000 Canadian jobs on the line as Carney refuses to rush a deal - Yahoo! Finance Canada",
-   "source": "Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxOQkd3YjluYkM5Z3VWR0hYV3FxeVNqaUk1UDQzSlpvQTM4bzB6NFBOY0FpbFpZMEozclJUNDFwUmgzUGlTYXVfdEltTktRS2c0a2FWaVROeWpVV0hjcjFhZEpOdHByNjF0NWZHanNjWlRjanJMRUN3NjFhWjE2UFhZRQ?oc=5",
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysot",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Ottumwa Courier",
+   "source": "Ottumwa Courier",
+   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOUFjWlB6MWd1SUFsLXNoMThBczVMTTNzSFRFMWUyQ25tUjUxQldPV0RtaWNVNEM2Qm5ZMC11OU5zS2dyM1dfRHhrbW9ISG9jckNKMnh3X0tnc3BNQjVPQ3lqd2hBNGk2MFNYMkJsb0hrQzh0dm1VSzFDRzhhYlRJbmg3N0hJOTdCTkpTeDhmSjVROVFzWVZmSWRNTXdKbFRUXzBkTUtEWTAzZ3Zqanp2YXNBbDMwSkh1RXU1Nk9YdUJacW5vN0Z6UmFiakRLVFBOa0pmUTNLRFZ3QTY3VW00cmY4X3hQV0tWTm51elg2ZHl0dVZTUEF0UThPeC0?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -161,18 +137,6 @@
    "pts": 22
   },
   {
-   "key": "trumpcommercesecretarydefendsadministrationsactionsonnvidiae",
-   "title": "Trump Commerce secretary defends administration\u2019s actions on Nvidia exports - News From The States",
-   "source": "News From The States",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOFBMNmFEbnJlX3J0bFB1b2FzY093VlRYN3B5YWdMNkVYMlNxSUVmRXoxQ3g0dFM3Y1Z4d2F1WjFHZnhWNmFla2pMUjhNclozakZPVW1HSjZONlI2a0NTdmgyV3BlbkZZQmZvVjJQblVHSWxXSnBYSW1fcl9vVDdVZ3FkbkFGOXo0MEdlY21td1dGZXlTMDVqbWk2NXVOc3dSUGRwckZqMUhNZmVCemhQV2F5VQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "westasiaexportsnotopecquotaswilldriveoilpricesin2027energyas",
    "title": "West Asia exports, not OPEC quotas, will drive oil prices in 2027: Energy Aspects - CNBC TV18",
    "source": "CNBC TV18",
@@ -185,10 +149,10 @@
    "pts": 20
   },
   {
-   "key": "thefdaapprovedcancertestleavesabigquestionunansweredbloomber",
-   "title": "The FDA-Approved Cancer Test Leaves a Big Question Unanswered - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNS2EtXzJBMExSSFdiVFdrbzF0ZkFLbUFkc28yYXdYMUVXNVM5MmduUXZNU3cyeXcyWFlSWm9teVhkWVpuNXJ1N1NVYklCU1lPSnUwMkpQU2k3N2o3VTdRYV9yVzBndExHYnlPVUZZU0Yxb1V2WDRNX3lWcU1aN0JnWjBZNkZNdWtwTXNONm9hc0tYUFNmS3pkWE9NMFhVRWo3VnlfZkc3WVhuOGR6MHdxZUNBVQ?oc=5",
+   "key": "fdaapprovesnovosnextgenerationobesityinjectionglemwaycnbc",
+   "title": "FDA approves Novo's next-generation obesity injection, Glemway - CNBC",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZw?oc=5",
    "themes": [
     "pharma"
    ],
@@ -197,10 +161,10 @@
    "pts": 20
   },
   {
-   "key": "fdaapprovesmodernasmrnaseasonalfluvaccineabcnewsbreakingnews",
-   "title": "FDA approves Moderna's mRNA seasonal flu vaccine - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOU1BQaW1BVDVnZmczM0Z2LVJBR0RuZEFxc25uSW10QTIzSlhBX0VGQ282YU5EMWI2M3FoTnJmTGU0WGY2RVdFXzNoanREejdsUHVDWUZXMWdJUldzUHB0R1ZWYjUydHU1YTRfYnVqdnlZU0VsTXNjS203TG8zWDI4OHgtOFBqcXgxYUIzanBDU1h3WjFmdlhiUtIBngFBVV95cUxQbVdvZXgyUFJhSlVYU2c2UzlnTzJGY25ubnBHSlVLTGNWcnBzZm1rbktweEpjTURzRGIyQURmd2p4Q3V6eUthX3FBZnFRYmc0Mjk0NUlKaUZhRld1aVIyS01fNmJ1VVN3eE1PeS0wQmQtUnZ5LUJoMF9YZGt5TmV3MGc5UFJDQmRuRE42MkJ0TnhRUmZVYjJqbW5tM3RUdw?oc=5",
+   "key": "novogetsusapprovalfornextgenobesitydruginracewithlillyreuter",
+   "title": "Novo gets US approval for next-gen obesity drug in race with Lilly - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
    "themes": [
     "pharma"
    ],
@@ -221,6 +185,18 @@
    "pts": 20
   },
   {
+   "key": "egyptcentralbankholdsratessteadyasinflationacceleratesreuter",
+   "title": "Egypt central bank holds rates steady as inflation accelerates - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
+   "themes": [
+    "rates"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
    "key": "lutnickdeniesdelayingchinachipsexportcontrolruleforfinancial",
    "title": "Lutnick denies delaying China chips export control rule for financial gain - Reuters",
    "source": "Reuters",
@@ -233,12 +209,36 @@
    "pts": 20
   },
   {
-   "key": "newtariffpaymentshavecosttexasimporters47billionmarketplaceo",
-   "title": "New tariff payments have cost Texas importers $47 billion - Marketplace.org",
-   "source": "Marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUsxNVZ2c3J6TjRwcU5pY2Q3bTFEMmFlZG1FS0UycnNQSHBMUThEdjdRVV9NUDNuU3ZXcTVQRHJObTljNzFCMlZuT3U2WEl0OHVEaDltV2RvMkFiTk1MTFpkWC00eFc3VnRab3ZmUUh6dE5xZG5Xa2NjYnF0VHNjdWVFV2J2MGpNRlQ4TlBNQVRuWE9ZZ0tlUUYtSk9ZSjA?oc=5",
+   "key": "shownewsvietnamexpandsusdefencetieswithc130jands92purchasesf",
+   "title": "shownews - Vietnam expands US defence ties with C-130J and S-92 purchases - FW-MAG Future Warfare Magazine",
+   "source": "FW-MAG Future Warfare Magazine",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQVU9Ja1JxVjBXNGJuNTJ3TEFrXzhUM29KSnJzOG55SS1ibzhSZFh4UnY5ajRFNFBBTUxyWTB0Tl9sUUQ3TDZJcFJsMGwzSzVsTDNDVzE2YmF4WUp1Y2V1MnFUVzh5TjQyQ3haSGdxazZUY2kwdUVZUnV0eEs0M0ZHY3E3b3h4MThBcFlxeU1hREZyaklyMTNZdFU0S1FBVzFY?oc=5",
    "themes": [
-    "geopolitics"
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "admeyesonasiadefendtexdrone40winsjapanesecontractaustraliand",
+   "title": "ADM Eyes on Asia: DefendTex Drone40 wins Japanese contract - Australian Defence Magazine",
+   "source": "Australian Defence Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSTRRbDRFUTZndTdMNDJ4WHk3djhOR1FyaTZVYXZkS0k5WUNmQUtpTFFmSXFadGFFLUhHc3VMYVBwZTVQUFo0RGpIank3bHVwLTlQYmV4LV9QS2ZRYk4zeUUxdGZXbjNWUEN6TUdnanVSbTl3X1JyX3RIZVRUN1loTE5YcDhjUHhsakd0UjV6WTBMeG0wVnVqai1ERjVOQXR6dTFYWTFXYlhMc3M?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "ventiaawardedextensionofdefencemaintenancecontractwwwdefence",
+   "title": "Ventia awarded extension of defence maintenance contract - www.defenceconnect.com.au",
+   "source": "www.defenceconnect.com.au",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1J5cFM2MGx2amU2MU5ocjdBeV9scE1UVTl3dUJNMnY1eGl5Y1NTMW5SZmVHV25zYVpVNkNDNEJRZkNIcEs2MGxZZnlUeF9kbGZIQnIwSkx0NmdUZmhfQU8zQU52aG1HNXdwVnRJWHJxUHFxa2R2T1JMNFE3QUxKVVlOcjYyb3NTN29JWHU5aURfdHB3TkdNd2gtMTBTOFVoa3ZB?oc=5",
+   "themes": [
+    "defence"
    ],
    "trump": false,
    "trusted": false,
@@ -248,108 +248,108 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 81
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 50
   },
   {
    "sym": "ITA",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 81
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 100
   },
   {
    "sym": "XLE",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 69
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 72
   },
   {
    "sym": "FXI",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 47
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 54
   },
   {
    "sym": "NVDA",
-   "why": "volume not confirmed (0.0x normal)",
-   "score": 64
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 39
   },
   {
    "sym": "AMD",
-   "why": "already moved too far today (chasing)",
-   "score": 74
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 92
   },
   {
    "sym": "SOXX",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 77
   },
   {
    "sym": "TSM",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 84
   },
   {
    "sym": "XOM",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 57
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 82
   },
   {
    "sym": "CVX",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 58
-  },
-  {
-   "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 887 min old)",
+   "why": "stale quote / market closed (last price 148 min old)",
    "score": 55
   },
   {
+   "sym": "WDS.AX",
+   "why": "price not above VWAP and 20-bar average",
+   "score": 70
+  },
+  {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 889 min old)",
-   "score": 62
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 51
   },
   {
    "sym": "XBI",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 36
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 55
   },
   {
    "sym": "LLY",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 70
   },
   {
    "sym": "PFE",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 71
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 76
   },
   {
    "sym": "SPY",
-   "why": "volume not confirmed (0.0x normal)",
-   "score": 70
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 78
   },
   {
    "sym": "QQQ",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 70
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 74
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 887 min old)",
-   "score": 70
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 38
   },
   {
    "sym": "LMT",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 65
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 82
   },
   {
    "sym": "RTX",
-   "why": "volume not confirmed (1.3x normal)",
-   "score": 43
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 57
   },
   {
    "sym": "NOC",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 28
+   "why": "stale quote / market closed (last price 148 min old)",
+   "score": 82
   }
  ],
  "paper": {
@@ -363,7 +363,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Fri 18 Dec 2026 06:58 AM AEDT",
+  "last_scan": "Fri 18 Dec 2026 10:27 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
