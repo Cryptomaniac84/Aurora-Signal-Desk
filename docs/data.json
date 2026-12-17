@@ -1,7 +1,7 @@
 {
  "mode": "LIVE",
- "generated": "Thu 17 Dec 2026 01:39 PM AEDT",
- "fx_audusd": 0.6415,
+ "generated": "Thu 17 Dec 2026 07:53 PM AEDT",
+ "fx_audusd": 0.641,
  "signals": [],
  "events": [
   {
@@ -17,10 +17,10 @@
    "pts": 30
   },
   {
-   "key": "ustoscraptariffsoncolombiaastieswithtrumpdeepenbloomberg",
-   "title": "US to Scrap Tariffs on Colombia as Ties With Trump Deepen - Bloomberg",
+   "key": "dollarjumpstohighestsincetrumps2025tariffsunveiledbloomberg",
+   "title": "Dollar Jumps to Highest Since Trump\u2019s 2025 Tariffs Unveiled - Bloomberg",
    "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTFQxNTM4ZUJyRUZad29zc08wVHFob080VGJOcXFUYm9sTmJqR0wyZ0dxWkJfNTV1OXFobnFWakJkUF9sN2NtZmtTbkp0TWo0cTY3bmRDdlBRS3VJakVmajdaODZaQjlrcUFmZW9uc2JjVTNCVkNxMERtTi1FVlczTjdMQ09iSnpuQWJpNVIyc3J5SmN4ZkthWTdhVzVJYjYzRmtmRGphOFYwV2tuN3E4STVR?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNX2xrRHdRaEI2ZnZRcnE4ejAxWnBGekF1M3BpUkFDaTluREVZN1NIS2pBMzIyWGFZdDc5UmdVeTBJMFVIdmNPSGkwYWxwTmEyNXJWTUQyZHRzcXM5U0pHVkhHcVZjd3d0c2R6VUdtYTZhd2RhUTU3b3B3a2hOM3gwME1vY3dIQWhWOVFLUnRmWnVHQU0wbUlKMlNaTUJ6ZlRkZnZCZkNwSEtBVEY5ZWg3TDhvUQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -53,6 +53,18 @@
    "pts": 22
   },
   {
+   "key": "trumpstariffwarisraelspushtoprotectbillionsofdollarsinexport",
+   "title": "Trump\u2019s tariff war: Israel\u2019s push to protect billions of dollars in exports - Ynetnews",
+   "source": "Ynetnews",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wQkI2VTdXR29nTl9ONW9uLThWMGY0eWE0Zm91aldnRTJoQUZVNzhPUWpKUUlta0pXZnVmSTZydWNENDNoNGJOQ1Z5Q3BCS1Uya2RybVRSU09XdDZXQmFWbmVNWEo?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "dollarinchesclosertoerasinglossesfrom2025trumptariffsyahoofi",
    "title": "Dollar Inches Closer to Erasing Losses From 2025 Trump Tariffs - Yahoo Finance UK",
    "source": "Yahoo Finance UK",
@@ -65,10 +77,23 @@
    "pts": 22
   },
   {
-   "key": "carneyvstrumptradetalkswhatthejan150autotariffthreatmeansaro",
-   "title": "Carney vs Trump Trade Talks: What the Jan. 1 50% Auto Tariff Threat Means - Around Prague",
-   "source": "Around Prague",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEVENmc2Q1ZIdFFUTHd4MEp4czBySENkMmxMdVpod3RvcHhnSGhSSmxFZ2E5THBRX2xwTmJvVlk4V1FEZmh4SDQ2eWwyRDFuYm9aV3B2NlpNX2JtZU5hR0c0TVFhanc1UHBFYndYLXNKUmU1ZDN2b1BHcWlnZWpxME92TVBiMHFYSVBkMHlZczdra0haZ1VRclJzQXU1cE9HWGg5VmZqYkRmTFFZd1Uw?oc=5",
+   "key": "trumpxitalksendwithtariffsrareearthsandchipsunresolvedtheaus",
+   "title": "Trump-Xi talks end with tariffs, rare earths and chips unresolved - The Australian",
+   "source": "The Australian",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPSEVvdkJBQllXZFQ4bmdrV2hBZjZNMzI3MnU1dDd2VlpRRkI0emZOVFhBVmxiUUJodVRNYVVQZWZCd2dDLUNkUGpaQnFLMEE3YXVOc2ptODFJRzlEQXpVNlhTVC1zZEdWZHVXVzgwbkp4bTZvTVBKbWZ6NlByYnpwQXRwZXVtWExQSnVZbEJNMUdsaXV2UUpXUVVtV29vV2dUeUFjNVJsemt0UTFnUnVrYWRSUlI2T1NBNzk4OWhtelRrRF8zUVhGZVVmbk8yOWgyYkZxb2ZoYw?oc=5",
+   "themes": [
+    "semiconductors",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "dollarnowatstrongestlevelssincetrumpsapril2025tariffsoninves",
+   "title": "Dollar now at strongest levels since Trump's April 2025 tariffs - Oninvest",
+   "source": "Oninvest",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxObVdJcE5MbVpsQk1zWmRaSVU0S3lZei1JWjZlQk9mMDgwNGRnclVqRjBhU0pTQVZLVGZaNXZGRTRtS2dXWDdlTXYwUk5STG1LSDc1aTZndllEMU1GaEIxRnNQNnd5SkUycVpBUDV6cXFQOUoyVlhFVUdPS3hxTW5XZnFCZWtxc2VhanFhQkZza1NtNlE1MmZkMS1fMA?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -89,10 +114,23 @@
    "pts": 22
   },
   {
-   "key": "onlytrumpstariffscansavethesejobswashingtontimes",
-   "title": "Only Trump\u2019s tariffs can save these jobs - Washington Times",
-   "source": "Washington Times",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9iMWFtWlBMdjlNQVRlRExhdkhXWDYzQXVSQTJCYWUzVkQ5UEttRUxUM25XUHliMUhfQWpVTlhTRFhWSFFLY1k3RTRhQWc0Rml0Zm1Sbnd2LWktQjh2eU1JbklUZUtiMlBKNkYzZ0NVRjJBTlVEV2Z6dDFwMTJjTkk?oc=5",
+   "key": "uslngproducerseyebonanzaiftrumpandxicaneasetariffsenergynow",
+   "title": "US LNG Producers Eye Bonanza If Trump and Xi Can Ease Tariffs - EnergyNow",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQLVZYY21XOFZvYkJSZkxRckJGMGQ0VDNpZU1UekcwMTV2eWxPdVBVNUVDNFVZeF8wSHNnenFLeGZJbjJIZ2dnUlhfWjVndHlwYXB2TGV1SXhQdGRCOEhIYkU0M0Q4Sjl5UG5wMU9NNGpNZ3VmampPNlhrVElGTEo1UUUtZ1NLOW5rMjU0UEpoVkN0UXpkbFE?oc=5",
+   "themes": [
+    "energy",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "carneyvstrumptradetalkswhatthejan150autotariffthreatmeansaro",
+   "title": "Carney vs Trump Trade Talks: What the Jan. 1 50% Auto Tariff Threat Means - Around Prague",
+   "source": "Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQUEVENmc2Q1ZIdFFUTHd4MEp4czBySENkMmxMdVpod3RvcHhnSGhSSmxFZ2E5THBRX2xwTmJvVlk4V1FEZmh4SDQ2eWwyRDFuYm9aV3B2NlpNX2JtZU5hR0c0TVFhanc1UHBFYndYLXNKUmU1ZDN2b1BHcWlnZWpxME92TVBiMHFYSVBkMHlZczdra0haZ1VRclJzQXU1cE9HWGg5VmZqYkRmTFFZd1Uw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -101,12 +139,11 @@
    "pts": 22
   },
   {
-   "key": "trumpxitalksendwithtariffsrareearthsandchipsunresolvedbreaki",
-   "title": "Trump-Xi talks end with tariffs, rare earths and chips unresolved - Breakingviews",
-   "source": "Breakingviews",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQUw2LWRtc19sYnA1S083S0MyS04wRE5paW1zTHd0bDVuSlpaNzFYSUhqcWNnenpZREswcllJY0FaaXAtQ0poYWh3ZC1MQWxod1hKaTNJNlZRRVNjX1pUZDhLMTlqdHVQVVBaM3J0LTJNeUQ0dlJfTThGS1dseHhWdWtvM0l1LUJzaDlJZlpWOUlUQ1dmdFRr?oc=5",
+   "key": "trumpthanksputinzelenskyenvoysforlargestprisonerswapofukrain",
+   "title": "Trump thanks Putin, Zelensky, envoys for largest prisoner swap of Ukraine war - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPNldmaUN4NTBxUkU0WjlteE12a2hZamFXSFVISkVvMXk5Z3M4ZmUwYmF2RGVxNnFoa0VZQ3M5MzBIRmNWRWNQdF9aeW41Wl9yX3BoUHc3UmVlMTFNYmg2X1d3UGM3WUY5OGYxa1VOaGNGV0kyb2NyZS1TVjZzVjhFaXF3dW4xYWtzSUZ3akZMb2cwNVhFTjFN0gGcAUFVX3lxTE54Umt1VzMteUtuOEtuMUxIRlpWa2M2UXB5bWlkWkU0TXJ3ekRRaEtibHNsSmtkM0VfN0dsdFZMNDlJUTlidmxiMjE5M0VKbGpSanFFQzF6S1Z2V3djTllvUWU5WUJvOWhWd2VUUjhYZ19wQ1hvdUdtMzNQcjJoS0ZTNUhQVjRraWJiczkzZmpPbHBfbW5mcmR3N09sSA?oc=5",
    "themes": [
-    "semiconductors",
     "geopolitics"
    ],
    "trump": true,
@@ -114,12 +151,24 @@
    "pts": 22
   },
   {
-   "key": "trumpstariffspushcanadamexicoandbraziltowardnewtradealliance",
-   "title": "Trump\u2019s Tariffs Push Canada, Mexico and Brazil Toward New Trade Alliance \u2014 But Former Mexican Minister Says It \u2018Doesn\u2019t Have Any Future\u2019 - TradingView",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxNZGFJdUV4bVA0QjltVlFmbFBVVVRyaF9HdW8tcjcxdlBVQVMxdW12SWlvLXpRbWxPY2IwT25EY2t0WC1yMUVWS3ZHMy1ZQWJET19XejFTcEoxYURrZVlZOGx6WldsTW1uNzJENW5CQTdOcjhEc1laWU1PYW4wbWd1TGh5UFAxTlQ5dUktd0xNZXFvMF9ENFFCYlk1cmdMRVVib2l3WG9iQ21qdzRWbjVyXy1tQ25WS2hBbHhyTUFwXzhzamN3YWlsaVVKSHdOa2tPU2NWTkp3b1o1ODhkb3FybWNXdGRPbVF6d09qN0txaEN3OEJxY2NwZnhkbjhSUUJjWFpmM2hRSVVyRWRfTldsQWF2TDZaQWItQnc?oc=5",
+   "key": "trumpsaidagainthatwewonthewariniranthecontrarian",
+   "title": "Trump Said, Again, That We Won the War in Iran - The Contrarian",
+   "source": "The Contrarian",
+   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1FVjRYcVlRRVpJRlJ6ZjltUnBreHpxcnBYVmF5WG9MczBWOEZCWE5hNkNSV2lrZGVQR19MNjRBd0F2b3E2aGFNYTlMQzk5RG5HTmhZRDRGTEtORThZZXg4UU83Y3VTSWhaUVNWWVZTT1RXU1E?oc=5",
    "themes": [
     "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpreportedlysaysuswillingtoexportmorechipstochinaduringdi",
+   "title": "Trump reportedly says US willing to export more chips to China, during dinner with Xi at end of G20 summit - RNZ",
+   "source": "RNZ",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQa0x2LXdYcC1uWnR4UXNlRWgzNk95cUJQN0Z6akFuX2xXVVZWS2pDSDV5aE13N3BZZTZIRTFRMXhRRWlDa2staU1ob0ctekV4dGpocWI2d0NYckxtcjBnLUdzdGtQVUlJdWtJNkRyNXRQbEtsNlhJd2hKd0JrV3BUYm9OM0plaDB0cU5iU1hJVlBTYmhBQ1pZS1I1Vjl0TjR5bUc4djRKaU5rN2FNbDZnMnRlWnNyTlNwQjFWcG9ZejZlYm80VmFRcEhWNDFJc0Y1cXByNmtuNVZ1N1RibWI4X253?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -138,6 +187,30 @@
    "pts": 22
   },
   {
+   "key": "whitehouseconfirmstemporary10percenttariffforindiaafterussup",
+   "title": "White House confirms temporary 10 per cent tariff for India after US Supreme Court ruling | Akashvani News - News On AIR",
+   "source": "News On AIR",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbUVtOUxmV0ZtMHh0M01NWDRQN0ItVlNBd3ZvZVI0bUJLRnEyT3p2Xy1Hb1N6ZDdmME1LVUt6NzRkNzVyTmdydGxQS3VkSm5iTWY4N0JOWThfLWw0Y0VxVkFDSTZrSzhSZHNiZFZpQmVaai1JOUFqQVQ2MmNNREVRTGI2YTJ0NmVYY1VPSHNoc1g2bWxRU01jMFVtWWNtMVJpWXFMbmhWOA?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "chinasaystrumpofferedtosellmoreuschipsincludingnvidiaprocess",
+   "title": "China says Trump offered to sell more US chips, including Nvidia processors, to Beijing - Open Magazine",
+   "source": "Open Magazine",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeWc0dkd0SERVc0IzODl1RXdDV0ZfSEpJeDBZWHZNWVY0QXFZaTQxMDlKVmswOTk5U0ltZzB6YU5ST2xfby1mYVI2NEgzZ2dobHU5UHp0YXZkYlN6cGctTGRoV0lWbUl4UjlLRTBEYklXUGNWT2g4NHJ5S1JfY2NraXBoVVVpVlp5Q0lLOWIzUXlqWE5EdEtoTGs2bUxRLUJTMnVJbUNiOVRoLTVpYVh2UndnY2RxUTN1eEt3?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "amdstockleadschiprallyaftertrumpxidinneraschinasaysusiswilli",
    "title": "AMD Stock Leads Chip Rally After Trump-Xi Dinner As China Says U.S. Is Willing To Export More Chips To Beijing - International Business Times Australia",
    "source": "International Business Times Australia",
@@ -150,33 +223,9 @@
    "pts": 22
   },
   {
-   "key": "donaldtrumptellsxijinpingusisopentoincreasingchipexportstoch",
-   "title": "Donald Trump tells Xi Jinping US is open to increasing chip exports to China - Plataforma Media",
-   "source": "Plataforma Media",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNVHp5YUxmTWRiZEFfd25rd3hjeldEdzZGRFBiVFhWV0Q2R2JKeGN2UVBSdnFob0JNd3VRVU9qa0tMTjRPTXM0eEVRdzJ5SktvT3JUMm5BUndqSEZtYWdxZ194Z2VjUHV2czRIR1ZUdkR3d0hmMUdvSG1OMmoxa3RNTXVEUnRwOGFBcVlZVXE0RW5nUFhsdWdHSlBVbmNoNHp2SkpXcTh3SXJWWjRQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "chinaclaimstrumpwillgivebeijingmorecomputerchipsascongresswe",
-   "title": "China claims Trump will give Beijing more computer chips as Congress weighs export crackdown - New York Post",
-   "source": "New York Post",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdGJSb3djN0VMdFl5TVBETnhLd09LUEJTUEpTVDdrdDN4ZWlkdlpjcnhLcHU0MjNRVlJTUlpEOG85ZXNBQ09oaTV5LU9ONnRLVXgwSFdnZHEwMmxBaUVxbTUwb0hyMWhZT2JEb0haMVl1SjR0aU4yN3VsUEp0TjQtOTVGbzVxUThHQ19xSUFlSlpSVjlRdG9YZmtaaU8xbzFBbHAxM2ZNWi1JSk94ZG16eFE0eUNrMGox?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "opecchiefrejectswidespreadforecastsforglobaloilsurplusbloomb",
-   "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg",
-   "source": "Bloomberg",
+   "title": "OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus - Bloomberg.com",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw?oc=5",
    "themes": [
     "energy"
@@ -196,146 +245,98 @@
    "trump": false,
    "trusted": true,
    "pts": 20
-  },
-  {
-   "key": "newtariffpaymentshavecosttexasimporters47billionmarketplaceo",
-   "title": "New tariff payments have cost Texas importers $47 billion - Marketplace.org",
-   "source": "Marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxQSUsxNVZ2c3J6TjRwcU5pY2Q3bTFEMmFlZG1FS0UycnNQSHBMUThEdjdRVV9NUDNuU3ZXcTVQRHJObTljNzFCMlZuT3U2WEl0OHVEaDltV2RvMkFiTk1MTFpkWC00eFc3VnRab3ZmUUh6dE5xZG5Xa2NjYnF0VHNjdWVFV2J2MGpNRlQ4TlBNQVRuWE9ZZ0tlUUYtSk9ZSjA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "wewillnottakeordersfromtheunitedstatesmarkcarneysaysastradew",
-   "title": "\u2018We will not take orders from the United States,\u2019 Mark Carney says as trade war drags on - Toronto Star",
-   "source": "Toronto Star",
-   "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNMUl2b09iZkdRRHpPLW14UTBlVlBvMWFsUDN5aEpWVmVleGs2QlRsS3pDTF83NENIenV4MV8zSTJEdkZSWGxIWVE4NHlkRDB5UWIyQ09jdUpPWDBsQURrQ2VjWlpPRHFTZm9DRmdEQjNOeUo0NU14TUsyamtUM2E1UF9ETEZod0xyOEdYUHBkaE1tQ1dvYzg4M05NMHpZOWdOcXdaRnNqdm1uZnFCMG9pN1JfaUR3YXE5MFpyME1WVm5Ycnc0cFpveEE0OWpJcHM4RlZtV1JrSHY3czJ0WUhWenJYWlBXdjM1cUVUTDRxQlBlTURJejBzSjVIVnlhSjdKbHR2WXFIOA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "markeytobigcorporationsgivetariffrefundstoconsumersnotrichex",
-   "title": "Markey to Big Corporations: Give Tariff Refunds to Consumers, Not Rich Executives - Common Dreams",
-   "source": "Common Dreams",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85dkROUVpXc20xM1NaeHpKMU5rZ3cxVXlPVFpvOUpmNTNzeUJqUy1oMzZMd0FqalcyTjB6OTJBZEVLYTdSSEV3cnV5SXFHY3VuM1pzcGs2b1FJVGZVd1REdkJHSGNuVzBrN3ZIdXpQcw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "newyorkagleticiajameslaunchesprobeintonvidiaboardoverjensenh",
-   "title": "New York AG Leticia James launches probe into Nvidia board over Jensen Huang affairs - KTUL",
-   "source": "KTUL",
-   "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxNM3djQV9nTURjejFKR05jTEtFbEZHQ1N3UkNjUlpKbEw5V0o0TnBvZW9HRWVYMVFDSW1ZU09VU0s5WFJfa3JMT1hZWllNczBRMUdSM3h6WXFkRUNZT1J0RlFsM25KX3d4c1JzdTVobVF6cndQd1JOZ0NCZ1JmMHFwMFl1MkpSRnNLNmxfM0YxZ1M4czk3bWZDVE5VOTBqck1LZjZQSkNuVnVUUzJ2ZXdtcjZKdWg5bFZ5RjNYZXNNUkpFNlppRG1IcWllTzA1NjVkZXM0S21jT3dPc3U1RWM3Y2haR0p2X1Y1U0JGUnpNNzRDNm5NZVNNbG00WVdtR0ExUXVHVEY1WUltUQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 92
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 61
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 100
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 80
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 83
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 72
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 72
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 64
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 92
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 64
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 64
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 92
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 92
   },
   {
    "sym": "WDS.AX",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 71
+   "why": "stale quote / market closed (last price 222 min old)",
+   "score": 57
   },
   {
    "sym": "STO.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 71
+   "why": "stale quote / market closed (last price 224 min old)",
+   "score": 64
+  },
+  {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 92
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 64
+  },
+  {
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 64
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 339 min old)",
+   "why": "stale quote / market closed (last price 714 min old)",
    "score": 62
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 339 min old)",
-   "score": 62
+   "why": "stale quote / market closed (last price 714 min old)",
+   "score": 59
   },
   {
    "sym": "IVV.AX",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 55
+   "why": "stale quote / market closed (last price 222 min old)",
+   "score": 70
   }
  ],
  "paper": {
@@ -349,7 +350,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Thu 17 Dec 2026 01:39 PM AEDT",
+  "last_scan": "Thu 17 Dec 2026 07:53 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
