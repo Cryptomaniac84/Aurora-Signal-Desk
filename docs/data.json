@@ -1,21 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Fri 18 Dec 2026 10:27 AM AEDT",
- "fx_audusd": 0.645,
+ "generated": "Fri 18 Dec 2026 01:36 PM AEDT",
+ "fx_audusd": 0.6464,
  "signals": [],
  "events": [
-  {
-   "key": "howtrumpstariffsarereshapingirishwhiskeysalesbbc",
-   "title": "How Trump's tariffs are reshaping Irish whiskey sales - BBC",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE5WMDFlX3VwbDZDWXRZOFBhLU05Skp5em5KbzlQZlhLMUJOSmd6X0VKYTdxM3hGNFV2OVlKVlpaNDdQem1fa19PMHBiSW52RUxKOGJQU1FLOF9wdGc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
   {
    "key": "thousandsofusfirmsarestillwaitingfortrumptariffrefundsbloomb",
    "title": "Thousands of US Firms Are Still Waiting for Trump Tariff Refunds - Bloomberg.com",
@@ -29,10 +17,34 @@
    "pts": 30
   },
   {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysth",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Journal Gazette",
-   "source": "The Journal Gazette",
-   "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxPaVBqeFo2Z294eW9NSXBpRGtzYzNPSkF4TkU5U3lDV3dGVjBRWmxZbTFKV3pZaEN6b3d1TmhTcjBiWmFaQVBqMW9makxEVXFDQi1fY0lnWU5rT2Fzd3h6RE1JUzR4TVd2Qi0yNEY4V2NNQ0U5NWVpQTNRRXlRQm1GMmtIcmJYbmJaVDA4U3ZMc282Zy1UV2V0MmVscXdzVEV4dGM2ZktUYm5IdWFncmllR2lJeENFeDZ2WXA3RF9YeGZ1UmJmVjNVSEdrTFU4OUw1RVRUNjIxMU1RR0FyamdIRGp1czdBVDhlS1gtdFpjbkNtZw?oc=5",
+   "key": "presidenttrumpcoulddelay50tariffsoncanadianvehiclesusambassa",
+   "title": "President Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Chicago Tribune",
+   "source": "Chicago Tribune",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9pblhlRVdlS2lxcjRLUTFrT2hudUNHR2NpZWltNGpaSjJoY19aUFVHeFM0X1dDU2Q5Tk9LSTMyWlQ3UW1laHNweVBuRkFjYmJsTFZYRVlldEZmOXVsbmE5Z25HaldFLWdXc3ZTZUdMeG8zWG9ha3E0SlFrUmJGUQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsayspi",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Pioneer Press",
+   "source": "Pioneer Press",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBvSmwtM01KWEhtb09UMGxmM1dxTTZrVjdVOUxHWlIxZXdaT3V6bGRBb3BHc2hwTzhWTjFXZEFXZWRnUWVSM2NoYl9ZMHlWdGdVcHF5eHdQdkFhaXE1cVhXUWVMa2l6d2FVQ1E1WXBRVkZsal9RaXJld2N3?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsaysindiavietnamtogettarifffreetradealarabiyaenglish",
+   "title": "Trump Says India, Vietnam to Get Tariff-Free Trade - Al Arabiya English",
+   "source": "Al Arabiya English",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNaVd6LWFnNGlycmpLNk5XRHpzOWhzM1FlVWJqS19KOUQ3aVBNQTd1S2xvT0thRkNkQlk4V0QxQ2NTb1dDZFRESkJoODV2WXNxU0hrOW5QYWtBdnN2ZU5LRjhMX182cVBadDk1Rjd5SGYyR0lKU2hHMkpsUFd4YWlzOWhDWWt2NDktTjFTRmFSTEdIY1JYdzhVMDRmWVZVS2g2NGNv0gGoAUFVX3lxTE9mTGx5c2NVVkpYZW00WkxQcERJTTV0RFJVRG0zQ1Bnd2dwbUo1NFVSTE5VcXVjNjFyWXFHcGZsOEhIQUlvY0hSQmQzZjZ2SGFxcDJxdk1tODJsS0UyRnM1aGZ3WV9VTXZRYmRrSFBlWlZ2aWxuOUFldU8yMjdnVUhsZUpQSnVrVlBUYTdTWFV4b29HYjlSUnU5Xy1vczFHUlJZUFk1UXczZQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -45,6 +57,18 @@
    "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador - CBC",
    "source": "CBC",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUi01NUEtTEpISFBoYmJUcHp0NzdiZVZyN0Y1NDgtcUp5R2paUTdVamdFUjgtWTlWS2w4Rmd3T1pxYUxhVVlXUVBwNmVZcEh2U1BNemVrbEpHN2VBVWlOWld3RFhCUnR2SHpXb2FkRnJPNWFCV0VfOTVOSTZNbklwVE5aLXZYUDJfWVVrUnNxNW4?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysth",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Press Democrat",
+   "source": "The Press Democrat",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9aR2toTURKMjc0aTdXeEhJWGdRRC0zMVZGaEZPOERpUlRLLWljV2hBNEJmMVNoRW5IbUNfQVV3WkhpYWIzd256a09sOHJpbUo1dnBtd3NDWnU2Z29Qa0hEbVZTX295MDdWMzNGeHFGOE5BUl9UT0FCcjJMRDJDQQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -89,34 +113,22 @@
    "pts": 22
   },
   {
+   "key": "dobusinessinindiaandfacenomoretariffstrumpspitchtouscompanie",
+   "title": "Do business in India and face 'no more tariffs': Trump's pitch to US companies | World News - Hindustan Times",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQa1BfN0VPaVl0MjljZlVuV21TRFdlWkF2cG9XckdmZW0tSFlvZUs3eFN4RE1nLURaaGRhYW1ZeXFfSXhMeGFaVnR3ak1Db0lYSXJYeVBKYVppa1dIcElYOG5iVm02ZjZKLUh1dWJQUzVmRDN5a2ZoV0JkR1Z3Z1VDQkRTdXR6dUdNcmdrMWlIUWE0OUprS3ZhWlJCbTlrMHd2MzBtS1g3TWwtMGtCWEsyRV9razIxOGFmY2dKZXBnUXpuU29id3N1LXd2MXlmTXBvY3g40gHYAUFVX3lxTE9JR0NzekRpMUlfYTMxbEl3UjJlTUJCcWhKTjFTeTRrZ2ZlZ2pjMkYtYUczVmlCZXlZMElsOXhaTkREU3JCV1p3U3JDdEZkUTR1OVdib3ZmY09oU05sVnd5UjdlR09vUmtfLWlwc0JUVkVmbE1VaDlZLVFLaTNlWFNkN0Y5NTUwQm4tRGVJX3ZTLS1sZVRTQzhJNVNmWXFFcFVKcTY3WFAyaHg0VWFxcUpVbllxbWRPUGY1OVRHV1RoMEFtOUZZTmQxczhlaDlPS0o3eXRxZWstRQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumpcoulddelayjan1tariffhikeiftradetalksprogresshoekstrasay",
    "title": "Trump could delay Jan. 1 tariff hike if trade talks progress, Hoekstra says - Global News",
    "source": "Global News",
    "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01VEhMQTVSUDRYN2VGa1dvYlEyS3hOODRic1R1b0x3ZVNDdWxXeDUwMDV1MzlTTWxpVHJHdW9vbzRVN0t4UlVxNmRSaHZzd1ROdUlwcHBTbnNxSi1DdXpsX3RvVHJralVzQzFZSzVvbEdHUHB5YlRXNw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpstariffwarisraelspushtoprotectbillionsofdollarsinexport",
-   "title": "Trump\u2019s tariff war: Israel\u2019s push to protect billions of dollars in exports - Ynetnews",
-   "source": "Ynetnews",
-   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE0wQkI2VTdXR29nTl9ONW9uLThWMGY0eWE0Zm91aldnRTJoQUZVNzhPUWpKUUlta0pXZnVmSTZydWNENDNoNGJOQ1Z5Q3BCS1Uya2RybVRSU09XdDZXQmFWbmVNWEo?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysot",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Ottumwa Courier",
-   "source": "Ottumwa Courier",
-   "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQOUFjWlB6MWd1SUFsLXNoMThBczVMTTNzSFRFMWUyQ25tUjUxQldPV0RtaWNVNEM2Qm5ZMC11OU5zS2dyM1dfRHhrbW9ISG9jckNKMnh3X0tnc3BNQjVPQ3lqd2hBNGk2MFNYMkJsb0hrQzh0dm1VSzFDRzhhYlRJbmg3N0hJOTdCTkpTeDhmSjVROVFzWVZmSWRNTXdKbFRUXzBkTUtEWTAzZ3Zqanp2YXNBbDMwSkh1RXU1Nk9YdUJacW5vN0Z6UmFiakRLVFBOa0pmUTNLRFZ3QTY3VW00cmY4X3hQV0tWTm51elg2ZHl0dVZTUEF0UThPeC0?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -135,6 +147,18 @@
    "trump": true,
    "trusted": false,
    "pts": 22
+  },
+  {
+   "key": "usinearlytalkstosendoiltochinaforrefiningenergysecretarysays",
+   "title": "US in early talks to send oil to China for refining, energy secretary says - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQZ0hCM3FCR0VCbkdvWTBDbkNqUkVJMURLM1JSTU5peGt2ZjR0MXUtZWJyZHVaQW5VTE9uLWdNNGc0S1ZZQkVRel9pSnFQYkdnSkZUSjdYS3lfSUt1d1NObnIxQVU0X3dRMDAwa2tFMHJxVFctSjl4b1UyQkxwQ1dTbjM2NzNPVnZsZnN1Y3pBR3hhcy14aDhmcWtjb3hDY2hZLVlqbm1admJUNTFlRk1WbFF3?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
   },
   {
    "key": "westasiaexportsnotopecquotaswilldriveoilpricesin2027energyas",
@@ -185,28 +209,28 @@
    "pts": 20
   },
   {
-   "key": "egyptcentralbankholdsratessteadyasinflationacceleratesreuter",
-   "title": "Egypt central bank holds rates steady as inflation accelerates - Reuters",
+   "key": "micronflagspressureonchipdemandfromexportcontrolschinaweakne",
+   "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNaDdFQmF5LUhBNEIwblBIeGV4RFVOdXRjZjBrNzhtRTh3NjdpUkVoaVdzV0FHRFpTOFRnb0Nwa25MaUhnV2Y4QkNSV2R0YWN5aWpjYkZWX1dCRURFSGxFQmNRcU10eWhjYkg5VFRnYXZ4Z2FMc1JpTTZ1SHZlQ0R4aUR0UEdhTFBSakRsVmFvRnRwS2hHdnRkMk9DS3haZG9YZGQ3Qnc5eGRZQ05D?oc=5",
-   "themes": [
-    "rates"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
-   "key": "lutnickdeniesdelayingchinachipsexportcontrolruleforfinancial",
-   "title": "Lutnick denies delaying China chips export control rule for financial gain - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1LZko4SG9hX0FlRkF2dlExR3B3YUtxaVNFMzk1MW1rUE5FcHFRZ0FOWUJ2WjRVQ0RYcGl0cmJVbGhrbXAzQ05PRlMyZ3dVMWVNaWdUYXR2QXhWT1VtUWo3RXN6ZmtjLTQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
    "themes": [
     "semiconductors"
    ],
    "trump": false,
    "trusted": true,
    "pts": 20
+  },
+  {
+   "key": "enoughprogressushintsatdelayin50canadaautotariffstheeconomic",
+   "title": "\u2018Enough progress\u2019: US hints at delay in 50% Canada auto tariffs - The Economic Times",
+   "source": "The Economic Times",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOemo3cTZSeHB1WWlUaVE2X01reVJTRmJIWGRvcXd5M1BYY1kzcHhYQTRmWkNDZ2E1b2xUY04zT080OFM2VlI1OVd2TGQ3UEhDamFBTjdRWl9kUU1uZzUzM1czbzh2dGVUbmJuNFBPVUpKbkl5UEdhaGhoOWotRWhrVjhJbGZWN1FHaENTSC1uLXRpLTFsRGN0NG5vcHd2bERlaVJtVVpXVXZjVlNIMXZWaXpXckZjaFR4N0RfcW9nUnZZdklMN1BUekFOaElrVThKUHBuWWc1dHF5X2vSAeABQVVfeXFMUGNfRURCcFoxTll1Y3JldlBqU2NONDRQcTdvV0dubnRzbG9KUW9ZY3gxX1VWWDRfQjNHY1llNE9nWkRHUE9DcUYwRUNHTjN6TkhXUmRKeU5DUXFkOFY2NUxaOFZ1QW5XRmxyN2RvdmNMRFlQLVJkV2hETlVIVF82aVlKdVAyXzNqLTFBbVJYWkYxX19seUk5U2RmWG1MT05ucnE4b3ZVTEhxc3BwWDE2VnlOVUtFbGx1ZzV3MmNoX1IxYWxyRVRrNXJCRW1JcVNrVHdqUVA5Zy1oR3dEcjlmX1U?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
   },
   {
    "key": "shownewsvietnamexpandsusdefencetieswithc130jands92purchasesf",
@@ -219,136 +243,112 @@
    "trump": false,
    "trusted": false,
    "pts": 12
-  },
-  {
-   "key": "admeyesonasiadefendtexdrone40winsjapanesecontractaustraliand",
-   "title": "ADM Eyes on Asia: DefendTex Drone40 wins Japanese contract - Australian Defence Magazine",
-   "source": "Australian Defence Magazine",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNSTRRbDRFUTZndTdMNDJ4WHk3djhOR1FyaTZVYXZkS0k5WUNmQUtpTFFmSXFadGFFLUhHc3VMYVBwZTVQUFo0RGpIank3bHVwLTlQYmV4LV9QS2ZRYk4zeUUxdGZXbjNWUEN6TUdnanVSbTl3X1JyX3RIZVRUN1loTE5YcDhjUHhsakd0UjV6WTBMeG0wVnVqai1ERjVOQXR6dTFYWTFXYlhMc3M?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "ventiaawardedextensionofdefencemaintenancecontractwwwdefence",
-   "title": "Ventia awarded extension of defence maintenance contract - www.defenceconnect.com.au",
-   "source": "www.defenceconnect.com.au",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOZ1J5cFM2MGx2amU2MU5ocjdBeV9scE1UVTl3dUJNMnY1eGl5Y1NTMW5SZmVHV25zYVpVNkNDNEJRZkNIcEs2MGxZZnlUeF9kbGZIQnIwSkx0NmdUZmhfQU8zQU52aG1HNXdwVnRJWHJxUHFxa2R2T1JMNFE3QUxKVVlOcjYyb3NTN29JWHU5aURfdHB3TkdNd2gtMTBTOFVoa3ZB?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 50
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 51
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 100
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 72
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 54
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 65
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 39
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 44
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 92
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 77
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 84
   },
   {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 92
+  },
+  {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 82
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 55
   },
   {
    "sym": "WDS.AX",
-   "why": "price not above VWAP and 20-bar average",
-   "score": 70
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 36
   },
   {
    "sym": "STO.AX",
    "why": "volume not confirmed (0.1x normal)",
-   "score": 51
+   "score": 35
   },
   {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 55
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 70
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 76
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 90
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 78
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 90
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 74
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 90
   },
   {
    "sym": "IVV.AX",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 38
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 35
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 82
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 148 min old)",
-   "score": 57
+   "why": "stale quote / market closed (last price 337 min old)",
+   "score": 62
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 148 min old)",
+   "why": "stale quote / market closed (last price 337 min old)",
    "score": 82
   }
  ],
@@ -363,7 +363,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Fri 18 Dec 2026 10:27 AM AEDT",
+  "last_scan": "Fri 18 Dec 2026 01:36 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
