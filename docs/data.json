@@ -1,14 +1,14 @@
 {
  "mode": "LIVE",
- "generated": "Sat 19 Dec 2026 02:34 AM AEDT",
- "fx_audusd": 0.6459,
+ "generated": "Sat 19 Dec 2026 10:41 AM AEDT",
+ "fx_audusd": 0.6462,
  "signals": [],
  "events": [
   {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysab",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
+   "key": "usagreestoextendtrumptariffrefundsforsmallerimportersreuters",
+   "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -29,6 +29,18 @@
    "pts": 30
   },
   {
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysab",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
    "key": "atg20trumpannounceschristmasceasefirebetweenrussiaukraineabc",
    "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -39,6 +51,18 @@
    "trump": true,
    "trusted": true,
    "pts": 30
+  },
+  {
+   "key": "usgovernmenttoextendtrumptariffrefundstosmallimportersaljaze",
+   "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
+   "source": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   },
   {
    "key": "theusmidtermelectionandtrumpsexcesscapacitytariffscampeterso",
@@ -53,10 +77,10 @@
    "pts": 22
   },
   {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysth",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Washington Post",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQm5PNE9hMmNqSXNTZGFuSEYwUzNMYkpET25zdjgtcnZBblJZSzBmTURhWkFVZ0JQNjYwMldoMzM4QWR2d0N2SlJZZWFpOU92TUtGYnA1VkFrZjA4VWkwTzNQMTFQbjNqS1JTNnV2UUoyTDBaSmNJSXlxUlZvaHFsNmVvcEtjcEN5bE0tYVVsX1lnRkR4cHpaeXViVmE5dHBZdlNGd01pMERBeW1fV24wMHoydS1QWFQzdnRiWUJ2bFRyYWk5RmhVcWcyMFZXS1hWbHFjWjF2S1ZmWXVPeW9SMEx6Q2djQ2I5b2tzOFhpZU8yT2c?oc=5",
+   "key": "uslocksindonesiantariffat18aftertrumpprabowotalksjakartaglob",
+   "title": "US Locks Indonesian Tariff at 18% After Trump-Prabowo Talks - Jakarta Globe",
+   "source": "Jakarta Globe",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUNVWEJPNVZpcWE5R1ZxVEo3cmpJZTZMVTZIQjloNkExaWVhWWFnWnVwdXBoMmdwT2V5b0QzSVE5dlJFN18yMlR2c2RIc1MwSTU4RDJfVGF5SnQ2MmJIdk1TcFhSQjAxTG1ySWFqYTdWcG9rYm1nN01PVnBzTjJqVFNTaGtGT2Mxc2JfeThhVzZ0X05v?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,10 +89,22 @@
    "pts": 22
   },
   {
-   "key": "canadashouldtaketrumpsjan1tariffthreatonautosveryseriouslyus",
-   "title": "Canada should take Trump's Jan. 1 tariff threat on autos 'very seriously': U.S. ambassador - CBC",
-   "source": "CBC",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNUi01NUEtTEpISFBoYmJUcHp0NzdiZVZyN0Y1NDgtcUp5R2paUTdVamdFUjgtWTlWS2w4Rmd3T1pxYUxhVVlXUVBwNmVZcEh2U1BNemVrbEpHN2VBVWlOWld3RFhCUnR2SHpXb2FkRnJPNWFCV0VfOTVOSTZNbklwVE5aLXZYUDJfWVVrUnNxNW4?oc=5",
+   "key": "surpriseexportersarestillnoteatingtrumpstariffscenterforecon",
+   "title": "Surprise! Exporters Are Still Not Eating Trump\u2019s Tariffs - Center for Economic and Policy Research",
+   "source": "Center for Economic and Policy Research",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPNml4LVNfTXNjZTlzd1EwdHZCdjJPOWFGdm1jdDMzMWZ3LVNoaThyNWJHZTV0NTBqa21Jd0ZTeTlNVHpvNEtOLWJxLU1pak5xd0tLM1NSZFd6a1BjUTNFeHBHQ1ZLWDlTRjduaU1qVnhFaDRBZTRIQmdtMUNiU2tzYWRuM3hSYV9tRHpfV2t3?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "markcarneytradedealwithsingaporeisitbindingandwhatabouttrump",
+   "title": "Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs? - Diplomacy and Law",
+   "source": "Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COVZMSWVlZDRfUVB4ejJrbGx0NXBTemdlNUhwdFdyUVNoVnZjeV9HQUhmTWJ5S0FmM0dZaTN0cGR2U2ZYVGZNZHlHNlZKUEhWcjVua0otTngzalU2N3hySGYxZkRlbC0tdW1xTVhpNU9GSEIyQkpXQ0pLbzQ4QW8?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -89,70 +125,10 @@
    "pts": 22
   },
   {
-   "key": "presidenttrumpsignsreciprocaltradeandtariffsmemorandumlegal5",
-   "title": "President Trump Signs Reciprocal Trade And Tariffs Memorandum - Legal 500",
-   "source": "Legal 500",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOSW5iX3FSMG9TdkJlV2w4UnpwZENtX0RrZ0UwV00tSEI3MVZHM01qdEhyU0lWaHBhaU1jRmlDcmlDckFOYnhKWFdqVTQ2NHduZzBNTVdHdmVZM2J0YXI1amoxTkVEanZUM0tBU1VwUE9qSVlwVXFVN1BabkM5RGh2MlpLbnZnYkpjV1F0Q2ZvbTJxaE5GYk9OVVo2SkZtazloZ0tpdlNrOGtZc1FDNVJTeFBEUHg2M2wzOUlhbXRYLWRGRjFwM2owLTFDTQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumps50tariffshighprobabilityoncanadiancarspartsandsteeleve",
-   "title": "Trump\u2019s 50% tariffs \u2018high probability\u2019 on Canadian cars, parts and steel \u2014 even as Gordie Howe bridge tops 1M crossings - Yahoo! Finance Canada",
-   "source": "Yahoo! Finance Canada",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYi1fMEF3SDYwSjM3am9nWXUwRDZqRV9uT1VTRTVSa0sxRWtSZFhfd1RKMmJDYTBXeTFYOUF3TllZMTNDbmxTS1FaNDdDNUxiY2UxYklTTWQwOWV6UWxuR2sxcUJxcUx1WERsSXZ0R1ZNeEhFTVNMbm9qWVh0ekpxVW9tNWtTQlA0QkE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsaysindiawilldropalltariffsandspend600billionnewdelhiso",
-   "title": "Trump Says India Will Drop All Tariffs and Spend $600 Billion; New Delhi's Own Account Is Far More Modest - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE4yeHAzTWFkcXVYQ2ViWlBLakF3ekEybnUxTjNacEloMS1WOUF3YktjdW9HUEx2LWpvTXMzZFVkUHRYNlVIcFU5NHU3b3RqRWFVTUlaYkR0X2FtWHh2VkRJN0FhRkd2aTZQNk5Ddkg5NkRLUjgwN1E?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsays",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - \u5df4\u58eb\u7684\u5831",
-   "source": "\u5df4\u58eb\u7684\u5831",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOOXI0VndYejJSekZiOTJTaXZoTFNtMzgxclFkZ0pWbGFEQ2haWVhMMnZEY3Y2LWd3VVVfdFlyd1p1dU5pb2JXQ25iU3NRdXY1dElhb3lTVnVTQlJRSm5fd0M3U09Udi05RUNlMmh1TTg0bHRXOEF3M1ctRHUwdG9wWjFlMzlpMzFad1J3QXdOTVpodnNMZWs0RVJLUFlFMHZTWUxqMmNhajlXY3RrOERrSzFPZ3FENmZyY3l6OQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpclaimsindiaagreedtozerotariffsusd600billionuspurchasesu",
-   "title": "Trump claims India agreed to zero tariffs, USD 600 billion US purchases under trade deal - The Federal",
-   "source": "The Federal",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQYUU0QmRiUnhKcDRndzFNdktJNm5wTk5CSEItUnBrUVZrenpkdHBBdkV0bk9qU0Jycy10ekxnSDV2UzFRUFpVTlBtcERDcjNMQ0o4QU9UX1NmOHIyOVlkYkgyMEMwT1JQVkd2bHpRZXpBQzRWRW1JT0ZlUmlYaWszempHY2dtX0F3bDBQMzNvLWhXNVhPekJwcm44WFFkMERFTFV2V2NIWkRtcjhqcW1EZVF1RGlXUDZlZC1oaGNld1dLSnJDaS1va2VtakNBUVdW?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "hereshowtrumps50percenttariffthreatwillhitthecanadianautoind",
-   "title": "Here\u2019s how Trump\u2019s 50 per cent tariff threat will hit the Canadian auto industry - Yahoo News Canada",
-   "source": "Yahoo News Canada",
-   "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE5vQU1hR2Ytd2w5YW1MdEoxNWlvTFdRX3k2UzJBUE1VQ1FQZEJxTmVqekdMeUNVb2htWkFySXp1UEJDYjdFZnI2RXBzOS13a3lmUXJDemJQVjlNQmluUms4cGdWUTc2ekNFRDE4aWhCcnZmSG8?oc=5",
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysth",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQm5PNE9hMmNqSXNTZGFuSEYwUzNMYkpET25zdjgtcnZBblJZSzBmTURhWkFVZ0JQNjYwMldoMzM4QWR2d0N2SlJZZWFpOU92TUtGYnA1VkFrZjA4VWkwTzNQMTFQbjNqS1JTNnV2UUoyTDBaSmNJSXlxUlZvaHFsNmVvcEtjcEN5bE0tYVVsX1lnRkR4cHpaeXViVmE5dHBZdlNGd01pMERBeW1fV24wMHoydS1QWFQzdnRiWUJ2bFRyYWk5RmhVcWcyMFZXS1hWbHFjWjF2S1ZmWXVPeW9SMEx6Q2djQ2I5b2tzOFhpZU8yT2c?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -173,10 +149,34 @@
    "pts": 22
   },
   {
-   "key": "fdaapprovesnovosnextgenerationobesityinjectionglemwaycnbc",
-   "title": "FDA approves Novo's next-generation obesity injection, Glemway - CNBC",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQUEstdzZjQllYaHNGd0d3eThyT0k1UVJ6b1pPdkdycWpDc3UxV1JKaF9ZSGNJblMtRy1wQkFsRTMyU3VJbk1oZFAwVXN4RTNUWDlEcDlhTTJ4SnhKMEE4d3UwSHFocTlXWnIzelBUalNZc015OXIzRXBzZy1UWkFKd1N0SzNMSWZJRnhfa0lJM3lDMHJqRmlncWJnWGxmZ9IBowFBVV95cUxQS1Q2UmtFdXhmQzUwdld3dWFrNWRuVmFYT01adWVvdnVNdWVjQ3NpSzJSdmc3RTY2dld3M0VUQXcxQVM5Y1ZUZy1aRzQxM2hOZzNZdUVvT0RYWVp1STBnZFY0Q2JzVUtNSkVpaS1rWV9pbmZvR0xlTmdhQ1JJLTRLWmthWTVnbjdsaG1WbV96SWF4MG1fMFlwNkhndXJrdS0zVUpJ?oc=5",
+   "key": "whitehouseagaintouts50billionkoreanalaskalnginvestmentseoule",
+   "title": "White House Again Touts $50 Billion Korean Alaska LNG Investment - Seoul Economic Daily",
+   "source": "Seoul Economic Daily",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzRYeFBTM050dERaZG11Ri16THdUWjBTeTM4UzVpZUhGWHF4TldOY1I0ZlRYY2hfNnRaNGFyZE9GdzktOGZCc002NVp6NWpJVmRNRmh3Y3FRMWdEem9GZ3pCTkV4U1pXdURyUmtpcGJTV0Zja25zdmwxVC1GcFR0dlR6LXg2UXZISk5ja0VkV05LUnRoWkpn?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "canadausalmostthereontariffdealcarneytellscbcbloombergcom",
+   "title": "Canada, US \u2018Almost There\u2019 on Tariff Deal, Carney Tells CBC - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "fdaapprovesnovonordisksnextgenerationcombinationglp1amylinwe",
+   "title": "FDA approves Novo Nordisk's next-generation combination GLP-1, amylin weight loss drug - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPSjRxUG5YOFM4MW5UYnpydHEzMFJQQUp1UnJFQkJISjdSR3RMMExUNjRtZDlRb1BSY2p2TENXakkyRE9mbXF3U1p1a25zN0JHS0tRNTNQNWhNeVhCMGlUUjE4Nk4zU0FVYjNpSkxkMlAwek41anJpdWwyN25TblFZLXJwYmN6ZW55TGYzNFQzYzNISWFJX2YzdnZOcmc1Ym9TYjU00gGoAUFVX3lxTE1LSWRlOWRJeGdTVHlLMm5BY25NTURMVDk3b2NRc1cxOURRSE11MkhoT2F0X3FQRU8xM3lMX0p3bXFwSkNBaDRBXzhFbGxGTFdhLV9jbHRnMk90Q2FxWG50bXU0eUE1RWlXVlYydzNfbGdxeXFVNW96SmhpcW1vZ09pdWVFdVBIa01qb3NXUHVLU1gtMjB1YlZFelNMYjJZY2tXcW9SZV82QQ?oc=5",
    "themes": [
     "pharma"
    ],
@@ -185,32 +185,20 @@
    "pts": 20
   },
   {
-   "key": "novogetsusapprovalfornextgenobesitydruginracewithlillyreuter",
-   "title": "Novo gets US approval for next-gen obesity drug in race with Lilly - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
+   "key": "ratehikemomentumpropelscentralbanksinto2027bloombergcom",
+   "title": "Rate Hike Momentum Propels Central Banks Into 2027 - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
    "themes": [
-    "pharma"
+    "rates"
    ],
    "trump": false,
    "trusted": true,
    "pts": 20
   },
   {
-   "key": "micronflagspressureonchipdemandfromexportcontrolschinaweakne",
-   "title": "Micron flags pressure on chip demand from export controls, China weakness - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxOQjBfSTVZaGxKWTVNczluN0ZIQ09xUFNNRXlsY2JUTVFPV21PTjd3dENJaWk1X3A5UC1jMjhnTDhERENQMzVoekVrbFlwUFM2ZUhMSXJxVENLcWdUbS1rSUIyMzc2aGExTHRxOWVfSXFWUzVHbTEyNzliLS04cC1TMmRZUnoyZ05DZ0ZDcUU4Y1B1TE1KSjN6djdDd1RBaHZRdWhac0ZqTDQ2a3RSa3lzckJjdHFLcG9DbVlwdTk3VS1FdmdWdEFXbTlOQ3g5M3d2?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
-   "key": "nvidiaismakingaicloudproviderspolicetheircustomerscustomerdo",
-   "title": "Nvidia is making AI cloud providers police their customers\u2019 customer, documents show - CNBC",
+   "key": "nvidiaismakingaicloudproviderspolicetheircustomerscustomersd",
+   "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show - CNBC",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
    "themes": [
@@ -233,12 +221,24 @@
    "pts": 12
   },
   {
-   "key": "furiousfederaljudgethreatenscontemptafterpentagonorderstrans",
-   "title": "Furious federal judge threatens contempt after Pentagon orders trans troops back to work in their \u2018birth sex\u2019 - Advocate.com",
-   "source": "Advocate.com",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQU0JwVVRfYXA1YXlXRnFQUXV3dzZ1QVZoTDFCQ3RhU05SYTZuQUU4ZHVXY3cxZm1ybWhrS1ZreC1nMGMtQlVOVkdvV1ZaZ0ExY3h0R2l4OWs2SmNLX05rZ29SajNDNEdYc05Ib3loN1Q2YzVRZXdIYjhtSFEwOUVkTHNvLWE?oc=5",
+   "key": "ussanctionscubanregimefinancialfacilitatorsmiragenews",
+   "title": "U.S. Sanctions Cuban Regime Financial Facilitators - Mirage News",
+   "source": "Mirage News",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlBLaHk4eGxYa2w1VjNwbHdNY244dmhKeEVydGE1T0VUODBLakVZMzZPQVZVdlo2SzRYRmdCa094NmxuQ0s4V1h5T0xUekhNalExZEptWEFoOC1HSmgxRU1OYVhEb1FUSHh0U29RZUNfTnI0bTRhUDgxWHhDOWtpWDNaT2xaUy1QM2N0Tw?oc=5",
    "themes": [
-    "defence"
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "thelatestcommercesecretarylutnickshiftsblameovernvidiasalesi",
+   "title": "The Latest: Commerce Secretary Lutnick shifts blame over Nvidia sales in combative Senate hearing - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjNBVGotWkRKWFhZRVNSN2FHNnBLYVI4akhPS0JsRFJ3TkZXS2l1NEk2Zjk4dW5uMFVjZFlxZnF2VlZHU05qNzFQYUZfVlhOQXQxcG03NXI2RE4zMHVJYmZWYUstcndFQXdsT012bXEzdXVxSmp6YkxlcGgwdGk2Y0xBT0V1Nzd6ZTFud0pabms0LVRnT3psREpUUG1VS2NSSEJMbUw1cXQxWHRKUU1uZ18xWHN5eEJIR01VQ2FlZHQwbW82bEZncGFENFc1VlR4Q00zYzlodTlIem8?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": false,
    "trusted": false,
@@ -248,93 +248,108 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 49
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 50
   },
   {
    "sym": "ITA",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 75
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 92
   },
   {
    "sym": "XLE",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 69
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 92
   },
   {
    "sym": "FXI",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 65
   },
   {
    "sym": "XOM",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 59
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 84
   },
   {
    "sym": "CVX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 66
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 92
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 622 min old)",
+   "why": "stale quote / market closed (last price 1110 min old)",
    "score": 72
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 624 min old)",
+   "why": "stale quote / market closed (last price 1112 min old)",
    "score": 57
   },
   {
    "sym": "XBI",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 38
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 62
   },
   {
    "sym": "LLY",
-   "why": "volume not confirmed (0.7x normal)",
-   "score": 40
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 55
   },
   {
    "sym": "PFE",
-   "why": "volume not confirmed (0.6x normal)",
-   "score": 39
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 55
+  },
+  {
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 83
+  },
+  {
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 73
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 1110 min old)",
+   "score": 40
   },
   {
    "sym": "NVDA",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 36
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 58
   },
   {
    "sym": "AMD",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 38
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 70
   },
   {
    "sym": "SOXX",
-   "why": "volume not confirmed (1.3x normal)",
-   "score": 44
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 74
   },
   {
    "sym": "TSM",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 37
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 47
   },
   {
    "sym": "LMT",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 50
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 82
   },
   {
    "sym": "RTX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 49
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 82
   },
   {
    "sym": "NOC",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 48
+   "why": "stale quote / market closed (last price 162 min old)",
+   "score": 79
   }
  ],
  "paper": {
@@ -348,7 +363,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 19 Dec 2026 02:34 AM AEDT",
+  "last_scan": "Sat 19 Dec 2026 10:41 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
