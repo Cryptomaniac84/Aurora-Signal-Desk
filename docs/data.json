@@ -1,9 +1,21 @@
 {
  "mode": "LIVE",
- "generated": "Sat 19 Dec 2026 10:41 AM AEDT",
+ "generated": "Sat 19 Dec 2026 01:46 PM AEDT",
  "fx_audusd": 0.6462,
  "signals": [],
  "events": [
+  {
+   "key": "judgeorderstrumptariffrefundsinclassactionopposedbyusbloombe",
+   "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US - Bloomberg",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
   {
    "key": "usagreestoextendtrumptariffrefundsforsmallerimportersreuters",
    "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters",
@@ -47,6 +59,18 @@
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENpeF9qZEUzUkk4VV9wUk9QSGVfUDhZNzMzQjJldDNXN0lId2RaWUgwQXZNMmhVWDRGWUFhV0M4U2llOUI4Mm5PMWs4akEzVzBJa1dDVXMyT1RYaS1HczkzVVNubTdtdURPdk9Zby1XSHZBRThQWVdkSlU1aFRlZmd2Yng0MUpwZ3o2RWpkbGlNVFFpZ0swQjhhSy1zNzTSAaQBQVVfeXFMTkRpZVNaeVprMUk2ZFpEVDZ0OU1xYmxLbmJWYjRtMkdsdjBUZ0UtSFFUTTI4X2Y0S3Q0MWlwRF95eG1SN3lxeHdMMkFCSDdPSlBWQWFRenFfeF9DRWRxRUR6THprYUY2dmxiLTF3dktJamVobDNQVzNsYTlYaWRKaUZ4RndkMnZSMExwcnR0N25yeVd6YmhRUHk0RDl1Mnhsd2NETWQ?oc=5",
    "themes": [
     "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpsaysbessentlutnickstraightenedoutchinachipexportdispute",
+   "title": "Trump says Bessent, Lutnick 'straightened out' China chip export dispute - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT19zenVkeE9YMUZDWk1oXy1VVWphQTAwYmd4Q0tJblpFUm1JellkNE9mX3FjenNsZ1haajRCUDRFbENNWXptbVpPcHVVa0hISmxlN2dGZzdZM0NpQ3JhOTNVWGI1U3NfYkZmZDVZV09INWJiOWJlUUZpWVQ4bV9KNGx0RTFGUlo5a0VRaUEzanp5YVd4UTdaRVFWSHJlTlB4REg5UE9INk1JOHZuOHJaZWFJd0o?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": true,
@@ -113,10 +137,10 @@
    "pts": 22
   },
   {
-   "key": "willtrumpslapsantawithtariffsnewsarticleindependentinstitute",
-   "title": "Will Trump Slap Santa with Tariffs?: News Article - Independent Institute",
-   "source": "Independent Institute",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE42Ym9hU1hFd1RGdXVfVC1wX2tpeWZxX1hiOHNXaHJ6NFR5VXZLM0VfSVpsUk8xeklaNjZrX1NPVmcySTc1NHlFZ2wzRUgtb2dQY1hraTV4WVhXdko4cnNrVERidDAxVTRvendSTUpYTTZkWVp0Q0E?oc=5",
+   "key": "theworldbracesastrumpscanadatariffstandoffescalatesmcgeevere",
+   "title": "THE WORLD BRACES as Trump\u2019s Canada Tariff Stand-Off Escalates: McGeever - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPRWpzaEpnek5fcFpta0gwTlVaUVVqVW9NQmdKMHhIYXp4dkc3NUt6NEw0bUxaUXhQSjBvWFhiMVR5QTRzWEREYzc5ek4xR2FMZEYzeUpDTlkxQkZJVVVlTTlDa0J3bWtxYktqZ2xjT05ZNEU4dU9mUmFHWFdEakZqcHV6R1dBUDhZdFluSUFVTEd6MGRpTkxjQnU0a3AzUFpXU0E?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -125,10 +149,10 @@
    "pts": 22
   },
   {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysth",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - The Washington Post",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQm5PNE9hMmNqSXNTZGFuSEYwUzNMYkpET25zdjgtcnZBblJZSzBmTURhWkFVZ0JQNjYwMldoMzM4QWR2d0N2SlJZZWFpOU92TUtGYnA1VkFrZjA4VWkwTzNQMTFQbjNqS1JTNnV2UUoyTDBaSmNJSXlxUlZvaHFsNmVvcEtjcEN5bE0tYVVsX1lnRkR4cHpaeXViVmE5dHBZdlNGd01pMERBeW1fV24wMHoydS1QWFQzdnRiWUJ2bFRyYWk5RmhVcWcyMFZXS1hWbHFjWjF2S1ZmWXVPeW9SMEx6Q2djQ2I5b2tzOFhpZU8yT2c?oc=5",
+   "key": "trumpcouldputoffthreatenedjan1tariffsiftradetalksseeprogress",
+   "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra - constructconnect.com",
+   "source": "constructconnect.com",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxPZnIzUWMyaGhqOGQ2VDZHTzJtZ0FENnkybFBuZWtZbHd5ZlRzSExycUJtV3VBbGlvZ3UydEhEdzQxei0tQ3JZOFVWQ3JVQm53UXgzOU0wZzQxaGZLUDFvaVg5Q2EyRXd3aWQ2YU8yWVNlanJVS3ZxeWlQbnZYU3dBMWFlNzJ4YXEtdUVTTzlSb2Q5ZEJkRzhuLVhUR21oWTdVZzRCMXpFX241V2h5RjQteXVtZnhYVG1RYnFtd18xZzBWUllGbms1Z1E0bFZ6T2VGZnRQM3locXNFSVM1cVE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -149,28 +173,16 @@
    "pts": 22
   },
   {
-   "key": "whitehouseagaintouts50billionkoreanalaskalnginvestmentseoule",
-   "title": "White House Again Touts $50 Billion Korean Alaska LNG Investment - Seoul Economic Daily",
-   "source": "Seoul Economic Daily",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNbzRYeFBTM050dERaZG11Ri16THdUWjBTeTM4UzVpZUhGWHF4TldOY1I0ZlRYY2hfNnRaNGFyZE9GdzktOGZCc002NVp6NWpJVmRNRmh3Y3FRMWdEem9GZ3pCTkV4U1pXdURyUmtpcGJTV0Zja25zdmwxVC1GcFR0dlR6LXg2UXZISk5ja0VkV05LUnRoWkpn?oc=5",
+   "key": "trumplabelstaiwanmadechipsasmadeinchinafreemalaysiatoday",
+   "title": "Trump labels Taiwan-made chips as \u2018made in China\u2019 - Free Malaysia Today",
+   "source": "Free Malaysia Today",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxONjBFTkw2U0hoSTFLbTcxWDRhTjFJOU92QU9tTVRHVlh2NVlhNUZ4SklZb2duLTViNVhjU1JWREVyRHJLVWkzRDVDU1dJNU9xTUZHbXR4X1BVU01WWjFLRlRqd2p3LW4tckVsUUFudnAzY0tBZlhIcUtuckEwY3ZTdXBGMWx3T0NaX1Nla2hhTURkZFh0SjdGOHJ3eUxyR0w1MTRCR25oRU94WE1rbVpZ?oc=5",
    "themes": [
-    "energy"
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
    "pts": 22
-  },
-  {
-   "key": "canadausalmostthereontariffdealcarneytellscbcbloombergcom",
-   "title": "Canada, US \u2018Almost There\u2019 on Tariff Deal, Carney Tells CBC - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQOXgwZmlaSmhnSktGczk4dl85VTFoOVpaNEFkdU5EV0hDZU04VkdjV3UyeTlNM0MzNVRzMDR3RlJmSDFSMUdNdUNKemZuQjg2ekRPWjFDa2prcFF2ZDY0b3JxWDdKNGtDSEYxUDQwdElPRXBSX1NLYWVOUFI4dXpNaGJzcHg4RFY1dFFrbkxMMUdSaEVqRDNtU2hFeUJEaEstQXVRSDRadEY?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
   },
   {
    "key": "fdaapprovesnovonordisksnextgenerationcombinationglp1amylinwe",
@@ -185,9 +197,21 @@
    "pts": 20
   },
   {
-   "key": "ratehikemomentumpropelscentralbanksinto2027bloombergcom",
-   "title": "Rate Hike Momentum Propels Central Banks Into 2027 - Bloomberg.com",
-   "source": "Bloomberg.com",
+   "key": "novogetsusapprovalfornextgenobesitydruginracewithlillyreuter",
+   "title": "Novo gets US approval for next-gen obesity drug in race with Lilly - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
+   "themes": [
+    "pharma"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "ratehikemomentumpropelscentralbanksinto2027bloomberg",
+   "title": "Rate Hike Momentum Propels Central Banks Into 2027 - Bloomberg",
+   "source": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
    "themes": [
     "rates"
@@ -219,137 +243,113 @@
    "trump": false,
    "trusted": false,
    "pts": 12
-  },
-  {
-   "key": "ussanctionscubanregimefinancialfacilitatorsmiragenews",
-   "title": "U.S. Sanctions Cuban Regime Financial Facilitators - Mirage News",
-   "source": "Mirage News",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPMlBLaHk4eGxYa2w1VjNwbHdNY244dmhKeEVydGE1T0VUODBLakVZMzZPQVZVdlo2SzRYRmdCa094NmxuQ0s4V1h5T0xUekhNalExZEptWEFoOC1HSmgxRU1OYVhEb1FUSHh0U29RZUNfTnI0bTRhUDgxWHhDOWtpWDNaT2xaUy1QM2N0Tw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "thelatestcommercesecretarylutnickshiftsblameovernvidiasalesi",
-   "title": "The Latest: Commerce Secretary Lutnick shifts blame over Nvidia sales in combative Senate hearing - The Washington Post",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbjNBVGotWkRKWFhZRVNSN2FHNnBLYVI4akhPS0JsRFJ3TkZXS2l1NEk2Zjk4dW5uMFVjZFlxZnF2VlZHU05qNzFQYUZfVlhOQXQxcG03NXI2RE4zMHVJYmZWYUstcndFQXdsT012bXEzdXVxSmp6YkxlcGgwdGk2Y0xBT0V1Nzd6ZTFud0pabms0LVRnT3psREpUUG1VS2NSSEJMbUw1cXQxWHRKUU1uZ18xWHN5eEJIR01VQ2FlZHQwbW82bEZncGFENFc1VlR4Q00zYzlodTlIem8?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 50
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 62
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 92
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 92
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 65
+  },
+  {
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 85
+  },
+  {
+   "sym": "AMD",
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 88
+  },
+  {
+   "sym": "SOXX",
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 100
+  },
+  {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 65
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 84
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 92
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 1110 min old)",
-   "score": 72
+   "why": "stale quote / market closed (last price 1295 min old)",
+   "score": 92
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 1112 min old)",
+   "why": "stale quote / market closed (last price 1297 min old)",
    "score": 57
   },
   {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 62
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 55
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 50
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 55
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 83
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 90
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 73
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 90
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 1110 min old)",
+   "why": "stale quote / market closed (last price 1295 min old)",
    "score": 40
   },
   {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 58
-  },
-  {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 70
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 74
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 47
-  },
-  {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 162 min old)",
+   "why": "stale quote / market closed (last price 347 min old)",
    "score": 82
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 82
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 76
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 162 min old)",
-   "score": 79
+   "why": "stale quote / market closed (last price 347 min old)",
+   "score": 82
   }
  ],
  "paper": {
@@ -363,7 +363,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 19 Dec 2026 10:41 AM AEDT",
+  "last_scan": "Sat 19 Dec 2026 01:46 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
