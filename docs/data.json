@@ -1,21 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Sat 19 Dec 2026 01:46 PM AEDT",
+ "generated": "Sat 19 Dec 2026 07:37 PM AEDT",
  "fx_audusd": 0.6462,
  "signals": [],
  "events": [
-  {
-   "key": "judgeorderstrumptariffrefundsinclassactionopposedbyusbloombe",
-   "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US - Bloomberg",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
   {
    "key": "usagreestoextendtrumptariffrefundsforsmallerimportersreuters",
    "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters",
@@ -29,34 +17,10 @@
    "pts": 30
   },
   {
-   "key": "wydentargetstrumptariffsbeforehetakessenatefinancegavelbloom",
-   "title": "Wyden Targets Trump Tariffs Before He Takes Senate Finance Gavel - Bloomberg Tax",
-   "source": "Bloomberg Tax",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNNXpiOE5GT01HUncxQjBfYnlXQmVMSGFYN0JyODZhOWlBdDBVZ09QRVpFUlZlSi1HN0pEdW81dlNBTWhIVm11c2tvcE5KemRLQ3NSeExGdTNyaE9VSEFyaC13YkdhWFl3dmJZV1R5OXhPb280TWQ1WGdING9qa21EV2tzTGJaaXQ3TndHak05UlJ2NHlUOFlMNTU1X05ReFcxOURsekIxbDhlSUNjSWRCcVY0d2k3Zw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysab",
-   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxNWDhkalFHcnBqUmpHR3ZRSjRkRlc1ai1NWE5wQ2g5WmpWcWxvLWZtdmJQRXNzbmlxRkxBb2ZhcDJuTlo0anJSYk1sVkIzTTlZRUREWktSUnhqUWpGYXBnbzN0clBEV3hDeVNYSV96WW5QZHFab0lZNDRzNnluMGdjenViUUVpV2c1c2VIUTBfQzRWd1ZjVHE2bEVCajY3d9IBowFBVV95cUxQeVRqVDcxZHhRQWJfMHhPR2hOd1J6VG5UdUhzdXVPUGREaFhxUmVuZy1YVGlUQzRUZTNuY1Rrbm9DZjVPZy1GRlRLSjJIbGJiaHVnRmlkRlBpUkR3U1R2cG94ZkxWZF9UNWE1NHpzMFdrN19Cc01DS3FxLXRXdmdKOFo1bC12RFptNEV2a3lleC1yYXRtU0tlRGtLNG1XdDBRZVhJ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "atg20trumpannounceschristmasceasefirebetweenrussiaukraineabc",
-   "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENpeF9qZEUzUkk4VV9wUk9QSGVfUDhZNzMzQjJldDNXN0lId2RaWUgwQXZNMmhVWDRGWUFhV0M4U2llOUI4Mm5PMWs4akEzVzBJa1dDVXMyT1RYaS1HczkzVVNubTdtdURPdk9Zby1XSHZBRThQWVdkSlU1aFRlZmd2Yng0MUpwZ3o2RWpkbGlNVFFpZ0swQjhhSy1zNzTSAaQBQVVfeXFMTkRpZVNaeVprMUk2ZFpEVDZ0OU1xYmxLbmJWYjRtMkdsdjBUZ0UtSFFUTTI4X2Y0S3Q0MWlwRF95eG1SN3lxeHdMMkFCSDdPSlBWQWFRenFfeF9DRWRxRUR6THprYUY2dmxiLTF3dktJamVobDNQVzNsYTlYaWRKaUZ4RndkMnZSMExwcnR0N25yeVd6YmhRUHk0RDl1Mnhsd2NETWQ?oc=5",
+   "key": "judgeorderstrumptariffrefundsinclassactionopposedbyusbloombe",
+   "title": "Judge Orders Trump Tariff Refunds in Class Action Opposed by US - Bloomberg",
+   "source": "Bloomberg",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOSVJkd09ZdlVIZjNjQlJKMC0zMkRSZUN1LXRNVl9IWnR5cVIwMlJUR2I2SURBRkU0TnVXdVhSMFpqSWxpbVVaMXNwZi1ocVZnWThRM0NsZmNUQmJIZC1KVWF2ZjhnMlY2Y1RhTHktcW9FVjUtYzJYMUxrN2VsdWUwMTQ0UHdMYWZxbDdrN3FuRWxiOXJIRVJhZVdDcHZJVHI4WTZxb25OOVpXUk1iTVFXUHhZeHY?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -101,10 +65,34 @@
    "pts": 22
   },
   {
+   "key": "markcarneytradedealwithsingaporeisitbindingandwhatabouttrump",
+   "title": "Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs? - Diplomacy and Law",
+   "source": "Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COVZMSWVlZDRfUVB4ejJrbGx0NXBTemdlNUhwdFdyUVNoVnZjeV9HQUhmTWJ5S0FmM0dZaTN0cGR2U2ZYVGZNZHlHNlZKUEhWcjVua0otTngzalU2N3hySGYxZkRlbC0tdW1xTVhpNU9GSEIyQkpXQ0pLbzQ4QW8?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "uslocksindonesiantariffat18aftertrumpprabowotalksjakartaglob",
    "title": "US Locks Indonesian Tariff at 18% After Trump-Prabowo Talks - Jakarta Globe",
    "source": "Jakarta Globe",
    "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOTUNVWEJPNVZpcWE5R1ZxVEo3cmpJZTZMVTZIQjloNkExaWVhWWFnWnVwdXBoMmdwT2V5b0QzSVE5dlJFN18yMlR2c2RIc1MwSTU4RDJfVGF5SnQ2MmJIdk1TcFhSQjAxTG1ySWFqYTdWcG9rYm1nN01PVnBzTjJqVFNTaGtGT2Mxc2JfeThhVzZ0X05v?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "killingtrumpstariffsendingiranwartopdemocratsearly2027agenda",
+   "title": "Killing Trump's tariffs, ending Iran war top Democrats' early 2027 agenda - CBC",
+   "source": "CBC",
+   "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbjlRajFRMmlBRU5RMmRhWGdVVGFQUlg0Y3dGT2RaNllEM1M2cVNBazBtTklmMnllVTc3N1BocExyaHJwRnlGQmtkTGhtR3dueWJDdGhCUGJpdw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -125,10 +113,10 @@
    "pts": 22
   },
   {
-   "key": "markcarneytradedealwithsingaporeisitbindingandwhatabouttrump",
-   "title": "Mark Carney Trade Deal With Singapore: Is It Binding, and What About Trump's Tariffs? - Diplomacy and Law",
-   "source": "Diplomacy and Law",
-   "link": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9COVZMSWVlZDRfUVB4ejJrbGx0NXBTemdlNUhwdFdyUVNoVnZjeV9HQUhmTWJ5S0FmM0dZaTN0cGR2U2ZYVGZNZHlHNlZKUEhWcjVua0otTngzalU2N3hySGYxZkRlbC0tdW1xTVhpNU9GSEIyQkpXQ0pLbzQ4QW8?oc=5",
+   "key": "ustorefundupto30billionintrumptariffswhoqualifiesandwhatimpo",
+   "title": "US to refund up to $30 billion in Trump tariffs: Who qualifies and what importers need to know - The Financial Express",
+   "source": "The Financial Express",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxOZHNlOEVPYng5ZDR6aGYzR2cyMzlLejBYbnA3X09OT2dySHVsV1RRckdBZDhHeVk2VDlzTVB3R3lSMEt5V1dPYnV3bzdWNjRCVGVDQmF0bnBlNUpQMWplZHo2SW81eG5sNXphSy1jMEJPcFdtVzgyMjNOdEF1MW5LbHZHNE9qd1dic3k3VWo0R1VNV29CM2tCdVc5dG1GbTNueHQ0ZU5kek9yWVVmRDJ4VzNDbno2b1ZWNldHNEdldzlOS2lQMGNSWTY2QlRsMzR0ZnpFdC1TUkFtb2dTWF8xOVJB0gHoAUFVX3lxTE8zamxXUFk5cDI2ZWpEczlPdFJaSnlGX0FsZWRCT2N0cmJEQmM2UzRCak1CTXduTlRUOXMtVzdhRlFQS1NvRFEwRGVMcHVIdEhfd1cxQlFybWVrOVhEd0dLRVVxT0NaZkpGM0hvSGM0cWhvZUFLYWZ0VDNyR2c4RS0teHRxM242SmxLNEpQRkZRX2NCdGVLOGN3TXEwYTkzbFRvbGIySkFraklzZ0pERjNiSXB3NFV1YnBnekNXTEhGbWhMb0dLVTVDOUs2RnpvM1FSSjNsNVZXNUdIT2daRVRJSnc1VXVpWDQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -149,6 +137,18 @@
    "pts": 22
   },
   {
+   "key": "trumpcoulddelay50tariffsoncanadianvehiclesusambassadorsaysna",
+   "title": "Trump could delay 50% tariffs on Canadian vehicles, US ambassador says - Naharnet",
+   "source": "Naharnet",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOeXVwSU5jT3ZFMzNEaTlqeEtBdldJQkRYMUV5UDZSQnZ6c1NuY2d2QmdHUktaamJ0UWVmVHFTc0JHNC1yZzZMNVpwdkF3V1ZBajF5X2VBNzZEWGN6MVNzcS0tdDh2WFV5bk9XTU9uVTdTaHA5NVkzOWZVTkJxUmZUUnJuLThjTnRqYm9YYV94TkVRZHVEVFpEUHpJcEJLRHM1Y013ZjhnMFMtdDlHM00xRg?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumpcouldputoffthreatenedjan1tariffsiftradetalksseeprogress",
    "title": "Trump could put off threatened Jan. 1 tariffs if trade talks see 'progress': Hoekstra - constructconnect.com",
    "source": "constructconnect.com",
@@ -161,12 +161,60 @@
    "pts": 22
   },
   {
+   "key": "exclusiveheinrichsecuresdealwiththewhitehousetokeepchacocany",
+   "title": "Exclusive: Heinrich secures deal with the White House to keep Chaco Canyon oil and gas ban in place - New Mexico Political Report",
+   "source": "New Mexico Political Report",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxON2pBdUtCdXdKSUpxZC1QVFJqeEVDdWlQM01TQjMtNWJLeGxtLWhtMXphQWs5OVpmV3g1bW1Vc2dteUdNWGk2bEFtZDlUNEZBVkhrYUdPWGhrRmJfZ2FLcHFnS25zdlRmanF6emRacUlzX29oRmd0WXRfWkFqTUkzdGtzT0VpNXNUYy1XNGRIZE1ZWkVnVWNCc2hSNW5QZmN6bWstTW5SUXdvOUJubHRLMkpIWFUyajNsUnN1OFlFaEdSWU9BMW9TSFY5RWJwNEN3N0xFSGU5UQ?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumpsaysusdealwithsouthkoreaincludes84billionforoilrecovery",
    "title": "Trump Says US Deal With South Korea Includes $8.4 Billion for Oil Recovery - EnergyNow",
    "source": "EnergyNow",
    "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPdDJBLW1ZRXd5MGZBdXc5VmZFTkpDTGZWYTBOLWlDQU9CcVYyWTFVV2ZXSm4wQklINTlLMkJYMWJyZjQ0NjlvMHBLaXBtWnNXbzRpenlFOUlJWThmV1d3clhhT1RsdVdMeXh0X25Fa3Rna2NtRWF5Z1VrajB0VC1BNFlXdjlLZU5kOXpVYTJTUjM1d3dSZk5kcnpaRUx0R05CTi1yZVB3?oc=5",
    "themes": [
     "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "commentarytrumpbrokeopechemayregretitboussoenergynowcom",
+   "title": "COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RVFJONE9NeE5JNGU1V2FSN0JOV0JSTWVDUFJRNjJEZTdSWjlJZWhrM0RvZlJoZ0ZUY3pidU9ZQUsyMTNhLW9yY09ZemN2c2VjNXBiNmlUWGxCbGhhUmY2UWo5cllpVkpyS01EeUtwanpQYlk1dE1vYlc2Zw?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "thenewyorktimesduringthursdaysheatedsenatehearingcommercesec",
+   "title": "The New York Times. . During Thursday\u2019s heated Senate hearing, Commerce Secretary Howard Lutnick blamed other Trump administration officials and Nvidia for how advanced chips ended up in China. Ana Swanson, our trade reporter, explains. - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNGVvaWE5U3BhS1lrX1k2X1pYVFNRay03SEpBY3B0S29jQmhoVGs3R1YwSzFTMjVvSEJpSk0tWXdfNy1pcWxORlNlOWVMb0dwMVQ2MzlZUXdvajI5WnNiUzR1LWJJUEF3Ukd2MTgzWG1HQldweW9pb0VyODdzdTg2N0dIUGlwT1VkbExreXNIU0ZyUnpBWnVyMmZfMG1kcGZCaURVV1ZuMEZQSFdIVU9qMVhmZEk?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "taiwanrejectstrumpsremarksonmadeinchinaaichipsthestraitstime",
+   "title": "Taiwan rejects Trump\u2019s remarks on \u2018made in China\u2019 AI chips - The Straits Times",
+   "source": "The Straits Times",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNYm5OSTJLQUJjMGFEM3owQzRkbEwyR2F1TlhZcWU2Q19qZEZuSDI1SjVNMGwyVVljTEtTM3A4blFQREE2RjBQT0l2RDNWNmRtcGRHczJyLUxKRzVKOHhmaV9VODNScTFNVjdNYmd5YXU3ZndKTlV0QjN0NUdLSXJENWUzejJJZTM4YlptV3k1LXNnSjVwaGw1U01Ob1Q4RGFP?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -195,161 +243,98 @@
    "trump": false,
    "trusted": true,
    "pts": 20
-  },
-  {
-   "key": "novogetsusapprovalfornextgenobesitydruginracewithlillyreuter",
-   "title": "Novo gets US approval for next-gen obesity drug in race with Lilly - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPenZzV203b3hHRzI1dVBMcXhQNjV1bmNocUxneTVpSENOdEVCRlA3bzlpX0sxalo2d1FwZDhVRnhsSzRYbmthamprNnNZQkpjX3BBNldSS3ZxNjlZMUVWaVExbkxiUDNjTWhMeWhfc3c4aFhSNEYzQXUyZUdtR0NteWg3eWxOdWF5ZmpQVWYtQ281MHNLSmhaNWhhZzY?oc=5",
-   "themes": [
-    "pharma"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
-   "key": "ratehikemomentumpropelscentralbanksinto2027bloomberg",
-   "title": "Rate Hike Momentum Propels Central Banks Into 2027 - Bloomberg",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQbXA3YlFLeTRWdTZkSEtXekQtd241SF9QMU5ScUVQMDVJTkRidXhOcWljS0pCVmNNTHQzVnV0VXRhOTRSR0V6amNsV2o1bHNBRHRGTmFwSGxRa29pallIdXg1MzQ5TVlxX0VTb0J6QW5nazVPdW0wMFhVN3ptbm9CTEFYeldLZDZtZVlRc3plOHVxNkNQcER5LXpZNWhlWnJzYXkzclBOTQ?oc=5",
-   "themes": [
-    "rates"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
-   "key": "nvidiaismakingaicloudproviderspolicetheircustomerscustomersd",
-   "title": "Nvidia is making AI cloud providers police their customers\u2019 customers, documents show - CNBC",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE40WlFKVEN5WHdwWTZmNm9aNnlqSF83WVlCUzJ5OWd0SGNvdWlfOUNQMmpqdDF0aVBIb2dkRmVld0xTSXYyVVM0Y3RvczkxUFM1b2tPbjNzbEoxc0c5ZllqenU1TXFLVU1GU0MxeGFuM2PSAXZBVV95cUxOMzlPYmNRSnpWQkJfcm1XYTNKTlE5NE9NTzBRV3JrVnNsamNkV1U1bG0tSWI2Sm05YnRQS1ZoQlpUVTNIS1RpQVN5dS1xc2JqemxjSS01LUQ5eHF0OVY3ZzBoYnhseHVsaU9nbWNTZWxQZUdzLS1R?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
-   "key": "tariffshighontheprioritylistforcongressionaldemocratsinjanua",
-   "title": "Tariffs high on the priority list for Congressional Democrats in January - Marketplace.org",
-   "source": "Marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOb0k3OWlHYzVGOThQdmJBbDluRzNNMFJRX2ZSOG1tZ0M0MTBsVmJIVHBkT1hsQ0IwZ2FjQzAxNFQtQmlmMS1aQmZKaUlVdVFjYWRFbWZESGRBUlBpMzFYbTlVcy1EdE9rRE1XYVJaT21kZUJRWlljbmFTWm5qM0VBSGRSRHNudlpjLVNzc2k4ZWxrODA2LXY5VWs4NA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 62
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 92
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 92
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 65
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 85
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 88
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 100
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 65
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 84
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 92
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 1295 min old)",
-   "score": 92
+   "why": "stale quote / market closed (last price 1646 min old)",
+   "score": 72
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 1297 min old)",
+   "why": "stale quote / market closed (last price 1648 min old)",
    "score": 57
   },
   {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 62
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 347 min old)",
-   "score": 50
+   "why": "stale quote / market closed (last price 698 min old)",
+   "score": 55
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 55
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 347 min old)",
+   "why": "stale quote / market closed (last price 698 min old)",
    "score": 90
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 347 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 698 min old)",
+   "score": 86
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 1295 min old)",
+   "why": "stale quote / market closed (last price 1646 min old)",
    "score": 40
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 347 min old)",
-   "score": 82
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 347 min old)",
-   "score": 76
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 347 min old)",
-   "score": 82
   }
  ],
  "paper": {
@@ -363,7 +348,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 19 Dec 2026 01:46 PM AEDT",
+  "last_scan": "Sat 19 Dec 2026 07:37 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
