@@ -1,26 +1,14 @@
 {
  "mode": "LIVE",
- "generated": "Sun 20 Dec 2026 08:51 AM AEDT",
+ "generated": "Sun 20 Dec 2026 11:24 AM AEDT",
  "fx_audusd": 0.6462,
  "signals": [],
  "events": [
   {
    "key": "trumps50tariffthreatonhangsovercanadaautosectorasdeadlinenea",
-   "title": "Trump\u2019s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears - Bloomberg.com",
-   "source": "Bloomberg.com",
+   "title": "Trump\u2019s 50% Tariff Threat on Hangs Over Canada Auto Sector as Deadline Nears - Bloomberg",
+   "source": "Bloomberg",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWJqb0ltQU9BNWFmVnVUdDNuc2tHbF9JZlowZXJuV1Z5YVNKaWhmcHpWSDFYeWFDYy1GMHk3azRFb242dFFFOF9zcnl5bTZBTVhsSzdJQllNTmREN2ZLdnFCeXctSTJGdVQ4SDR3QnY1V29FdVVJTVE5NTlUcUd0UXJtc3k1NUJMTGk5RFFRUG5HcTlueGlWM2xDNjFrakVKaHlZeHNmVzN6dFBzVmFRZThFX192UWxHWjdYcFNFY0FXTUVk?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "usagreestoextendtrumptariffrefundsforsmallerimportersreuters",
-   "title": "US agrees to extend Trump tariff refunds for smaller importers - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOMmF1Z0hQQWZDRDFhckhhMDNtX0VpSUNnbHJzUGllWG5MLTBNT21pRGFaZmtVVHQwdFNObkVua3E3a016UVZPd3ZHR1JBMEtLWXNYbk9kWTBHcUFKR2E5cEtmakMxblhHcWg5RzEtc0R6TGZrNlpuLWNGY2F6TkVDMEZUNlhuNEZSQnl6aHlUMkdyaHNJRnJOYW1QUUpRNENHcVRrV3N4LUF1VTd5?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -77,10 +65,10 @@
    "pts": 22
   },
   {
-   "key": "usgovernmenttoextendtrumptariffrefundstosmallimportersaljaze",
-   "title": "US government to extend Trump tariff refunds to small importers - Al Jazeera",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOd05LX3dRV0l1dEZ3RWZQRHpIZDI2UXRQbnNZbGFpNXo4TW1BT1JKaG9OMENuQkluVW5KZ3NxLTNBMS1KcmgtUms2Q0puczVPVnF1cW5aYW9mTXB4NUdQQnhVNVc4RFVLUW1DUEU1bjR6d0tDV0oyZlpkT2tOamJaTVZIVWVXMndxbkRwYk5EVVd4LUpsQVk4Qnc4T3RvaU8tTkxEVDlWaFJBYjB00gGyAUFVX3lxTE9ib1g1VDlvTjJDcDA3RG5IR3htOWxHdUdyR0xybmdPRnI4OHc5eXJMOWVabVdmVk81VUNUWjB1QV9SS21oY2g4Ri0ySlF2aEVQMmxLUUNJc1lOQVRCNXZORjkyZ05wVVVZWFZoTFV5ZHIyWFQwbTMyX0tDeGtVZjB3YVlXMjM4empDbHNlSW5obHpTMEpkV2lfbEJEVjlBYXJTeERLZjJ2UDdLY3FIenJVblE?oc=5",
+   "key": "whatsinthewhitehousevietnamtradedealandwillitkeeppricesdownk",
+   "title": "What's in the White House Vietnam trade deal, and will it keep prices down? Key tariff still missing - Nacionale",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTERMNWFreVlzSGtmdEV5TFVsTFdlTG5WdDlmWkhkd3Y0b0NFajRtRlZ2NEY4SG1keVNtbjg5eWhVRHdqSkNPUFZfbEdiQUlnNUZwTFZCR0JyZWRudmF4ZnRXSmlOV0VsWWF6RlpIMU1VR05BMWFIYk5zMURlTFF5UFp1WW1BQ0gyVkdvLUI2Snp0UlRoaG81OGVsSWZyYS1zX29RYVdWRW9IZzF0TWc?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -93,6 +81,18 @@
    "title": "Killing Trump's tariffs, ending Iran war top Democrats' early 2027 agenda - CBC",
    "source": "CBC",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5rbjlRajFRMmlBRU5RMmRhWGdVVGFQUlg0Y3dGT2RaNllEM1M2cVNBazBtTklmMnllVTc3N1BocExyaHJwRnlGQmtkTGhtR3dueWJDdGhCUGJpdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "usagreestoextendtrumptariffrefundsforsmallerimportershawaiit",
+   "title": "US agrees to extend Trump tariff refunds for smaller importers - Hawaii Tribune-Herald",
+   "source": "Hawaii Tribune-Herald",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPQnNKaC03dkVuVDl2U2RZRnpUWkFibDBJd2R5TlFRVWlYV3Q3MXhaaV9FdHpxeFlTcTNsb24wVUVwaC1oN25WNUR1R1QwNWE3N2g3Z24xNG9mVTFnSkEycGNWVkl4Z2JqTTZ3NVVrVVpOcGJCZ3dOV3Q3bEI1ZXVOU3ZaRFo4NERsTkxvQWQ0dFhUYjh3UldWNTdjbTdzaDBfZkxGQmdUQ3hwLXZueDYyb1d6dWF3Szd4UXB0bElkTWtBZ01oNV83NA?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -125,46 +125,22 @@
    "pts": 22
   },
   {
+   "key": "thedemocratsplantoblocktrumpfromjanuaryanendtotariffsandwars",
+   "title": "The Democrats\u2019 plan to block Trump from January: \u201cAn end to tariffs and wars within 100 hours\u201d - la Repubblica",
+   "source": "la Repubblica",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOWTlxdzRHLXZFWHF4eGdUaXVqRXlVMnBGbFIwY2FicWVvZHUyREQzZmhFS1dyZDRfcTdBN2tzVlVhMTktWHpiMngyTHB5TkNMZWR5WWN1b1JDdFpaRHBVeGgyS3lnX3FoMGdtZmtCcGVHdkJKV0FCbHYwbVFEcm9iRGFpOWpIUHBlQ3RmZXkzUVRjeGViTnFPV1lLUURGYlVMMnc2S0JzQlc2M1lJQ05nbTgwMVhZejRlWXVUSHZGcHpsNmMxenVQYVAzVFBwVGRzcmpnNW1PMWg1VHNBNTlxUzluWEJyVmJw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "endingthewarwithiranabolishingtrumpstariffstheusdemocraticpa",
    "title": "Ending the war with Iran, abolishing Trump's tariffs... The U.S. Democratic Party unveils its new congressional \"100-hour agenda\" - \u5bcc\u9014\u725b\u725b",
    "source": "\u5bcc\u9014\u725b\u725b",
    "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzRCekRvQkYtSEMya1E3Sk9veTJmSmhZdXAzdzRudGl2QS1TM3p4aWNSVmhHZXU2RnRpUkRVWTRvdUprZ01hVU5jQzJLNTlrSGw1Nk9wVDBNX2NJQllYTzd6RldTWDJicVZGb2MzZDh3OFp5NVlDTlR3WmYybk52ay1qNmZRSmtwVTVxdU9EelZZSlUybkVaTDZDZmlndmc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "democratsplansweepingfirst100daysagendaashakeemjeffrieslaysr",
-   "title": "Democrats Plan Sweeping First 100 Days Agenda as Hakeem Jeffries Lays Roadmap to Repeal Trump Tariffs, End Iran War, Restore Medicaid - TradingView",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxPOTNwTFFGZG04RGRYdFVjV283em5BcW1UY0MzTkM5VG9EV0FkTlFZbXdVYXFxR0xVNUMyQnBJT1A0d2FmUUtwSVNadTRZMFVDSEZkM18tVzhnc3BpZlVZR09vWDl5WGhNYjhMTUZxeElEbjVjemJ6MnlMTnNGQmFvT3FZVVdMN3JrUjJ3R2tCZkl5VUdpUF9SZ2ZSRmZQZVRndzRRaDcyQXJfZHltMnA4NUp1QVdYLXNiWEY5SWlRcTFNWjN0WTNEanpDV3ZRMTNkZTkwOWNlVVEyb2czdDN6OVFZeGNvLXhfQWNVRkZMX0x5V0poS3VtT2dBSS1yem43b1N4VEttOW85NnZneEV4emkxN2packhGUkE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpwarnschinarussiaagainstinvolvementiniranwarenergynowcom",
-   "title": "Trump Warns China, Russia Against Involvement in Iran War - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQeVZwd3g5MVF5U0Myc2tTamFTOW1mNjBGdm5PZWdsaXc0Ym5IbktKYmlNUlo3WmJiOUVRYlJiYjJSSkFtWk1WTDFDd09MQjZjZEoxVWczelBjQ2NCMkE1NjFUck9pRXYzLWVfa0FrLTM4QmlGek1PNGNQZjZ6RlF0aEdUOC1PaDBGSDlJZ0RiYnM?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "whatsinthewhitehousevietnamtradedealandwillitkeeppricesdownk",
-   "title": "What's in the White House Vietnam trade deal, and will it keep prices down? Key tariff still missing - Nacionale",
-   "source": "Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNTERMNWFreVlzSGtmdEV5TFVsTFdlTG5WdDlmWkhkd3Y0b0NFajRtRlZ2NEY4SG1keVNtbjg5eWhVRHdqSkNPUFZfbEdiQUlnNUZwTFZCR0JyZWRudmF4ZnRXSmlOV0VsWWF6RlpIMU1VR05BMWFIYk5zMURlTFF5UFp1WW1BQ0gyVkdvLUI2Snp0UlRoaG81OGVsSWZyYS1zX29RYVdWRW9IZzF0TWc?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -179,18 +155,6 @@
    "link": "https://news.google.com/rss/articles/CBMiO0FVX3lxTE96R2NfX0VEa3NRZjZ0UjRRU3c1Y0RvLUZIMEpBVWVMYUtyWmh3SElDM0lvdjFkYU52V3kw?oc=5",
    "themes": [
     "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "commentarytrumpbrokeopechemayregretitboussoenergynowcom",
-   "title": "COMMENTARY: Trump Broke OPEC. He May Regret It: Bousso - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1RVFJONE9NeE5JNGU1V2FSN0JOV0JSTWVDUFJRNjJEZTdSWjlJZWhrM0RvZlJoZ0ZUY3pidU9ZQUsyMTNhLW9yY09ZemN2c2VjNXBiNmlUWGxCbGhhUmY2UWo5cllpVkpyS01EeUtwanpQYlk1dE1vYlc2Zw?oc=5",
-   "themes": [
-    "energy"
    ],
    "trump": true,
    "trusted": false,
@@ -233,6 +197,18 @@
    "pts": 22
   },
   {
+   "key": "notjusttrumpjensenhuangalsopushedbidenagainstaichipexportcur",
+   "title": "Not just Trump, Jensen Huang also pushed Biden against AI chip export curbs to China: Report | World News - Hindustan Times",
+   "source": "Hindustan Times",
+   "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOTVBYdTdqVjRfOUpZZ1Y2aHluMTB1REpqUUpUN1RDR3BzTF9yYzNHcS04UzczR0RxeTZRQ2Z6SUNvN3duUC1YaW5UWnR3ZzNObExKaC10bnZyWEF5RW0yMkJyUDRYQVluS2lUNlRHMVhJN3ZSZVdreWJUX2tZQTVrTmVoWnlJUlBxOEdPU09HcnpDMGZ1a2U3UWpPeUFLdW5fRXl5aXA2c0tzVDVNTGJRaDhHRGhoQjVaT3Vja1NfZ0VnWF9FUDQ1d2w4ZmVJam5SQWFNcDJOcVh3ak8waEhsS1RINmo0Yl920gHuAUFVX3lxTE41N2dYR3FfTV9iYktuZU1qNVVwMW9zLTFwTWlxY01KTFBaZkc2T2xzaWNXclBwSXBDd3E0dXRtS19iX1FIRGpCMEdGdFIzbHA2cGx6WkV6LXhLU0hjaF9SeUtEeEI0RWs1TkpKaXFJNkplQURWMHROZU1xZndLajRYakIzSVN0TXFQdFhLc0dFWDctUzNhVUk4VVZvWE9GUXJkTlpDNG9oTmxMcmxGM1B5S0pGMkpabDNBMTR4VUJRQzlsNWctZklrQ3RMM2REN3NkajlxUFg4bEMzd2pHTDVENXNVZzQxTFoyV1NuYWc?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "willshoppersreceiveanysavingsfromtariffrefundsexpertsexplain",
    "title": "Will shoppers receive any savings from tariff refunds? Experts explain - ABC News - Breaking News, Latest News and Videos",
    "source": "ABC News - Breaking News, Latest News and Videos",
@@ -243,98 +219,137 @@
    "trump": false,
    "trusted": true,
    "pts": 20
+  },
+  {
+   "key": "iraqluresexxonchevronwithoilrichesasopecrelationssourbloombe",
+   "title": "Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "fdagreenlights1stnewsunscreeningredientinyearsabcnewsbreakin",
+   "title": "FDA green-lights 1st new sunscreen ingredient in years - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOZmZpRHdKYUR6UGJUZ0dvazR3d1dQZlFhaXB5bFBVU3hGcHYtdm42LUFfNXdqM29mOHhCYUlnYnRzU2wzTFpsX3lkSTNsZlpWcTZLUGxVSDJKSUgyQThlWktqUGd5ZldiLUhRSVcweEFfMVpMX0dHSXNNOVFHRjdTaFVuVGF2cmpJNFdDMU52MVoxY0tlRW44bE16RWZGby1JZW5yZlN30gGrAUFVX3lxTE1tWVdjamUzZkVBUlVuVEFqT3ZiVHZXQXFiTWRzaFJyRkRZcDIxWU42Z3d0MVZodmVtcDk0OU5ha1VKX1VkMWJqN2k3bkxad2VLcWp3cGtRenYyUFRSdW50NE1Kdno2UHRmNjVDcjZnY214akx6cGh3cEVkdG51d0RNYUE0X1B0MjFUWTZ1a0hYNl94SFJqdXZyWTVtMXJ5bnFLY1pIdm5BREVIbw?oc=5",
+   "themes": [
+    "pharma"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 62
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 92
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 92
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 65
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 85
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 88
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 100
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 65
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 1491 min old)",
-   "score": 84
+   "why": "stale quote / market closed (last price 1644 min old)",
+   "score": 82
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 1491 min old)",
-   "score": 92
+   "why": "stale quote / market closed (last price 1644 min old)",
+   "score": 90
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 2439 min old)",
-   "score": 72
+   "why": "stale quote / market closed (last price 2592 min old)",
+   "score": 70
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 2441 min old)",
-   "score": 57
+   "why": "stale quote / market closed (last price 2594 min old)",
+   "score": 55
   },
   {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 62
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 55
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 55
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 90
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 1491 min old)",
+   "why": "stale quote / market closed (last price 1644 min old)",
    "score": 86
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 2439 min old)",
+   "why": "stale quote / market closed (last price 2592 min old)",
    "score": 40
+  },
+  {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 1644 min old)",
+   "score": 82
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 1644 min old)",
+   "score": 82
+  },
+  {
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 1644 min old)",
+   "score": 82
   }
  ],
  "paper": {
@@ -348,7 +363,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sun 20 Dec 2026 08:51 AM AEDT",
+  "last_scan": "Sun 20 Dec 2026 11:24 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
