@@ -1,172 +1,16 @@
 {
  "mode": "LIVE",
- "generated": "Tue 22 Dec 2026 07:24 PM AEDT",
- "fx_audusd": 0.6497,
+ "generated": "Wed 23 Dec 2026 03:01 AM AEDT",
+ "fx_audusd": 0.6505,
  "signals": [],
  "events": [
   {
-   "key": "trumpannounces100tariffonusanthracitecoalimportsonnationalse",
-   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
+   "key": "trumpsaysusdealwithsouthkoreaincludes84billionforoilrecovery",
+   "title": "Trump Says US Deal With South Korea Includes $8.4 Billion for Oil Recovery - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEpoVkx3blIzY21yRmtxeU1GNHRqTmItQzZsZ1VLWThJczJzN2NrclJQcy1vZmV6SU1Oa0U5NGk2SmhfMmtQTDZ4UzRVdjdBb1Z5bDdBemI3NFpKT3JYcGppaXRDWWhRY3RKOEJjei1MNVptZTQzWDByX0tIemZXT1ZmaHR5U0swZjBTRXdKZWt3UDNpaElISnEwcFdQTmJTM3hBb2NnMA?oc=5",
    "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "ushouseapprovesbroadchipsexportcontrollegislationsendsbillto",
-   "title": "US House approves broad chips export-control legislation, sends bill to Trump - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxQVzhFcjJmc2tHUzBQMFlTbWhvUHlWbC1KVzJNYURTRGNBNUd6dEtKd1hSTHlzLVA4b1lsZU41d1ZMcWplX0Y0M1VNOHVROV82NG51MVo2aWlsNmgxUEFobzhUeno3M2tZUjRRZUxRQlg1OEUxZFBkZzh3YzM1NlMwcGJEby16Tk9PSmNvbnBXbnU0c29JbVB4OWI5bmlqQQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "whatthenextcongresscandoabouttrumpstariffscouncilonforeignre",
-   "title": "What the Next Congress Can Do About Trump\u2019s Tariffs - Council on Foreign Relations",
-   "source": "Council on Foreign Relations",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPdDNoUF9YQ3pNRVp6T1drWUsyNjNzWU1pM2MzNjhSTVpKQXpvbkNIcW5XQ2hsQ1pxWl9CQjJISmExcUlVSDN6QUtLRGp6MEFMVC05a1NfWVRfM29mN2x5SXNkdnhpckszeWlPUEZfOFJPNVZyRDQxakZOU3ZuaFJUTmx5WllXQQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "surpriseexportersarestillnoteatingtrumpstariffscounterpuncho",
-   "title": "Surprise! Exporters Are Still Not Eating Trump\u2019s Tariffs - CounterPunch.org",
-   "source": "CounterPunch.org",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2RwUC15VWxMY0ZNaHZWNlZFQ0RPZlRTam5KY25KZnNxaDg5VnJibEZCSHFUWDY1RG8zcGoya0k5TUJ4SkRBSGZYQkR1VUxLYkgteGFPdS1HcUJ2Yml4SDFQZGFPYjBaX2xmZWNUSG9wQ1p5NGt6WFNhN19QXzAza2w0OWxteERCYkc4MEtCUWJJNW5MRXJQVGVtTQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsets100anthracitecoaltariffnoreliefforperuchinaclashrep",
-   "title": "Trump Sets 100% Anthracite Coal Tariff, No Relief for Peru, China - ClashReport",
-   "source": "ClashReport",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGlJd0REbjBwMU93ZmtpVjVyN1l2ME1JWmZmQVQxYVNqaTkxZXdOSTBkdENWVENLckg4VHRuWVB2WTRSMVQyeWtIMEZTMFdaNjUxLWx2eWs0VjM4MWFCRDdTa1JOVHpKVE8yVlBUbXNnTDRncFB3cFZqNXZZQ29VNFBfVTVmdzFDN0x6YkdNaGczTlhKSmQ3RVAxVW9VT1ZKOWdKWjllaF9MTVkxek5wcVFIYWVxMUI5?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpimposes100tariffonanthracitecoalimportscitingnationalse",
-   "title": "Trump imposes 100% tariff on anthracite coal imports, citing national security - Anadolu Ajans\u0131",
-   "source": "Anadolu Ajans\u0131",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNR0hSOHFEc0RmT2tzWmd0SHNkbGdVbWNIblYyUW4wNDJtVEtwQ1MwcHlQamp4S05vdDlQMzlRRVlyUHdkaXlfSEF3VmJKNVJsWFRMcWFWcEVCU0J3NTJjODBGNkloNHNQN1BHRHEwSWdxZDR1QzlLMkZRVHZla3RxbExJRV9sT3REZTdDTEhZT0FwcF9UdDg1TGxqRHVCS3VMdklydEhjcXNYSGxBMjgwcWRmeHk?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpannounces100tariffonanthracitecoalimportscitingnational",
-   "title": "Trump announces 100% tariff on anthracite coal imports, citing national security - Nation Thailand",
-   "source": "Nation Thailand",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5keUdxbVhSRmFQR3AxUXBvRXZiWnhYbFJYRXdkTEYxV08yQUtZdlhlUXBKUGlxRkJTYmkzcE9PTk9pTkxWM1NwS2VVbmpYYk1kbmFna0VVVHNoN3B0cVdr?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpimposes100tariffonusanthracitecoalimportsminingcom",
-   "title": "Trump imposes 100% tariff on US anthracite coal imports - Mining.com",
-   "source": "Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNQWkxOUpNSnBIclJ2LUVvclBjRERRLTFSSUxXUW5hbFFQOXgxeTFHUzBXRnZYN0xuY2VHR2o4S2FjNHgxUHJjREJDa0ZEb013WmxfU25zY0Z5MUNwTU5ISjI0LTRodnFwc2xnYkEzLU5OSl82dWMtOTg5bkZVdXVDWE5EZzAzYTZYa1E?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "hereishowcostcoispassingontrumpstariffrefundstocustomersthei",
-   "title": "Here is how Costco is passing on Trump\u2019s tariff refunds to customers - The Independent",
-   "source": "The Independent",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNTHZnTlp1MXM0ZVozb3M4aDFVNWhFcTM2TG1fdlFpTDFqUXU4NU1aeEZBNHZ6YjdGX2twdmxBT0hIZ2VuZEZmSEtfT2FoM3BDTkRvRVlpcFZLQ1pIN1p0MU9iMEczNmFmenpteDR5cFdQWmJ1cm1vdFRKbzhHajBCb0ltUlZRUURsVE9oZFY4em1ZZmFfNE5tQg?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "lizzothrowsshadeattrumpstariffswithtariffiedshirtonsnlwatchb",
-   "title": "Lizzo Throws Shade at Trump\u2019s Tariffs With \u2018Tariffied\u2019 Shirt on \u2018SNL\u2019: Watch - Billboard",
-   "source": "Billboard",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSEpxMGxfei16MDB4NUJkenpuN2VtYzAycndUcmg5b1ZjWDc3UlFOaEhPWWE0UF9OMGgxUDNQZ2FLbWZTRmdJeHFMTGpGWUFMOU0wdDhSVlFIS0tWR3RsVDVzMl9OTjlxUkR5dUJ3Z3otUXNVaThtSWJHR2hDdmwwRDNyYnptellScEFJT2FOZ1RCaWZaaXo1UUpVZlJkMDVrWmlOMVp5LVpKSVNEelNPMmdRS28wbm1RRzJEOEV2NF96YVVublpfUFdzbjRSVmNLczNnMUdvR2F6X2JvVXF2aTFVNEJubjZ3VTdzTTJIUmJnRXREcW85ZkNmMDBmcDRmaVU3VHFCLTlYTXNwZWZaOXVzSmxFZkI4akZENzVzSVQ0RmdpMnRUN3I4cDhiVU42ZWdyQnBldVFfSy01R0tQSzYtYXd6blUxdTN5OTdSSXNrYmFGb2NoVEpmOTkzOHZ6QTM1TQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "equipmentdealerswarntrumptariffscouldhurtfarmersfarmscom",
-   "title": "Equipment Dealers Warn Trump Tariffs Could Hurt Farmers - Farms.com",
-   "source": "Farms.com",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQY1psN3luYjZ6SWpMZVpwMnZWcWlPRFljX2o5Y1dxRkVfQ2k2alU2VS1kSHZpc3Vpb3hmNjZYWFVGNGUtTnhhQkNkcy1UeWhFT29zcVJvc3l3aERzNUN0cFRXOXBLOGVlaUVmV0hYQmdhdEFCWWM2NjBjOGlmQjkwRVBFUkE0VVJicTZxNmlrYkwxVklJc2VzWjJTczNnLVhaYVAyN3dn?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumphits100tariffonimportedanthracitecoalinpushtoprotectuss",
-   "title": "Trump Hits 100% Tariff on Imported Anthracite Coal in Push to Protect US Steel, Gives Key Trading Partner - Benzinga",
-   "source": "Benzinga",
-   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxOWlh6dUg0NGZtU3FJYXRLRGdsTW1tbnB4LUZGbmNQellfZTVlRFNmS0pQWVlsZWpIZ05MUnpFZDQ1Tm1pVjZ0ZW5IYVBLZmt6cnFZai1tRS1LZTdBNGxXTGs5QzRsWVpMdlFjVXJFVXl6MkhIZnRETE1UNXVyelRTS1YyYlVfQmljVDVUTlU4QzVDZEZFMkstUjRIT2IxaHdyQ2lQOEJnWVlDeVVhR1ptUlNOTEJqTVU3ZkF5aVZHenhfTWxYSUdBTl9Ha0dyemNlLTE2Sm1JcS1Bb3BqdF9DYnJmbVlLd1JfbVhfYS16SXRsQVJMaVpXbWFGTTBPb3c?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpimposes100coaltarifftoprotectussteelmakingfromcheaperfo",
-   "title": "Trump imposes 100% coal tariff to protect US steelmaking from cheaper foreign imports - Firstpost",
-   "source": "Firstpost",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPcVFjbWlEYm53VnhJVVZiQXRHUnhZR3VwOHNJc2ZJX01sdGhObWhnWWJaZ0lnSjVMcjZFeFM1SkxDTGJtQXN4ckx2aE5aa084MTR4WFVad1ZpUjI0OFp0VE04VWZHajVhOWtFNHBNVVkzME9oRDlSOXFmenBGOHdCejdsS01nTTlGYjc5NHJ0ZUZyNGtRN1BkYThvMFV0YjRMRkHSAacBQVVfeXFMTUFwQU0wd1VjQ0tfSXB3endyd3ItbU5zLWJJdlNibFlqWWZpOENoYzZIaTRtRGNwSlpuWmI0RWZSOW5uUWhNeVNrVHRqVU5nTGQtYjNsUVdPMmNhOUlGV0VzbWdiQWlZR1hjekxTTktYVGp1aF9VSGdXZ2VmUWtqSEJNemNLeUdwS1NjS0RtcXh4azhVX2pOZ2JYV1kyejVtalNNZnNHbzQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpimposesupto100tariffonanthracitecoalimportscitingnation",
-   "title": "Trump Imposes Up to 100% Tariff on Anthracite Coal Imports Citing National Security - NAI500",
-   "source": "NAI500",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPN3JaeXU1ekwwS2dCRzJOYmFyNlY1TW4zVmZ5Y2FETTFrNThQTXVPUmVFbnhMZ25lb3dMODhkZno1dFkzUVI3eHZsV0hVSDBHbWE3N2EwcExLc2c4ZGlZY2tCTDFNcU9raTRnLVMtNjM4WnRfZF85OXBNQk1SZXJ5TmxLS25rSXA4SkRaU2U3R21LVm5VM3IxU2VLZXM3TlB6d2FNTVRqVU1MT3NfbWFuOThuOVBTUQ?oc=5",
-   "themes": [
-    "geopolitics"
+    "energy"
    ],
    "trump": true,
    "trusted": false,
@@ -185,18 +29,6 @@
    "pts": 22
   },
   {
-   "key": "refineryattackspushrussiasoiloutputto23yearlowbloombergcom",
-   "title": "Refinery Attacks Push Russia\u2019s Oil Output to 23-Year Low - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOY3NWZ2lmZEdUemNWNWNXZzFZOHVVUzJaTVpFWTlpZnJmZndBMGp2cmptbjZHTWgzd3J4eTZ1bHJ4TVZYLWhsa21KdzZiNnZmdmZNd2VkbjJjeV9Rd0VqcDFYdmFSbGllX1lwdzR4VXRwVU8zbzNTLTlEdmdZbi0ycE41WVg5cHZTQzVwb1pMNkEyNG5ZR200T2cyNmJmSkRBVXh1cTdWQ3QybmhxQ1RQOEx5NA?oc=5",
-   "themes": [
-    "energy"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
    "key": "oilsettleshigherasmiddleeastattacksoutweighconcernsaboutover",
    "title": "Oil settles higher as Middle East attacks outweigh concerns about oversupply - Reuters",
    "source": "Reuters",
@@ -209,10 +41,10 @@
    "pts": 20
   },
   {
-   "key": "fdaapproveshikmasgenericofjjsnasalsprayfordepressionreuters",
-   "title": "FDA approves Hikma's generic of J&J's nasal spray for depression - Reuters",
+   "key": "gileadsharesriseasfdaapprovesnewcarttherapyforbloodcancerreu",
+   "title": "Gilead shares rise as FDA approves new CAR-T therapy for blood cancer - Reuters",
    "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPY1k4X1BFbE5zMS1hRFpSNzBzTkVyM0xqWXpVdmtDOFJSal8taEdTdm5uTzZSMTJZTU5RdXd0a0Qya21OaWFGMm13SXZ3QzdGTTFkcnFDMWZtMXlMSXNNYzRrbXdpX0JZMmxoV0NreTVZTjd6dDJMZHNGZDVxeXdxZVJ2QXNoRDJBYUl6VDdodGpCVlBkTE92Nnd0aWxrYkVtcDJPN093dktFSjQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNQ0hHUTRKOGdvb25HelhhOTluTmlkUkxSVWk0UkE5X1U0QU1GQ1VHblJOSUh6dnN0YXZvQ3lHckVIRDhlWEs4LXdzc25maGRSeHBQV2lGN3hYR2h5dEU5UnRmN1AxZkYzclJBM20xM3hDblRlZkJnMjliYVQxSTBQQVNkSzU4eVZwYTE2UVVmbENpSDBucVJ5T2FaR0E1aTlCODludQ?oc=5",
    "themes": [
     "pharma"
    ],
@@ -221,120 +53,278 @@
    "pts": 20
   },
   {
-   "key": "rbapausedtowaitfornewdataassessimpactofearlierhikesbloomberg",
-   "title": "RBA Paused to Wait for New Data, Assess Impact of Earlier Hikes - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0c3MWVzcmJJUm5CQnlXNVFTRVQ4czhsX2Ztek5razJrN2NXUnlSVXFzaWlXNVowTjkwMWN1Rm9USGNUSTdHaVpZc0NPOUxQZFoxYnBhaFFWRzZVbGFyRjlaNS1hMHNoTlk1UTBJTVJhaDk0Snl5ZTJXUGUxOUhTNnVyTmw4b1gyc0tqaHQ1WFc3WWx6Y2l3enlneTV1dlhaa0NuZmMzX0FpazBEUk5HQ0tFRQ?oc=5",
+   "key": "chinaandeucriticiseusmovetorestrictaichipexportsbbc",
+   "title": "China and EU criticise US move to restrict AI chip exports - BBC",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1Oa2JOa2JxVnlWRlU2eDF3R1VkOC01LUJ5em1xWF8xeENjOUp1a1NDZnJfeHFDM0lLYnNjNVBPWmsxOGZ3SjhGb3dsOW5GTXpiaEpiSzM0ZkZsNGs?oc=5",
    "themes": [
-    "rates"
+    "semiconductors"
    ],
    "trump": false,
    "trusted": true,
    "pts": 20
   },
   {
-   "key": "inflationaianddebtwilltestcentralbankersmettlein2027reuters",
-   "title": "Inflation, AI and debt will test central bankers' mettle in 2027 - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOUDBuZ3V1VFhpbERCSHFaSy1wZjU1b2V0QnFEVzVlUEJlSEtqS2p0Njk2S2JYTVNWMlNZRWFIT2R3U0RKd0JjVmwwMERfakhxdmFaMEFuUEJMMnpuNGZSLV9aWnRxc3dwWmJ6cGRySG0zTE1IcXRlYldIT2JBXzZsMEhYUFFueDNIVmRfM3ZaU05va1NSQm93QnBvVFd5UDYtVGluSWhiSHFfUXdU?oc=5",
+   "key": "chinasummonsitschipmakersoverthreatfromnewusexportcontrolsfi",
+   "title": "China summons its chipmakers over threat from new US export controls - Financial Times",
+   "source": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRVd6cWwwN3otdTJBdlh1dGFVckJ4R3BxYTI3QXFLanVJbXdnX05obUNwTF9OTGMyTWlOZnhVak5TRUMwREI2a2xtRFBGNUJBbEJaSVpCTUdZcDhmTnRjTnBhX0hYNjFHck9keWFtYmpyN3hLUGhNelRjS0NEMGhUbndnZ2I?oc=5",
    "themes": [
-    "rates"
+    "semiconductors"
    ],
    "trump": false,
    "trusted": true,
    "pts": 20
+  },
+  {
+   "key": "chinasummonschipmakersoverthreatfromnewusexportcontrolsftrep",
+   "title": "China summons chipmakers over threat from new US export controls, FT reports - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQY3U5ajc3YVhURFBoazU2dEpwblFWYjNnMWJpbFNRNzlhY0t4dGdUOVhRc244dVNYa1ZiUjR5NlBTaUtlOERtaFRwTjBWUnctUG51dFhCNHY1dERQWXlEMmRucnVVVlVwX3hPaFBydW1VUmd2VTRQa3JqT0tKUHN4UC1aNTBHckdlbm13aHdLUG5wY3I5YU54V1NGTThlYjlNNWZuUDdIcEpVZDZjdVdHRndTeVRHNWlYemc?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "chipstocksfallafterhousepassesbilltighteningaiexportcontrols",
+   "title": "Chip stocks fall after House passes bill tightening AI export controls - CNBC",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX3Y2bTB3NE5BZ1FYOXpXRTZZZldSVkZfa1c3QWI1VGQ0bUhENnJNbW8xaTdmTENkSnAwQkRWOEhTS3hIMkxJNnhDeVFXeDd3bzBHQmlibUhjWG1jSWVhTXdHRnB0MkxFbl83VjA4NmdpUl9QZjBYOXBSdlZ2Q2VtN3JkeDPSAYoBQVVfeXFMTk9WQ2lCeU5fem9VOHRmZ25VNWk3M09oRDdQZ2pfaGNscUowUVR0SnB5Q2lsc0VjTm1oNElkMl85S0NVUVp3VDB0STMwV0picnpITnhScmNYM3N0a3hHMnJYNHdkTkZnNmhodnh5OWtHeUN4ZjVDV1I2NzdsS1JpeWIwZVdPZmVpQkJ3?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
+   "key": "defenceprocurementagencymorethandoublesdronecontractingin202",
+   "title": "Defence Procurement Agency more than doubles drone contracting in 2026 - Defender Media",
+   "source": "Defender Media",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE8zQ3A1OWZBT1lHRUFtSG1kME9pMW93aFJMLWhLTFhKN0djejIxSHBiQ01seFdLTU80Ym5ocEYtTDZCYzdiQ1B0ZVJYNkNFMkNqeHo3dkRCdjk3UFNrTFhBeWFoMk5IUmJ2b2g0WHBvcW50M18wZHc?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "rheinmetallreceivescontracttosupplyskyranger35airdefencesyst",
+   "title": "Rheinmetall receives contract to supply Skyranger 35 air defence systems to the Swiss Armed Forces - Contract value in the mid-three-digit million-euro range - EDR Magazine - European Defence Review",
+   "source": "EDR Magazine - European Defence Review",
+   "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQQ1ZtekpOV2xMTUpWazg0enVFTjlNVTZnT1pzRlJPZHhQdk52cWNLVnNVLVNpcWZmMU1yZ3NmNHNTOVJ0dzk3dzc3QnhvcTY1RTE4bmlJaTZ6ajBtWFM2cjVpUmNRekxBMTBUblJNRXg3MTFLc1B4X08zTUlKTXhlZDduNUY3bUFZUFdYNHdIS3ZQMGIwSzJfaEtsTl9ZdjdicmM4dFBXa3ZzbDlva2NMaUl4WEUzSXotZHRMUEwtMUNzSGZEb1NRTTRyUGJZaFJaYkJ5dElVdlo4QnZoUjFUZmxXRmlXRVUzaXQ4YzFua1RoVkRNZUdMWTFwbW4zSF9FN2xycWNBOHhGSlhJYVdJ?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "hanwhaaerospacesignscontractfor30mmwheeledantiaircraftgunsys",
+   "title": "Hanwha Aerospace signs contract for 30 mm wheeled anti-aircraft gun systems - Janes Defence Intelligence",
+   "source": "Janes Defence Intelligence",
+   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPUTNRc1JSSmpqdGxFN05JdDA3clVNVjRsbVgxNjNJSndSdDRzM0V0QndMMmhreDRhdm9xT19ILTFsb3BOUk5BbktLTVM1LWFSS01ydnlaU1F4bEFkYzk2bkJESWVDMk5qVlBNU2FObEZwUjZHRFpoSWxkcG9tMWE5aWd1dzNqUkZBOXRPUFlPTzNqamRCaG5sNmhaa25ucG9zcllaU3J2eHhSUmVpcml4X2c2LVlncEk3dzNKNTNnSDJZdVF0ckpZa1d2R19aNUh3bGptbGthWS1BaEpBbFU1Slp3?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "lufthansatechnikawardedcontracttorenewgermanspecialairmissio",
+   "title": "Lufthansa Technik awarded contract to renew German Special Air Mission Wing jets - Asia Pacific Defence Reporter",
+   "source": "Asia Pacific Defence Reporter",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdjlYTnducXl1TGJ6OTQ0MWRRbnctVWptbUVKUVJqTngwODNEUURCZ1JkU2dCUTgtbkgyai12TDJScGlWVHVvZWJsRzBFeXhKY2JENUE1V3JNaEJ6S3Z6UGluZzhPZGQ4TFZlaVhKNzhMc3FMeHU4M3F6WXpwS1FBOUlmUVR1cVBEUXNkRVNvZmV6aTRnMFhKNi1oa2NBVlBxX24zNVJ0WjlGNjltUzJubzR2LXdITUZFaF9LMkxpYjIyWmc?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "rheinmetallwinscontracttosupplyairdefencesystemstoswissarmyy",
+   "title": "Rheinmetall wins contract to supply air defence systems to Swiss army - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOXzM1LXRZNUc4dVZscm5ybFpGY21qOFpLdVFYckszamc4bFRRXzZNaWRabDFudERuTG5semk3SC1DYWs2SFJYMXFLd05pV0lYbUxScFZFN2loSHZDRjlfbVpoekdIOG9fSTNLSS1aMWRha2NBYTNzYVRYbUM5dUpCaFRxS2JTZjlDeEE1NU5Pc2ltZkFKbHozelNLNzJMQQ?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "aatmanirbharbharatdefenceministryinksrs440crorecontractwithb",
+   "title": "Aatmanirbhar Bharat: Defence Ministry inks Rs 440 crore contract with BEL for two Shakti Electronic Warfare systems for Indian Navy - ANI News",
+   "source": "ANI News",
+   "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxNalpwTUtHelo5cGJXYnhCeXFCb0VHaS1nR0hPaHhfeDdRdnl5eWp3NGdaRW5jX0VuTmRkaGtlSEZJYV9BVk10SU52MlJYVHFhb3RJeElBWm03T05QQ1dRZDBUN1dlZGNOVXpNaFBDYkI0enpsYVZfUXNWUHBZQnlzNlFBekRxYldjSEhQTGYySDAwUkJCRWhqZ2tuTFFfTFRHY19DaHVEQmhsQldReEpMVC0yMFlLQXRFbm9COXVPSThLOHdnU3NXMlJOTzBNVloyWE55MXphR2xqUDlWRWdqRk1TeExqekJ4aFJUWTlGVEl6Mk5pdXJReG5ZeWRqTlNScW8xRGF2S0I4UGh0RXQ2eHN0bVFiVUNRRmpaTmsyUFU?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "rheinmetallairdefensecontractworthhundredsofmillionsofeurosf",
+   "title": "Rheinmetall: Air Defense Contract Worth Hundreds of Millions of Euros from Switzerland - www.marketscreener.com",
+   "source": "www.marketscreener.com",
+   "link": "https://news.google.com/rss/articles/CBMixgJBVV95cUxOUFVLbEFiS2RmenY1WDBreTZhRFBVMWxKMXlzRFZvTHVBWEFaQkdDVGVTQzFEcUVBNnRSYUlndVYxejFMclBrRldSRnhZdEpyaUh6bEUxVE9BV1UzQkdsQnBWbHJtSXZWZmdwOVR1SFFvUGwwRlVRdDdiUEZPSVcyZXhBSExiSXpYczV2bEZ3eWxKMHBlTjAtTW5qSXVQTmhqSzU3X3dfYVlVSDdhRDFFV1FZNThIWjFXdlM4U2VVeU50eXdEb09vNVE2RXl5eUVmZWFFZFNJbGhBQWhrTTlaRm5VMzNIYjd4eWNhZThXYkZsZjctRVFyamxtQ29DQ0phQmFTM1F2OUVpSUMyR1h2QkFmNWJ2LThhbC1YUHZfNzhnTnFUVjFrSUl4LV9aakphOGk3YVhTS0NVa0hRYWJDN09fN0d2UQ?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "switzerlandorderseightskyranger35systemstobolsteritsshortran",
+   "title": "Switzerland orders eight Skyranger 35 systems to bolster its short-range air defence - Aviacionline",
+   "source": "Aviacionline",
+   "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQQXFtWl96bTVTYmtLTHBpUEdrU2VCNUNTaG9Qdl9vYTduUE1Td0o1ZTNNSEM3NlRzWnNZN0ZpcVgxRkZ3bDRtLWhRbUlJTmY0TUluUFRfYzdOdl9GYnFBZjhDb20tQ3dPWDdsRzk1U1hnOGFJZWtyTUpsY3hxUHZJcGljTUtkMTVWVFJTMEgyZ3FsRF9rVXFLZGl1ek5nMVRMdkNLRE5mT3NRa0l0ZnBzMFNaMnIwZzU3cVRFTFdNYUdMcVZIdzZhbW1PblFMUG14MmJGODkzOXViX3hSOGFDaklQU25vT2VldU9GSG95MUNvYnFK?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "rheinmetallwinsswissorderfor32truckmountedskyrangersthedefen",
+   "title": "Rheinmetall wins Swiss order for 32 truck-mounted Skyrangers - The Defence Blog",
+   "source": "The Defence Blog",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNamZzLWlzYW5fLWJMVUwySExYZ3BlQUdHRzhLMHB2QUNGNzRIaHg0ZEhObFFxZXR2VWVMYy1Xd0xyTWlXWWJnVkNhcEFuZGxuRnI3T2p1d3Vpa0I0Qm9mMThoQ3Y5WTZGbEpUalVIXzNGZENuWE9fbHNBVFd4UnhYLWxLeUNSOG9Gd1B1RkJ6RdIBlAFBVV95cUxQdWVpdVpOYVVmQ3M3dnlEVEhrTDN5Q3QyTHZrV2NTdFNZbmFZRU40NHZJNElmWUxaU29JYm42VVpYWTBpcVZjTU45V3pqU1lhRUZoVENRUHJ3eE5fd1o5TGwzMFZQWU5sbXJGQVhyc1pHZ1NPN1NHUkVXT0d3MEZMNTRXNHE1LTFMMVVxdXpQQWxaQXkw?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "rocketlabfliesfirstmissiledefencemissionunderlaunchcontractw",
+   "title": "Rocket Lab flies first missile defence mission under launch contract with US Space Force - RNZ",
+   "source": "RNZ",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOazZnNWZsWWxYX3VabXNjc2lRSmwxRjlMTXdvendZTl9YUVJhWnItZ0k3XzNKbmVScE8tclY5eWdBT1JxeFQ4MU55Y09teURfX1dORVg3QVdTbGRjcUdqSk56SnFhTUYzX2RSeG5Da21SWGVubWJOTV9yTmxZU1FCREU1b0wxZnVPUW5CMGEwNzQtb01sMTFKRjQ0RmJWSXp0cmgybzY2ckQ0RlhLTkttZUx6RnVNUVo4TU13ei04emExdTZzOHlOM0dFaXI?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "wherecouldoilpricegowithoutopecrigzone",
+   "title": "Where Could Oil Price Go Without OPEC+? - Rigzone",
+   "source": "Rigzone",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaTZta1FWa1FDZGl0UzllczB5M2g3UFNuVVhXSTBtQTlCa0s2c0UzYzYtZHNDOGhyZ2dybVc2ZGIwdi04RmJYakFPMkt1VVY5VjVEeHlaeW9aTnlzNGF2c0VCd0o0OXBNdHlTcW9OcVBGalhHc25PSmVoRHBaT3BfejRJY245LVIxNWxnTU1LaUdHVjJYSkdIeFln?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "opecfurtherlowers2026globaloildemandgrowthforecastenergynow",
+   "title": "OPEC Further Lowers 2026 Global Oil Demand Growth Forecast - EnergyNow",
+   "source": "EnergyNow",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPZGF4eTctTUVhdU5hYTlzcU1DWDdzWVZVXzl2ZDl1ai1PT2wxbTR0XzJtNGdKYnJrMVZRZFZXc1FoaG9IVTg3ZlRMUllWYnZzZ0NaeVVfU0FtZ1laOUhxRTZ0ZlZzNHVLR3hjNWRfLU1qZndQR1BEbmtjOU9YTXN1eEliN2NkWXI3M1VsS0RxOVVCR2Yy?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
   }
  ],
  "rejected": [
   {
-   "sym": "GLD",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 56
-  },
-  {
-   "sym": "ITA",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 72
-  },
-  {
-   "sym": "XLE",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 65
-  },
-  {
-   "sym": "FXI",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 65
-  },
-  {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 75
-  },
-  {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 100
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 85
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 85
-  },
-  {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 55
+   "why": "volume not confirmed (0.6x normal)",
+   "score": 61
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 90
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 66
+  },
+  {
+   "sym": "XLE",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 58
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 194 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 652 min old)",
+   "score": 92
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 192 min old)",
-   "score": 55
+   "why": "stale quote / market closed (last price 650 min old)",
+   "score": 57
+  },
+  {
+   "sym": "NVDA",
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 38
+  },
+  {
+   "sym": "AMD",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 74
+  },
+  {
+   "sym": "SOXX",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 74
+  },
+  {
+   "sym": "TSM",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 53
   },
   {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 62
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 36
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 90
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 51
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 90
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 51
   },
   {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 75
+   "sym": "LMT",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 44
   },
   {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 684 min old)",
-   "score": 82
+   "sym": "RTX",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 43
   },
   {
-   "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 194 min old)",
-   "score": 46
+   "sym": "NOC",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 43
+  },
+  {
+   "sym": "ITA",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 30
   }
  ],
  "paper": {
@@ -348,7 +338,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Tue 22 Dec 2026 07:24 PM AEDT",
+  "last_scan": "Wed 23 Dec 2026 03:01 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
