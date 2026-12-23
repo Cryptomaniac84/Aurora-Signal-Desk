@@ -1,33 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Wed 23 Dec 2026 12:33 PM AEDT",
- "fx_audusd": 0.6505,
+ "generated": "Wed 23 Dec 2026 06:50 PM AEDT",
+ "fx_audusd": 0.6494,
  "signals": [],
  "events": [
-  {
-   "key": "trumpannounces100tariffonusanthracitecoalimportsonnationalse",
-   "title": "Trump announces 100% tariff on US anthracite coal imports on national security grounds - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNUkZHTGU4U0hVa1k2X0ozbXB5OWF4ZDZ2bzFCVjRfTmtPaV9ZZXU1c2NhOFViWElVMjhIRGMwdkgzeFRGYUdfZHA2REVnbGpOQnIzZXdYNHFMcjlMdlVJa0txTFp0RU93Sno1SjFsLWwtWUZjWlRTaFFqc3ZwTERJRzNfLVZNRFNNNWU3bGhmN0VUZVY2WWdubEF1UVE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpsets100anthracitecoaltariffnoreliefforperuchinaclashrep",
-   "title": "Trump Sets 100% Anthracite Coal Tariff, No Relief for Peru, China - ClashReport",
-   "source": "ClashReport",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObGlJd0REbjBwMU93ZmtpVjVyN1l2ME1JWmZmQVQxYVNqaTkxZXdOSTBkdENWVENLckg4VHRuWVB2WTRSMVQyeWtIMEZTMFdaNjUxLWx2eWs0VjM4MWFCRDdTa1JOVHpKVE8yVlBUbXNnTDRncFB3cFZqNXZZQ29VNFBfVTVmdzFDN0x6YkdNaGczTlhKSmQ3RVAxVW9VT1ZKOWdKWjllaF9MTVkxek5wcVFIYWVxMUI5?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
   {
    "key": "takingstockofthetradewarhereswherethingsstandastrumps50autot",
    "title": "Taking stock of the trade war: Here\u2019s where things stand as Trump\u2019s 50% auto tariffs loom - Financial Post",
@@ -53,18 +29,6 @@
    "pts": 22
   },
   {
-   "key": "costcoispassingtrumpstariffrefundstocustomershereshowandwhat",
-   "title": "Costco is passing Trump\u2019s tariff refunds to customers \u2014 here\u2019s how and what to know - The Independent",
-   "source": "The Independent",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG9ETFZnOHlYWXBTZFZaUmVoNmdGUHB5UkxEcm9PSHMxOGxSS3laQWZ0YTFDRWVaRF93ZzlHNTRmUUR6UjNiVUZUc3N6bUVjLXJQVEhQTUV2ekZXa3lQUUZ5QlBsNDZFTGcyQ2k3OF9yUnJwRlVBQmU1M0FfN1JfMm43NHdORjQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumpimposes100percenttariffoncoalusedinsteelmakingthehill",
    "title": "Trump imposes 100 percent tariff on coal used in steelmaking - The Hill",
    "source": "The Hill",
@@ -77,10 +41,10 @@
    "pts": 22
   },
   {
-   "key": "surpriseexportersarestillnoteatingtrumpstariffscounterpuncho",
-   "title": "Surprise! Exporters Are Still Not Eating Trump\u2019s Tariffs - CounterPunch.org",
-   "source": "CounterPunch.org",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxON2RwUC15VWxMY0ZNaHZWNlZFQ0RPZlRTam5KY25KZnNxaDg5VnJibEZCSHFUWDY1RG8zcGoya0k5TUJ4SkRBSGZYQkR1VUxLYkgteGFPdS1HcUJ2Yml4SDFQZGFPYjBaX2xmZWNUSG9wQ1p5NGt6WFNhN19QXzAza2w0OWxteERCYkc4MEtCUWJJNW5MRXJQVGVtTQ?oc=5",
+   "key": "costcoispassingtrumpstariffrefundstocustomershereshowandwhat",
+   "title": "Costco is passing Trump\u2019s tariff refunds to customers \u2014 here\u2019s how and what to know - The Independent",
+   "source": "The Independent",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOdG9ETFZnOHlYWXBTZFZaUmVoNmdGUHB5UkxEcm9PSHMxOGxSS3laQWZ0YTFDRWVaRF93ZzlHNTRmUUR6UjNiVUZUc3N6bUVjLXJQVEhQTUV2ekZXa3lQUUZ5QlBsNDZFTGcyQ2k3OF9yUnJwRlVBQmU1M0FfN1JfMm43NHdORjQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -101,6 +65,30 @@
    "pts": 22
   },
   {
+   "key": "trumpannounces100tariffonanthracitecoalimportscitingnational",
+   "title": "Trump announces 100% tariff on anthracite coal imports, citing national security - qz.com",
+   "source": "qz.com",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGVGSUdDLVdvU3J0MWNvdjRtLTVWWWJTV2RDRmhvTDlHYUxSTkFUc3p4dlFNZmdjckNBQVNxeWMzMzQtMGF0SGlPNy1pcWRHWXlhV09FREMwczVJVUxEOHlJRUJGY3dqTEdVVnNpWnhUTmRXQWU0Yk5kcTAtV3BKM1FLZkk0NDVZczQxMi1CLXZCU1k5emlQeldoX3dJS050YW00UTNHUFZSUkZPY3dBaW91dGZsMy1xU2xnV3JoTDA?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumporders100tariffonanthracitecoalfromjanuary11dailyvoiceo",
+   "title": "Trump orders 100% tariff on anthracite coal from January 11 - Daily Voice Of Asia",
+   "source": "Daily Voice Of Asia",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNc1RTaE4tSl9pZDhpSjNXd0Nzb29XYmhhZG1lYWUtOG1RT181VEdvMUtkSzZDa2xYaF9PWDJRcGMtU3RmdzRqdnoxc3lnOU9Jd201WHBEbXBDVWlmOWluQWFKakNFOXJabFVPcVVzX1pnb3pkbHN0OXpOUWczcXV6NzQ3M0FuVzdKQUhqQWlEZXUzdDRTelFn?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "readersseenoendtotrumpstariffpushatuna",
    "title": "Readers See No End To Trump\u2019s Tariff Push - Atuna",
    "source": "Atuna",
@@ -113,34 +101,10 @@
    "pts": 22
   },
   {
-   "key": "martinanavratilovaridiculespeternavarrosclaimaboutdonaldtrum",
-   "title": "Martina Navratilova Ridicules Peter Navarro\u2019s Claim About Donald Trump and Tariffs - NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOdkNERUVUSnVzX3ViUmlIZlAzdnFBM1ZtbEFweFROa3p2Tl80S1hsV0lGamtsem1oLUk0RnZkTFJ1VGJEUUdMZDR2UFBHQ19UVTQ1WWtsNVJhVW5MY0xCb0o4cU1KMmJPUTNHNC1tTU1iYUk4Mk9nNFVBLV8waWJBZFNZSmRFcXo3eU5iSEFjZGxHb05zU19JSnpPU0Jydm0tWXQ3dTRvS2hFZE1PQm44ZFlYU1RBQ2Vaa2xoV3dIZk83NDN6c3NqWFdhdUR2dEhxMnJNYWUyQ054WUctNE8wXzF4VTRLb0xzS2pr?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumpsignsorderfor100percenttariffsonanthracitecoalimportsml",
    "title": "Trump signs order for 100 percent tariffs on anthracite coal imports - MLex",
    "source": "MLex",
    "link": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wdjYyY3ZwLVlUT3BxUFYwUjJUTkRzcFVfMm1NSG9JTnVtMmJqN3FWSjYtTnJXS3o1dzFVOS0zZGZkOW5qNW15RlpiUjdBeHJDQjRNRzlndUZsd9IBWkFVX3lxTE1wdjYyY3ZwLVlUT3BxUFYwUjJUTkRzcFVfMm1NSG9JTnVtMmJqN3FWSjYtTnJXS3o1dzFVOS0zZGZkOW5qNW15RlpiUjdBeHJDQjRNRzlndUZsdw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "whatistrumps100coaltariffitcoversanthraciteonlystartingjanua",
-   "title": "What is Trump's 100% coal tariff? It covers anthracite only, starting January 11, with lower rates for allies - Nacionale",
-   "source": "Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSnZGX0l0dnBNRTN1Vm9TV0NCUzFLWW16S19yUjA3S3Y3QW11T05sYnVfNWpaLVhiMXA4Q01hUkVqcFpOWGJqODl3ZU1vSEt4dTFHWEh5SDQtT2xWWjY0VHYwT0ZJVzhCUFpVcFFqNF9TN1NtS0pvazk1dmNGMW5sYUJsSWs0b3dQb3hkZnhNNmU5SWVjMFkxNGprQzk2N1VlM3hYNlVvLXJYamhWYWZPdUlVdDRJMFU?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -197,6 +161,42 @@
    "pts": 22
   },
   {
+   "key": "trumpweighssemiconductorexportcontrolbillamidchinatradetruce",
+   "title": "Trump Weighs Semiconductor Export Control Bill Amid China Trade Truce - \uc870\uc120\uc77c\ubcf4",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRnJlSkdEeFVzQlZKcGRuazFqU1pMVkd4VlFXSGswaWdZbGZaazVpeElOY01nVWg4c09tLVhJWnV4QTBQWXhuNTdKZzl3VmRVZHRLOFVjMWV1MEY3Yy1IcUhEaEFvWmZnaUNLTVdZS2phMGRjVHBwVnhka0h0ZTl4VFA5QzE?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpiscaughtbetweenchinaandcongressonchipcontrolbillcbc",
+   "title": "Trump is caught between China and Congress on chip control bill - CBC",
+   "source": "CBC",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN2NhOFdHWjQ3ZDhNVV9wT2xTUGtpbmFKTFF5RlBCcXVvVmNSeElqU25pQVphOFh1NmtzeDJSbVNiTF9sOFJMUmNVS2pKcTNjVmxibzdoTEdfZ3RJVnRHOGx0VGhFRjJ3MmFRY3BNdmN4dnNIT3FNb0tmbGR6clI3T2pFbDZsVXJXbTdRSG90QQ?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "canadadiversifiestradeintarifffreesectorswhilemanufacturerss",
+   "title": "Canada diversifies trade in tariff-free sectors, while manufacturers struggle - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPQTRfNVVoSG5EMTRLYklMck5xM2JXVnJ4eS1OSFYwU2MybkNjQmctRXpxOXFJYktkMWs4Ykd3Y24tM2xXLW1fVVZId0hGc3o0dktBOVl4YndpVjhoalNZQ3d6SnpYN01Fby1LLXozdDljQ2Q4TjZTWElpbGVpTGM2VzRsY1VaY1UwWW83TUdQTm8zYlMwTk8za0pBUUNzZzhfV2pfMDh6NFl5akZWLWFwaFZxZ3I0R2VwUS1tUA?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": true,
+   "pts": 20
+  },
+  {
    "key": "gileadsharesgainasfdaapprovescarttherapyforbloodcancerreuter",
    "title": "Gilead shares gain as FDA approves CAR-T therapy for blood cancer - Reuters",
    "source": "Reuters",
@@ -248,98 +248,98 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 94
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 86
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 80
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 72
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 62
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 54
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 100
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 92
   },
   {
    "sym": "BHP.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 38
+   "why": "stale quote / market closed (last price 159 min old)",
+   "score": 57
   },
   {
    "sym": "RIO.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 45
+   "why": "stale quote / market closed (last price 159 min old)",
+   "score": 57
   },
   {
    "sym": "FMG.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 74
+   "why": "stale quote / market closed (last price 159 min old)",
+   "score": 57
   },
   {
    "sym": "PLS.AX",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 40
+   "why": "stale quote / market closed (last price 161 min old)",
+   "score": 72
   },
   {
    "sym": "GDX",
-   "why": "stale quote / market closed (last price 274 min old)",
+   "why": "stale quote / market closed (last price 651 min old)",
    "score": 55
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 41
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 51
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 81
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 92
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 84
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 92
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 87
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 92
   },
   {
    "sym": "XBI",
-   "why": "stale quote / market closed (last price 274 min old)",
+   "why": "stale quote / market closed (last price 651 min old)",
    "score": 55
   },
   {
    "sym": "LLY",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 60
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 70
   },
   {
    "sym": "PFE",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 62
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 69
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 274 min old)",
+   "why": "stale quote / market closed (last price 651 min old)",
    "score": 62
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 274 min old)",
+   "why": "stale quote / market closed (last price 651 min old)",
    "score": 74
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 274 min old)",
-   "score": 63
+   "why": "stale quote / market closed (last price 651 min old)",
+   "score": 67
   }
  ],
  "paper": {
@@ -353,7 +353,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Wed 23 Dec 2026 12:33 PM AEDT",
+  "last_scan": "Wed 23 Dec 2026 06:50 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
