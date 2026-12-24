@@ -1,14 +1,14 @@
 {
  "mode": "LIVE",
- "generated": "Thu 24 Dec 2026 07:51 AM AEDT",
- "fx_audusd": 0.6507,
+ "generated": "Thu 24 Dec 2026 12:06 PM AEDT",
+ "fx_audusd": 0.651,
  "signals": [],
  "events": [
   {
-   "key": "trumpadministrationpaysoutmilestone100billionintariffrefunds",
-   "title": "Trump administration pays out milestone $100 billion in tariff refunds - ABC News - Breaking News, Latest News and Videos",
+   "key": "trumpsettoimposesweepingtariffson60tradepartnersabcnewsbreak",
+   "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
    "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPaC1NcXQtTU1pa0V3QTQ3eW9CMThMVUVWXzBVLUpkTlNCekpxQkxiQi1XZzI0X1VzZ2hNdXRjUzF5MVlzcm9zcnJRb3pRanp1TGJ1Mm02T0NDWXU0MXI1R3JmNHNKb3lnOWx2R0dpQjR2Rk9aNGowb0NNcXRpVWdQRmVoN1pndGhaLUxXc3d5d2R6RVlhVHlNbHd6c1RnZUdUNFp5YUl3OGF4VURrTjg00gG0AUFVX3lxTE5IUDFROHpDMGhZM1pRelFZelItOFlhYTk4ZlpZaVpwWjBuYUZoN2l4MFM2bjRFMDBjMEtyNXFsSF93eFBzcU43TW16XzNacEh1b0Vja0xRZkp5LTFMaE4wUUlfd1o4RUNsNkN0aWVtb1hQTHZELUtvR2N0QVROTjN2dF9JZW9QUVl6NzNTRVJFSDRKYy15WHRUMGxDNWNabzFvZGFSNlhHcnBtWlN3TnloUFZlbQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -30,10 +30,34 @@
    "pts": 30
   },
   {
-   "key": "aiboomkeepsblowingholesintrumpstariffwallonasiaasiatimes",
-   "title": "AI boom keeps blowing holes in Trump\u2019s tariff wall on Asia - Asia Times",
-   "source": "Asia Times",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTko1Vm5aR21udzVFUUtVbVk1clRzLWtON2R6eWYxSW1oa1luZHZ1UHRDSmtiSVU1LWladkxsbkZPYlNyT3h5NW8ySXoxdEZoUnlRUUhSX1BRa3E4a0d3eU9kVHh5cHpWaUFuVVNWdGt5NGJvOVhXQkpwWHhWODZ0eF9DOXZlTU9USlhFamd0b0c0dw?oc=5",
+   "key": "imadethedealtrumpsaysheconvincednvidiaboardtoreinstatejensen",
+   "title": "'I made the deal': Trump says he 'convinced' Nvidia board to reinstate Jensen Huang - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQV1BycWdUdWhjNlNFMEs0YlM3NWQ0WnFoSXg3bXFwMW45cUQtNnVzNFZ3Y2pEV2RYMVVzN2JUbXI4ZTFLa2cwc3NMWHlxbXN3NXFGa1dfOGpvR09rRjFqaHZucDVvWFFhOERZbTFCWXVrNGxQUmphWFNrdnRkbFN1OWtNQUdtdWxyODZhZlluUk1aSUtFRUViQ09mZ2h6Xy1FQmZUVTVn?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "uschinaextendtradetrucebysixmonthsastrumpweighsaichipexportb",
+   "title": "U.S., China extend trade truce by six months as Trump weighs AI chip export bill - CNBC",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOYVpMSlk5ZkhaSUJUUHNTOUpHRkRwU0ZPV01hZkZiQnEtOUdwUEtRX09qWU1hQ0JJTXhTNDhpT0llQjg2WHQzR3RFTE1ZeHZvLXFVbDY5Nzlhckd5QlFSaE5tM2Vocy1QMnY2N2M2ZXBpdTZFVHNnd2J2WW9ESjBaUGEtNi1KUlF1WVlnUtIBkgFBVV95cUxQaHRPandkRTQyeGZGZ3lELXJuOC1YLTNuNkVMVnYxVWhWY1pTMF9JSmI4OVlHSnVPOURKQkplbDhfQmh3dFo5dnRTNGVFZWdxcUFWaHFmTWE5MTFzd25Vcld0SXBmMHRwbDZzQXRYc1g1dEp6bENaRWU1SlJ5RmJER1lpZkFpV2JDMVlVSmwyVWI2QQ?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumptradewatchdogurgesnewtariffhittoaustralianlambafr",
+   "title": "Trump trade watchdog urges new tariff hit to Australian lamb - AFR",
+   "source": "AFR",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNX1pudXdVd2t3ZjQ3cXJtU3RUREpoN2RyamZVZHZHT0NCZWVvLS1jS2xKbXowekxHVndPNmRUOWFPQW9kLTdCWTVSb0RGdzAtTE0tSWxPbUlLTmFlZ3pPR3JTNzdNc3UwZnd6NFdOVF85QXNMYmxmc01IdnZLalA5SEdJT3NrRWdlbWRqa1dWSkw3cGJjZWZ2MUl6Q1hQQ0FmM3BhUlc0ODBCaTU1QTFNRFhWbDZPOVE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -54,10 +78,10 @@
    "pts": 22
   },
   {
-   "key": "videothewinnersfromtrumpstariffsarebigcorporationsinstituteo",
-   "title": "Video: The winners from Trump\u2019s tariffs are big corporations - Institute on Taxation and Economic Policy",
-   "source": "Institute on Taxation and Economic Policy",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPZm92WTU5MThGYTEwby10UTlMREtxcWdZdG5rUUVXMFY3TjIzaW0tbFdxU0xXTlNZMlp6ZFF3WjJxTzR5S2oyM1VUZ09PR0hkbjFDb21BS1FXWElSTEotNExEVk4wZGZVR21hRTRCbFJHYVExQ3VnZXU4dHZOYnpvS3VB?oc=5",
+   "key": "aiboomkeepsblowingholesintrumpstariffwallonasiaasiatimes",
+   "title": "AI boom keeps blowing holes in Trump\u2019s tariff wall on Asia - Asia Times",
+   "source": "Asia Times",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTko1Vm5aR21udzVFUUtVbVk1clRzLWtON2R6eWYxSW1oa1luZHZ1UHRDSmtiSVU1LWladkxsbkZPYlNyT3h5NW8ySXoxdEZoUnlRUUhSX1BRa3E4a0d3eU9kVHh5cHpWaUFuVVNWdGt5NGJvOVhXQkpwWHhWODZ0eF9DOXZlTU9USlhFamd0b0c0dw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -66,10 +90,22 @@
    "pts": 22
   },
   {
-   "key": "aedcallsontrumptopausejan1tariffsoncanadianindustriesconstru",
-   "title": "AED calls on Trump to pause Jan. 1 tariffs on Canadian industries - constructconnect.com",
-   "source": "constructconnect.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc04yVjg0X3lqWFV1UFJRczYzY0FvZ3dOQnlVVzkyb0l1ZkhNcFpLaHFBcElJeDUwWGpSclVxdkpyajQ3c1lRWlJKTXNMdHZCUGxkaWNxVHQ0SmdyVGg1bUtucFMwSkZ2anh3YUNsSVAtM0ZVRkN6d3BQOWk0SWR0akgycmpGRU0tRThaNEpmXzdDWEJaRnpSN2lmU3dGY1ZzRVI5bEgtSkpZVi1yR2FMVlg2SGpkYjNBaHB6c05JRHI2VlM2djZIQVlR?oc=5",
+   "key": "kitchencabinettariffswilldoubleindaysunlesstrumpblinksagainw",
+   "title": "Kitchen Cabinet Tariffs Will Double in Days Unless Trump Blinks Again - Wood Central",
+   "source": "Wood Central",
+   "link": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5RNll5d1ZIeXR3SGVSVDkzWmNCZHh0dTltT2Y2dDhTSlk0V2FwZG5yeEJ4OXMyanYwMXozRi1PVUFVTjNLODBkd2wtQ0MzVXBZOXpXYlI0UHhVRjNLVVN1U3k2OWc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "incomingdemocraticsenateleaderstargettrumptariffsraisinghope",
+   "title": "Incoming Democratic Senate leaders target Trump tariffs, raising hopes for Texas businesses - Denton Record-Chronicle",
+   "source": "Denton Record-Chronicle",
+   "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNWVJ4TTJxemNxTTM0T0N0TW9oTmVfa0hzcW1KZENfQzZFUUlzZVR3dWRKWFZ0TkNRTnJrSHJiMkVKZ3lhdm1aUnloak9pT0lLMV8zbVRIYmJsX1hSZkpGZWd0eUJxVm9RVzBrSlBINHFzTXhXMlZldElZeFAwYm93STBsdzNVdFJYTTFDRXltclZPLXg0Y3hPX1NuVjVqZGNtQzRJN0tUelFfSi14RERPQi1FNl9RQUZYTFpsXzFLTEtpTHptWGVtXzJHRFNGcWNFMWgyZXNvTmdmUGc0ckEwVHdUOGtHRUZaZGc0eWR2R29sNnR3dklXVUM5UXQ5cTZBakE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -90,10 +126,22 @@
    "pts": 22
   },
   {
-   "key": "smallbusinessesarepayingfortrumpstariffstopeconomistsoundsal",
-   "title": "\u2018Small Businesses Are Paying for Trump\u2019s Tariffs\u2019: Top Economist Sounds Alarm as Weak Sales Concerns Hit Five-Year High - Yahoo Finance",
-   "source": "Yahoo Finance",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3RjdTBnTGt5ck5DM0RhQjV4UlF0LXhncm1ZRll1eTNSa29vM3FnQUpoVUNCS253eFozbktId3Y4TzRJU0dkc1FwdmJfV1B1NDR4WUhlYUp5OGdMS0NaTHMyblRNSjFkZWNWcVZhWmpPVUtEaGFueE1LdHlmV3dERERIQ2h6T2RRMmFqa1ROX3lSLUtmNDN1R1JKejkwVG1GOUNVUA?oc=5",
+   "key": "nzsheepfarmersfacenewtariffsofupto30onlambexportstousiftrump",
+   "title": "NZ sheep farmers face new tariffs of up to 30% on lamb exports to US, if Trump adopts recommendation - The Post NZ",
+   "source": "The Post NZ",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPREdiNjl2NDdfLTB6ZGV3VlFkbjktbXRnY0hqY3Q3bFB1dUJxOHoyLUMtRFlBSWZtSTZNczVZNk5QVUIzTWVQSDhnSkVKMmZOWmxsQ3BXOVRvQkhza19Od0p2OUR5aXpHb3ZyVnoyVGNVR05jNzM3Z3JSSjFfQ1lHRHozNmlLNzhqdkNILUJocnZOMWM5emtweGJrR29XeHhkN2YzaFI0d2Jxb1hWUHQ3Y0VlRFpRbDgxVmxCWTk5b25BeGQ5andBag?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "aedcallsontrumptopausejan1tariffsoncanadianindustriesconstru",
+   "title": "AED calls on Trump to pause Jan. 1 tariffs on Canadian industries - constructconnect.com",
+   "source": "constructconnect.com",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQc04yVjg0X3lqWFV1UFJRczYzY0FvZ3dOQnlVVzkyb0l1ZkhNcFpLaHFBcElJeDUwWGpSclVxdkpyajQ3c1lRWlJKTXNMdHZCUGxkaWNxVHQ0SmdyVGg1bUtucFMwSkZ2anh3YUNsSVAtM0ZVRkN6d3BQOWk0SWR0akgycmpGRU0tRThaNEpmXzdDWEJaRnpSN2lmU3dGY1ZzRVI5bEgtSkpZVi1yR2FMVlg2SGpkYjNBaHB6c05JRHI2VlM2djZIQVlR?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -114,10 +162,10 @@
    "pts": 22
   },
   {
-   "key": "lizzothrowsshadeattrumpstariffswithtariffiedshirtonsnlwatchb",
-   "title": "Lizzo Throws Shade at Trump\u2019s Tariffs With \u2018Tariffied\u2019 Shirt on \u2018SNL\u2019: Watch - Billboard",
-   "source": "Billboard",
-   "link": "https://news.google.com/rss/articles/CBMi5AJBVV95cUxPSEpxMGxfei16MDB4NUJkenpuN2VtYzAycndUcmg5b1ZjWDc3UlFOaEhPWWE0UF9OMGgxUDNQZ2FLbWZTRmdJeHFMTGpGWUFMOU0wdDhSVlFIS0tWR3RsVDVzMl9OTjlxUkR5dUJ3Z3otUXNVaThtSWJHR2hDdmwwRDNyYnptellScEFJT2FOZ1RCaWZaaXo1UUpVZlJkMDVrWmlOMVp5LVpKSVNEelNPMmdRS28wbm1RRzJEOEV2NF96YVVublpfUFdzbjRSVmNLczNnMUdvR2F6X2JvVXF2aTFVNEJubjZ3VTdzTTJIUmJnRXREcW85ZkNmMDBmcDRmaVU3VHFCLTlYTXNwZWZaOXVzSmxFZkI4akZENzVzSVQ0RmdpMnRUN3I4cDhiVU42ZWdyQnBldVFfSy01R0tQSzYtYXd6blUxdTN5OTdSSXNrYmFGb2NoVEpmOTkzOHZ6QTM1TQ?oc=5",
+   "key": "smallbusinessesarepayingfortrumpstariffstopeconomistsoundsal",
+   "title": "\u2018Small Businesses Are Paying for Trump\u2019s Tariffs\u2019: Top Economist Sounds Alarm as Weak Sales Concerns Hit Five-Year High - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQd3RjdTBnTGt5ck5DM0RhQjV4UlF0LXhncm1ZRll1eTNSa29vM3FnQUpoVUNCS253eFozbktId3Y4TzRJU0dkc1FwdmJfV1B1NDR4WUhlYUp5OGdMS0NaTHMyblRNSjFkZWNWcVZhWmpPVUtEaGFueE1LdHlmV3dERERIQ2h6T2RRMmFqa1ROX3lSLUtmNDN1R1JKejkwVG1GOUNVUA?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -126,36 +174,12 @@
    "pts": 22
   },
   {
-   "key": "opiniontrumpstariffsoncanadianandmexicanautoshavefailedtoshi",
-   "title": "Opinion: Trump\u2019s tariffs on Canadian and Mexican autos have failed to shift production to the U.S. - The Globe and Mail",
-   "source": "The Globe and Mail",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQRzF0LXZXSU9MVk9yVGZmQXBFWW1Gajc4cFFndUQxUGxodWRkbXFfYnlOZ0ZOdUdkcFlEZ29PbHplcXZyam5jZzdabW1tbE1jbjNrVF82dEdJVjhFTmRxNzEyOEo3NG45NF9XM0t6MjZxdDVzMmRMYXpxYWpMaFRfd01WcGdzSmZaWlZaTFMydGpld2VXYlJ4aThvS1N2U2JLMFpzeGNwSzB5ZDF5YTlUaDJNVHl5WFVMMkFtc1E0bTllTERNV2xabjZB?oc=5",
+   "key": "hillaryclintonpredictstrumpsnextwarisjustweeksawaythedailybe",
+   "title": "Hillary Clinton Predicts Trump\u2019s Next War Is Just Weeks Away - The Daily Beast",
+   "source": "The Daily Beast",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPUjJyazRYQnRmUGhGeWFzZnhSeWozQVozeWRxZVNFWlQ5TDg2V1g2TDFoT2U0ZkdnSmJ3cUxGTnRqX0tINF9fQUY0dndSNzNYNUZUNWlUQnBLeHJ0cGhCWk5lN0dKUnZZT1Vlalg5X2RiY2hKeXpkTGl6ZjhndHllaXVrUm1zeUg1V3ZZaHJmdHg2cjA?oc=5",
    "themes": [
     "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "foreignsuppliersfinanced36oftrumpsadditionaltariffrevenueeco",
-   "title": "Foreign suppliers financed 36% of Trump\u2019s additional tariff revenue, economists estimate - CEO Magazyn",
-   "source": "CEO Magazyn",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPQUFZZFI2OHMyM0VFQ3djNl9CcW9hOXo2R29pSmlfMWQyWkEtTUpKa2Qtdkt3cDdIcVpnaTB4aDhHbEp4NzkwekozeUVNZ2diZHM3LTUxQ3hxUFdma0NpQ3dQR2xfU2pHQmZaMWktME1hZGUxb3l4U3ZLTUZGMkhzUEVn?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "uscistellscourtitexpects4trumpgoldcardapprovalsayearimidaily",
-   "title": "USCIS Tells Court It Expects 4 Trump Gold Card Approvals a Year - IMI Daily",
-   "source": "IMI Daily",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQMm1tTmQ5VkNZcHJFSjZWcWZPWWh4TkpfaEtMQnBWTnZMbWdIb1o0dnJGTWVtRi03T0c5TG5iVHNuOUZNZE1HUHhURk9JYTF1dF8wMU1GVkhVLVF4ZnNhVnNxSHJTUHNfa0RCRk13NUFNQTlmR0pPUkNaMWdxRkRvOWZQQQ?oc=5",
-   "themes": [
-    "mining"
    ],
    "trump": true,
    "trusted": false,
@@ -175,6 +199,18 @@
    "pts": 22
   },
   {
+   "key": "trumpsignalsgrowingwillingnesstovetoaichipexportcontrolstoch",
+   "title": "Trump signals growing willingness to veto AI chip export controls to China - Los Angeles Times",
+   "source": "Los Angeles Times",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNVEROdi0zTUhVR3NkbU5ySjJvSGRDV2UtWkxkUnRhMFFXdGxwT09ZRjJHQmx6MEE5NEtRU3lZakNTY3U3Z3Y1YmdqUEVEOHNWbUN6ejd2TUFfZjQzcGVKYWtyMGZNV3RLM092ejhSZDlDLUNMWGpYbUEyRlVfWTRvWWI0bGVoTmphZE5LbUln?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumptighteraichipexportcontrolsonchinawillcausetradewarorwo",
    "title": "Trump: Tighter AI chip export controls on China will cause \u2018trade war\u2019 or \u2018worse\u2019 - MS NOW",
    "source": "MS NOW",
@@ -182,18 +218,6 @@
    "themes": [
     "semiconductors",
     "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "chinaconsidersrareearthexportbanastrumpdeclinestocommittosig",
-   "title": "China Considers Rare Earth Export Ban As Trump Declines To Commit To Signing AI Chip Restrictions - Forbes",
-   "source": "Forbes",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOQkl3OWN3S3lDeEdqVkp2ZnU5YmUxdEUwY0QxWjhucmNEVHlDMnJpREJHNWMxVnpNTzZlaVlKclN6SFNNRE9Xc3RKSmJRajNFSFBvRlo0NENWWnlfTHpuWWI1aVhSRU8tdnZLRUEyRnF1WGJHNnM2ME1oOEJvZlBsaWFqYVltRFcxS2dHNFdSSllIVEk2LXU5eHNFalNzUXFEZU1OLU92ZjdJeWZaaUhpMmFfZ01PZnZ0WTRCbGJBaU5DTTVfV1NvQnlqYzItMUVfS05IQUFiQUE4MG1k?oc=5",
-   "themes": [
-    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -212,34 +236,10 @@
    "pts": 20
   },
   {
-   "key": "bellogs1035croreinfreshordersacrossdefencesystemsandvotingma",
-   "title": "BEL logs \u20b91,035 crore in fresh orders across defence systems and voting machines - CNBC TV18",
-   "source": "CNBC TV18",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNd2lRd1QtRXZuU1U4LUdsZ283RWJuaUdVVmlHSUZLTXE3MWVneG5IV2lEdzMyQ3ZMalFVQ3BWWk9JdjBScVdCWTE2UUtlekpaZzRHM1NSeHp2djczR3RNRHp0Tk5nZ2MxWFdza19rNmJjbUpzWmdCV1hVTkVidjBkNlRfU0ZjYTB3VW9vU3p2V0lXYUQ4MExDQnNFbmZyS3RMZFB1YVhCV0dXWFItUllWbm9TSDJQS195QVhDTkQtUDZaOVFyZmZ0VDYycVZtUzZ2T2wydtIB2gFBVV95cUxOd3dvNk9XbkdXRndUbU1XM3hiLUs0b3FkRXZxNEt4ZXhOb0l3aFZVZFdleTY1a1g5SkJ6bzVHOHplTWRWU0xqLUpsZEJIeEhQalB1MkZha0dCbGVKV2J0Vzh4TFloTk5CdWRkR0dDUnpsVGg5UXluMFdBM2tjSE9XNFU4MWVTSlBLTVRCcXhIZnpaWklnWl9ySXhPQU52dDFVaDdpc1VIck44RFhZMHE4cXVfSmVNWXZiRFJLY0tST3lNWld3dzJ4djd2YkdobGhSZjhmLXB3bWlLZw?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
    "key": "usfdaapprovesviatrisfastactingnonopioidpillforacutepainreute",
    "title": "US FDA approves Viatris' fast-acting non-opioid pill for acute pain - Reuters",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQRUhNS3JIeFJsSGowVE1qaU12YnRlQkJnZ3k4emJSR294U292TnBxV1A1U0NjaUJka2xheU1BaDhSVUU0eWRsRUlfMjJRTmRXMjFvZjdpUGw1Q01uUDFyTXVwTWE2SC14aDBkUmE2aG5yVzBTd2FpSm9iczBqd09IeTZaZzRLVDRGLVpFejk4WmJBcEVYQUUzSWhia1h6RDRaYkphMTVFOFdpT1I2UC1Vc1Y3RVNpb3I1TEdrZjRn?oc=5",
-   "themes": [
-    "pharma"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
-   "key": "fdaapproves1stbloodtesttohelpdetectmultipletypesofcancerabcn",
-   "title": "FDA approves 1st blood test to help detect multiple types of cancer - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGs2aDFVSUdLSHc1UlFVVTE5TTk1MVR0ZWxEZWI1UXQ3aVlUSU5tUGxrR3RXRllJVTU5Zkg2enFIS0YzM18wQlNfX043R3VTZVgzZU1sQjVrbUsxeVJjZ2ctcXdtOGtxT2ZSQTJmdDg2LVJaT0NNNExFM3NkNU8wUVFHUWVBaW9RdWRDMTE0a1ZGYUdxa0paX2JZYXRWd1hDSDZ4WmYzM21zUGs?oc=5",
    "themes": [
     "pharma"
    ],
@@ -251,98 +251,73 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "volume not confirmed (0.7x normal)",
-   "score": 77
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 99
   },
   {
    "sym": "ITA",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 75
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 86
   },
   {
    "sym": "XLE",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 54
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 71
   },
   {
    "sym": "FXI",
-   "why": "reward/risk after costs only -0.56",
-   "score": 91
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 85
   },
   {
    "sym": "NVDA",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 81
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 87
   },
   {
    "sym": "AMD",
-   "why": "volume not confirmed (0.1x normal)",
-   "score": 73
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 71
   },
   {
    "sym": "SOXX",
-   "why": "volume not confirmed (0.5x normal)",
-   "score": 75
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 85
   },
   {
    "sym": "TSM",
-   "why": "volume not confirmed (0.4x normal)",
-   "score": 75
-  },
-  {
-   "sym": "BHP.AX",
-   "why": "stale quote / market closed (last price 939 min old)",
-   "score": 57
-  },
-  {
-   "sym": "RIO.AX",
-   "why": "stale quote / market closed (last price 939 min old)",
-   "score": 57
-  },
-  {
-   "sym": "FMG.AX",
-   "why": "stale quote / market closed (last price 939 min old)",
-   "score": 57
-  },
-  {
-   "sym": "PLS.AX",
-   "why": "stale quote / market closed (last price 941 min old)",
-   "score": 72
-  },
-  {
-   "sym": "GDX",
-   "why": "volume not confirmed (1.2x normal)",
-   "score": 72
-  },
-  {
-   "sym": "LMT",
-   "why": "volume not confirmed (0.8x normal)",
-   "score": 76
-  },
-  {
-   "sym": "RTX",
-   "why": "volume not confirmed (1.1x normal)",
+   "why": "stale quote / market closed (last price 246 min old)",
    "score": 70
   },
   {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 55
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 90
+  },
+  {
    "sym": "NOC",
-   "why": "price not above VWAP and 20-bar average",
-   "score": 47
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 55
   },
   {
    "sym": "XBI",
-   "why": "volume not confirmed (0.7x normal)",
-   "score": 47
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 75
   },
   {
    "sym": "LLY",
-   "why": "volume not confirmed (0.3x normal)",
-   "score": 37
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 47
   },
   {
    "sym": "PFE",
-   "why": "volume not confirmed (0.7x normal)",
-   "score": 75
+   "why": "stale quote / market closed (last price 246 min old)",
+   "score": 90
   }
  ],
  "paper": {
@@ -356,7 +331,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Thu 24 Dec 2026 07:51 AM AEDT",
+  "last_scan": "Thu 24 Dec 2026 12:06 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
