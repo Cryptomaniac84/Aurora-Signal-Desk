@@ -1,9 +1,21 @@
 {
  "mode": "LIVE",
- "generated": "Fri 25 Dec 2026 07:31 AM AEDT",
- "fx_audusd": 0.6518,
+ "generated": "Fri 25 Dec 2026 11:46 AM AEDT",
+ "fx_audusd": 0.6522,
  "signals": [],
  "events": [
+  {
+   "key": "trumpsettoimposesweepingtariffson60tradepartnersabcnewsbreak",
+   "title": "Trump set to impose sweeping tariffs on 60 trade partners - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNa1BDcjdFRHFWaGlkYlMzZi1ZY2hCaVR5dGRpalctVTI1Q2poOGxFcXZqdmZfX2lqaVZxRmo3MWZIZ2ZUU0xCMm44OFdibDRCNF9BOVNmT1VHNURxR0tabkNtaVdoNTRaTW81cVIyVUdvanhBUS1rX3pEZFdyQmNSbDVDa0VMM2tPVGhYbDkwR1VhcUJJTDJXVmhNZVVVNi1L0gGmAUFVX3lxTE5UdFo2TDl4c1R2ZWRuX1ZxbTA3UmdwQnlrbVh1OXUyd1pucVlQS2dqY2VsbnRNSGt3WWljNkZ3V2kySmZNUzJ4WVBaT2NXSGRuUFlqRmx1UXNzSlEwZkV1MGRWVWxNbHdBcnY3Vm9CMVFqSWZxdnI3TkZqbWxValByNzBMRWxBR3BraFBtbEVuUFBvNDNpUVNBdWVkN3V6enc1YjlIWXc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
   {
    "key": "donaldtrumptodecideifaustralianlambshouldhavehighertariffsab",
    "title": "Donald Trump to decide if Australian lamb should have higher tariffs - ABC News & Headlines \u2013 Australian Broadcasting Corporation",
@@ -17,12 +29,24 @@
    "pts": 30
   },
   {
-   "key": "supremecourtinvalidatesmostoftrumpstariffsabcnewsbreakingnew",
-   "title": "Supreme Court invalidates most of Trump's tariffs - ABC News - Breaking News, Latest News and Videos",
+   "key": "vanceblamesiranwarforrepublicansmidtermsdefeattrumpsayshewou",
+   "title": "Vance blames Iran war for Republicans' midterms defeat. Trump says he would 'do it again' - ABC News - Breaking News, Latest News and Videos",
    "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNTTZyamI3Uks3N20wbnpWemxhQTh5NG9UODJyVHFXUE5KTGFmMWlYSVZpUW9Eb2JnUmFjU1RJMWYzOW5pX0l3UXlPdWpaaEJqOUNmU1pQa2dNQUtvUjhwQVdweno2bU9kbTVNams1SmhqY1FrZklQU3BTTnF1S0VJd2RMNTZ1VmJVamt0SUdYem9JZ9IBlwFBVV95cUxNa0dWUktjN181VDcyUThKWGIzLTU1VnBsdlhOb3p6NmJMWHpodDh0c2M1WHA2SHZKdTRSQmhNbUxXZW13RllnbS01cktCOWhYY19MZXJtR2w2WnVfZjBYVGRDQ2pnM2NLTGwtZnZOZGlpc3FNM3ZQSWdETHNMQzg3a3hWMTdnV25FQzkyMDlOVkoyR3l6SkZF?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNWUF1ZW4zbmtvMzFJYkIyWnBjM3dZbWJ0Yk5uUURJQ3E5UEg2NUUwT3B6dy1vSXBrLTFKbE5BOWt3RldIb0dwNzVqb3hfNEtnOXBiYzc1X2FTTkk0eU5rOXZPWVRxdEROUjRfbVY5WlFVM2FuenJ1QWxJc2lRLXdFc2hQSUxjdjltUDc3X01HS3FTcGhMMnZnWDgtX0J2d21JOVFfRTBR0gGrAUFVX3lxTFB6NGhGWlhYeTlUWGFUd19PR1UxUEpDSGd6VmNFWnk4dUtHWmVEeVF2VGYtYjRhbzdwVVN6MXBwVGIyekhWc1RLVkFjQ2tJTmZMLWZQY3hvalRIYmNVbUFyT3hzR2ZvQWZJalE3eTBVV3phVTY5VEo4RldqVzRhRF9SRnV2UFVBUG9fZVFKMzlpd0RhaGlqa3NBcWlycnRJQUZkU1E3NTU0VVRFOA?oc=5",
    "themes": [
     "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "donaldtrumpsettoimposeexportcontrolsonaichipstochinafinancia",
+   "title": "Donald Trump set to impose export controls on AI chips to China - Financial Times",
+   "source": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": true,
@@ -39,6 +63,18 @@
    "trump": true,
    "trusted": true,
    "pts": 30
+  },
+  {
+   "key": "willaustralianlambfacehigherustariffsonlyaboveaquotaandtrump",
+   "title": "Will Australian lamb face higher US tariffs? Only above a quota, and Trump has the final say - Nacionale",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPb25Zc1JkRXhpQkN6Rk80Y0xhNDQ1bDZOX1d6MkkyRklPellndlpsUVlaVTR3MUJuVGtvRnZfdkJZV2xxV1dIUC1LdERKZnA0X2ktVFZldERiQmk2U0NyRld5bWZzS3l0aGJJb0xmWVYtOEswbjVUb1Yxb1hmQjZ5bXVtZUdHYlE4cXlGREpsN0ZqVkU0MzlGZXRnS1l6YVBNSFh5VkFzQVoxSDA4d2lLd09wSGNsejF6MGMyMm1hYUs?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   },
   {
    "key": "trumptradewatchdogurgesnewtariffhittoaustralianlambafr",
@@ -59,6 +95,18 @@
    "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxQMkdzSmtsS19LWmdVWjdDdDNzblFZNHBva25WbUV4Y1Vhd2lVc2Nxb2RFWkd1UVFYamEzOVJLQjdDRlZvejU0TXFGMEpoUE44Qm00QmtzT0lva3hjd3RnbldGT29HYThaVUxHdHQ3cGw5SnNkVEZPZE9UaG5BblE5c29WOS1TQ0hBR1M0MXpzSVd2YnlVSkkxRzlXZUdvdnVDa01JUG5WNVVBVlk1ZV9yVW42cXd3cEVVZjk5TUdac0FGV1J4MUQyWjN0MlBwSDVnQVB5V0tXTnVzcjR4WlRBRVRqeUVORURGdmk2LVAzWjlscTdGSEhzcEtLQjl0eFh0eTBNbHJacnZ0dk12dUNvT09iWDRqc1lqMFYyQ2VqRW5xd9IBpwJBVV95cUxOM3ZOM2s3VGtzYW4ycFVEYmJidHB6TjlJUUkwRnlWc291T09wamhZay0wTmlMOXVNdzZzeTdKNHNKQXN4UGRnVm9xQm8wM1JhaTZJRTkyWXhPWGN3TEk5UHdXTVlWOVMwU29uSURuRDI1cUtfOWFZdWl2UlVBWlNWQXI2MUhZc1V2b3cwbjExcFBzNTJydEVlVzNxVFBQS3VVMkdTMVhIbV9KSHhhQTJTN3lWTW1SWVBmZHkzbmJNQTZLcDlzQzBDTE9DeUVlNjdINFRfaE9LYkpKQVFmX0ZjektwRFV4UXR0MEtCczhnbnhiNzA1V2labmp1WXNkb3JtSlNia1d5SDdFTlBJdTVqeDV2X3VEZnE3WEVNOThJZ3FhX0puRjNr?oc=5",
    "themes": [
     "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayshellsignchipsexportbillafterannouncingextensionoftr",
+   "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
+   "source": "PBS",
+   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -101,18 +149,6 @@
    "pts": 22
   },
   {
-   "key": "trumpclaims450billiontexasplantinvestmentthreatenstariffsifn",
-   "title": "Trump Claims $450 Billion Texas Plant Investment, Threatens Tariffs If Not Completed Within 18 Months - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBlZktmS3VMZE1IRDdfTXR2Wk1hejZIbjNJVkFzc0JLdEhxUzY4UjlmSkZjdlR5VXZTYXB0OGQ1Y1dKdHRILXZKeXZBRmtJUTNFMXNxSnNHSnVRQVU0ek91aVBMMlI4VVczVFNWblBLLU5DbldKQkE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumprailsagainstfedinlatenightpostbeforesharingpicwithholly",
    "title": "Trump rails against Fed in late night post before sharing pic with Hollywood icon - The Independent",
    "source": "The Independent",
@@ -125,10 +161,10 @@
    "pts": 22
   },
   {
-   "key": "trumpcallsthefedthebiggestproblemthehill",
-   "title": "Trump calls the Fed the \u2018Biggest Problem\u2019 - The Hill",
-   "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
+   "key": "trumpcallsfedbiggestproblemblastsratehikesasjanuaryoddshit86",
+   "title": "Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86% - CEO Economy",
+   "source": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5",
    "themes": [
     "rates"
    ],
@@ -137,10 +173,10 @@
    "pts": 22
   },
   {
-   "key": "trumpcallsfedbiggestproblemblastsratehikesasjanuaryoddshit86",
-   "title": "Trump calls Fed \"biggest problem,\" blasts rate hikes as January odds hit 86% - CEO Economy",
-   "source": "CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxOUjREN19nVGZfRHVkVWo5VUYxeVhROWdMT3ExZklFNlhUWkMzcUJnZnJaNmpmOE8xWFhmbnc2UmVWY0FuaGJjUmcxVGNsc2VlUklqalpaM211RURHNExJaDNEMHR0OXBkMm9xNVVOSXdybGNRUWl5MnZ5azVCUUdkODllQ1ptdHlCT0FfV3VIdjFaTDZic05HeTlOMnJrRHVLLUE?oc=5",
+   "key": "trumpcallsthefedthebiggestproblemthehill",
+   "title": "Trump calls the Fed the \u2018Biggest Problem\u2019 - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxNVTFkeHkzbjVCVFJXNkdRaG1wbnpETXNHYkROVy1uTTV2bEViVTVXYzhMd1pqSkpQVkM1UmtVVTJjTEpsNkxEelI4VTdWMEpwT2wxaTFmdVktQlpUOHJLd2sxM2liNHNlbV9RMkJhSld5TlZ1SGhfWEYzLWl2T09HcUFkb05pZHNEXzRGRNIBkgFBVV95cUxNTTZYQV9sa3FoRFhfLTNSWlVQOUN5LW1jeno3TmRhMkR3bUdRcEhaTTc2V1ZzenA1dXBPQmMtSWRMblZHeFhJTWROcE5QUm9lV2NwOFBZeHhKcXNqV3IwNkpJVW5RUXNtSVhGajltLW1WNjllLWNpTzYzN1A1ZktuX1hPT0EyRlRWQjA2TFcwanNaZw?oc=5",
    "themes": [
     "rates"
    ],
@@ -173,6 +209,18 @@
    "pts": 22
   },
   {
+   "key": "oilpricesslidenearly3astrumprulesoutimmediatemilitaryactiona",
+   "title": "Oil Prices Slide Nearly 3% as Trump RulesOut Immediate Military Action Against Iran - Sada Elbalad English",
+   "source": "Sada Elbalad English",
+   "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPTkRnV1J5N3hQbEN0a0FvZG5xS3RYcExyclU1Tk9xNW8yYnJpUVliYmVBbndUS09XYUlwNGhhRFZQUGdLZ2lnaU1KeU9mbzB5WHZuWVRDZTI0Rm4xMW9aSmNpM0daSmxHYlRoQ1hFRU5ZYU1HdjVXR0dsZDhaWXZzTU5KelBNVVNrOFBaOGpVZF9uTXM5ZXFiRnkyZzZWOEp0?oc=5",
+   "themes": [
+    "energy"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumpcallstheusfedabiggerproblemthanchinawhyisthemanhepicked",
    "title": "Trump calls the US Fed a bigger problem than China. Why is the man he picked raising interest rates? - Open Magazine",
    "source": "Open Magazine",
@@ -195,176 +243,108 @@
    "trump": true,
    "trusted": false,
    "pts": 22
-  },
-  {
-   "key": "trumpsayswillnotvetouschipexportcontrolbillnbcnewstheaustral",
-   "title": "Trump says will not veto US chip export control bill: NBC News - The Australian",
-   "source": "The Australian",
-   "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxPOTBiNlBfMnAtS0wwU051VHN3TUp1MGlxcGkxeldzb3MxUllvM0hoWlowa19tOUQ3VGlKaDhSSTgzUjZnTXFlLWVLd3BpajV5Mk5lNnd0V2E1VFdUdkNrcHJ5NjdoWGtYcFR0WkNjYWNGeUs5UUIzbldmVVhOQmJUSU5WbllpczFGMUVLSjFwckN3UG14Mkk5bzNWc1JscTR2S0lfd0xrYUM3Y09lQW9iLXQ3ODg2U1JFVWNyT25qRnlTVGx0TGpsNzRGLVJDaG8yTzN1TVJmWXJWQnFSTDdiTDhiTXBOeU5XN2Rj?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptosignaichipexportlawaschinaweighsrareearthretaliationc",
-   "title": "Trump to sign AI-chip export law as China weighs rare-earth retaliation - CEO Economy",
-   "source": "CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNVmRtd090d2JDcFFlMXZqV252M09sR0oyZVVlNEtMVlFvZTNyZXprM3RrVWRpZnJreldPeE9iWXhEQkNZQjgydzh1U2FSdmVnRWdiSkstQ3FoYW9Wc1VjOTV1VTB6QjZhbTBPMV9PU0NoUGE2bHlfSUZnVDFodWJDc2gyRVpWZFRQOGstamd3NFl1anBWZUdUMUNiTGozdEh0TDJN?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "uscongresssendssweepingchipexportcontrolbilltotrumpwithpoten",
-   "title": "US Congress sends sweeping chip export control bill to Trump with potential exception for South Korean plants in China - VOA - Voice of America English News",
-   "source": "VOA - Voice of America English News",
-   "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxQcE1YekcyZjdmT1JCX0FWZm5pYjFGcWxiYTctLXpvUGhRU09peDJkUE1JZHJYYXRrNHhYUGt6MTYtdFg1amdRSzlWTVJZMk8yaGsyWWVZRjZNUG5oSmloY2hzQkFGQkNjN3c4cHFFMVJvV0VkY0hsNGRwcnRkX3lSVTBlWnlnRWVxd20tYWZ4S0J4bEVkR1lja3JOZnRLYmVGZG1GR2VzUEQyTkFOQkRVc1hMNUFPdzFvcUlZbUw3MGxkUmJMajlGcU1rc0ZDQXV1alFSOEVBUElBeFhhcGVUYW1BenZSVzJCSlpxM3NR0gHwAUFVX3lxTFBFV2JrUmt0cXNNU2Q5ZURDY2hnUWlLSWVtZmhueWlWa1ZqdmVGTnpnYlF3UzlwdzJ3VVo5MVloRXdyWjN0UjVDaDlpSU9RZkFKREVXNTZUZkkwSHY0eldNeU5LM3ZXQkV3NmVJLVkwSHpscFNRSml0S2JZRThQdXZTaW4xWHY0T1lHckJvb1haVWs5NHphVmh3cW1DS3B5eWp3V3BYV2dMcE5uU09QOFkxbVVjTTdjM1VLbjA1cld4OFRuQlpOQUM0WlpDR0V3VmNDc1dqOHU0S0pCbDZVNHM2T0FfQUVZRHEzLVdrVkZHZw?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptosignbillrestrictingchinasaccesstouschiptechnologywith",
-   "title": "Trump to Sign Bill Restricting China's Access to US Chip Technology, With Rare Earths Retaliation Risk Looming - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFB2T21JLUdRUlhfWGt3cnFLTUY2THJUWldMTjNKaXBUdlBtRWg5dUpjd3V0QjFWSkh3M3A2dGJPMkdqYTFEWmdCQ3Z0VEVENUxNbkp1T0VTU09NdENHS2pMczdwN1ZxWkR6Unl6eTJDSy00T3AyX3c?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 64
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 48
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 82
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 47
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 52
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 151 min old)",
-   "score": 64
+   "why": "stale quote / market closed (last price 406 min old)",
+   "score": 65
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 65
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 46
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 57
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 151 min old)",
-   "score": 48
+   "why": "stale quote / market closed (last price 406 min old)",
+   "score": 49
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 1036 min old)",
+   "why": "stale quote / market closed (last price 1291 min old)",
    "score": 62
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 76
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 67
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 65
   },
   {
    "sym": "COIN",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 57
   },
   {
    "sym": "MSTR",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 54
   },
   {
-   "sym": "XBI",
-   "why": "stale quote / market closed (last price 151 min old)",
-   "score": 38
-  },
-  {
-   "sym": "LLY",
-   "why": "stale quote / market closed (last price 151 min old)",
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 406 min old)",
    "score": 66
   },
   {
-   "sym": "PFE",
-   "why": "stale quote / market closed (last price 151 min old)",
-   "score": 54
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 406 min old)",
+   "score": 76
   },
   {
-   "sym": "BHP.AX",
-   "why": "stale quote / market closed (last price 1041 min old)",
-   "score": 55
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 1296 min old)",
+   "score": 57
   },
   {
-   "sym": "RIO.AX",
-   "why": "stale quote / market closed (last price 1036 min old)",
-   "score": 90
-  },
-  {
-   "sym": "FMG.AX",
-   "why": "stale quote / market closed (last price 1031 min old)",
-   "score": 90
-  },
-  {
-   "sym": "PLS.AX",
-   "why": "stale quote / market closed (last price 1036 min old)",
-   "score": 52
-  },
-  {
-   "sym": "GDX",
-   "why": "stale quote / market closed (last price 151 min old)",
-   "score": 90
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 1286 min old)",
+   "score": 57
   }
  ],
  "paper": {
@@ -378,7 +358,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Fri 25 Dec 2026 07:31 AM AEDT",
+  "last_scan": "Fri 25 Dec 2026 11:46 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
