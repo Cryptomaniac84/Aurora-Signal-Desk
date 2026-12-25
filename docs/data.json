@@ -1,6 +1,6 @@
 {
  "mode": "LIVE",
- "generated": "Sat 26 Dec 2026 01:59 AM AEDT",
+ "generated": "Sat 26 Dec 2026 07:28 AM AEDT",
  "fx_audusd": 0.6526,
  "signals": [],
  "events": [
@@ -11,6 +11,18 @@
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSDh5dEEyVmRCWF80OUNzQk85QUdLckpnVW1RMk13bVJuTThSTFFIWnRRWUw4UEh5RFFVWDRFOEZkaVRFa0s1b1Uwa2dPaWZTMTVJQ3VrT3JxNnJyUFhyRExuYWY5TXJ0VUhoNGFrNWZncDVyZzBBWl9ld3pWelpCU0J1QU8?oc=5",
    "themes": [
     "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpsayshewillsignchipexportcontrollegislationbloombergcom",
+   "title": "Trump Says He Will Sign Chip Export Control Legislation - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": true,
@@ -29,70 +41,22 @@
    "pts": 30
   },
   {
-   "key": "donaldtrumpsettoimposeexportcontrolsonaichipstochinafinancia",
-   "title": "Donald Trump set to impose export controls on AI chips to China - Financial Times",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxORGNOb253V05wTjdCek1DMHVQRzVwQTJ3SmVPZlpoMXA3dWRlcjJTVUxjaTR6NnIyd1FRSHhaWU1ZbE0zVF9VS2FVb1BNcTZxWkpVakpXRWEwTVVjcFBBT18tbWI3R3V5Zm9nTnF4RXFacENMemg1Qi13YXZtcjVPRUE1cTQ?oc=5",
+   "key": "trumpcouldsoondoublecanadasautotariffwhyisnoonepanickingpoli",
+   "title": "Trump could soon double Canada's auto tariff. Why is no one panicking? - Politico",
+   "source": "Politico",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
    "themes": [
-    "semiconductors"
+    "geopolitics"
    ],
    "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumptellsnbchewillsoonsignchipexportcontrolmeasurebloomberg",
-   "title": "Trump Tells NBC He Will Soon Sign Chip Export Control Measure - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQcDRqOElzaFlLNl8xUFdlUGxJZ0JLWm12Rk9QeVdlX1diREd0OVdxbjJMNXZCNHFvSUhJeXBIVHlUX1VUT2pnOXRxd1BEamwtSGM4OGo3UURDYUVwV1cwVEw1VzlrMWJxUW5IN01iYkx1Z2hhMktDWHhxNEU0dFlOQ1B0YmwzR2o2V01UZXBiVlRJd2NSbmRNSmhCdXZoRVY4dGZ0Rmx2V3E0cEljZ21jTDlBNA?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "chinathreatensreprisalsastrumpsayshellsignchipcontrolslawbbc",
-   "title": "China threatens reprisals as Trump says he'll sign chip controls law - BBC",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE44alk5MDBSbWNrU3JUYWtOeUM0M2FhWkZFQWZUMEp2THZaUVBzbGkyOC1Ra2EtMFRrYVFiQVF0S0RPUi1NZmJoQ2x0R1EzX0JpdHdJVFh6ZEdBd0U?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
+   "trusted": false,
+   "pts": 22
   },
   {
    "key": "whathastrumpstradewareverdoneforusforeignpolicy",
    "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Foreign Policy",
    "source": "Foreign Policy",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsaysheimposed100tariffonanthracitecoalimportsbyinvestin",
-   "title": "Trump says he imposed 100% tariff on anthracite coal imports By Investing.com - Investing.com Australia",
-   "source": "Investing.com Australia",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOXzdQbkdjSHNzdkJOOC11NWZwTGtvalRqaFI0Zmt4cmxXVDBFOUV6RDMtMmhTRThjRkQyODVFVS11NkVLVFFiWHFjSGdkZ25wMGo3c0JwQnBfa0p0NS1TZGRlOVkxWVpBdmhIYWQ5OXZiNnFqeEFHMnZjOXBRVUtDWGkxOUdVVm5tdFRBRkhzTU9UeUtXZ01MUTNnUV9JUXpxTzIzUFo2eGMzbHM0M2N3?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpfaceslatestdeadlineincanadatradewarpolitico",
-   "title": "Trump faces latest deadline in Canada trade war - Politico",
-   "source": "Politico",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPcGF3Q25lclB1aE1FYy1pcTZDMVJnaGQ0ckpZMFBnNUdzd0xRZ0c4UTFBVGhZanFtU2k0ei1MaEp2VnZWcTR1VURwYlNKQTR6RjZDWWlKWWU2VVM5OVo5bVdfY2RhTlRaUHpGNzRwdHZ4LWRHOE9EOHNKOW5mTk8tVlZnblRad2xjR25XUUstSENxZ2YzbnhfUEc4TTlkdw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -113,10 +77,58 @@
    "pts": 22
   },
   {
+   "key": "trumpimposes100tariffonanthracitecoalimportshittingperuandch",
+   "title": "Trump imposes 100% tariff on anthracite coal imports, hitting Peru and China hardest - CEO Economy",
+   "source": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOX3luMzhCalY3WjhSQmtGYTF2ZUt1SnVKbW1rVDMxdS1OQ2ZORnJCUERkLTJNV09nT2ozb3h0dnJnQnN6dTlQM2c3cl9taVhDbGViX3BFR256OGtQR0lFRGJQTHd3eExfczFub0hjb18tZmgyUWp0VnZ3QVZsbmFIV1lLT01WNDh3bkxEUk9SdmFKcEVMa2tOUGlIenN0XzlSRHpr?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsignsdocumentsimposing100percenttariffonanthracitecoalt",
+   "title": "Trump signs documents imposing 100 percent tariff on anthracite coal - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxOYzRLSnV6c2NRaGhpclJpRC1BdkVkS1l5N2tpMm1FMWtORzlLcHBHdlJNRnYzcE9NZ3hJdXdsUmRmaUlYM0tqSXBiTzVzSG5sYTAwdTVfMkdITm11UjRiN0htRVFXZUEwdWN1ZHZ3UDg0N1RtMmdQVTJsUEhWZkFoTkJScGtob2hEUXR6ajVVWGxGODZT0gGaAUFVX3lxTE9NLXdCOWNEWUFpN3VVdEppTEhfcXRCUlVKVC1PR1hvRWdGMWpqSm1fVTQ2OEVqeVlXMmFZVUwtT3dBTW0wVjZraEdzZEh6Q192UFB1Rk5GZnpXaW1OeEo4LVRaOWgwYkRHUkxHend2WDZtTzY0a1dSV2wtbzBvSkFtT3hSRC16LTN3Z0h6ZW5McDdTYWh6NWE4R0E?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whyhastrumpimposeda100tariffonanthracitecoalopenmagazine",
+   "title": "Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine",
+   "source": "Open Magazine",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1pFdm51WWVReEFFVVQ1VU1uYXBibVpjelJ4eGdMemt2YmxzeGxmaXl0Tk5oOUo3NG03My1JR0ptWkJUSlFBaE9SdlpUaThCdXhJaEJvTWlWV2VZdEprVkd5LWpCVmg1OTZ4cnNqd1FZcmhrS19SMmxfNUNKYnFaVzNNMkpUcG5Wcm5zcGVmaFE?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumptariffsuspresidentannounces100coalimportdutyndtvprofit",
    "title": "Trump Tariffs: US President Announces 100% Coal Import Duty - NDTV Profit",
    "source": "NDTV Profit",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNczhLNnNVS1pxT3JkX1E5Z0NyMkNpMEVtZjd5VmZqMkUzVVRNS1diUDBNRWdKZ2pOb0doVVhQOGZPYjVLaTAyS3FOWThuU3J2R25jZXNsT2ZEMENaNlFuSGFNMVMzTjcyZ3FUWHc4MEFpOHY4MjRNbmFpdDJFUUZwSE4wODBhekR1djZWdzVhVmgxd2pyUV93dHJqSEZXbTZVYjRF0gGrAUFVX3lxTE9ISFBDcUdiTEMyR1pVM3N6N0tOWE0wa1FMdUpPSFN2azJNLU9tbmxMME54amhQQ3NtdjltMXpRc1M5MVBVR08wakN2bXZTSUJyTUYtVTFGRXk4NFhjeFEybjB1aXh4UDRyVnB2cmM0U1hRZW9IZ3BtOHVjVkN5SWRGYUFsX25SdjBUcEpGOW0xTzJKQ2hFV2NaQU0wWGNSdUc4QlJsb0RocnNxbw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsignsproclamationimposing100tariffonanthracite15capforj",
+   "title": "Trump Signs Proclamation Imposing 100% Tariff on Anthracite, 15% Cap for Japan, South Korea and Others, Effective January 2027 - BigGo Finance",
+   "source": "BigGo Finance",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9hMHpLSk45TEhTNDhXOGZ3TlpLV1ZYdi16NFZpQktUUHFaanVuRjV1NS0wQmtGNTVXdWI0bFBSR0plbzZYcWI5X0ItcTBJRDB4VnFGQTBBeDhaRVc3YkRQNkxsLUw4b01pR3MzTW5kUWF6VjRpaXc?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -149,10 +161,10 @@
    "pts": 22
   },
   {
-   "key": "whyhastrumpimposeda100tariffonanthracitecoalopenmagazine",
-   "title": "Why Has Trump Imposed a 100% Tariff on Anthracite Coal? - Open Magazine",
-   "source": "Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQM1pFdm51WWVReEFFVVQ1VU1uYXBibVpjelJ4eGdMemt2YmxzeGxmaXl0Tk5oOUo3NG03My1JR0ptWkJUSlFBaE9SdlpUaThCdXhJaEJvTWlWV2VZdEprVkd5LWpCVmg1OTZ4cnNqd1FZcmhrS19SMmxfNUNKYnFaVzNNMkpUcG5Wcm5zcGVmaFE?oc=5",
+   "key": "christmascoaltrumpsigns100tariffonanthraciteimportscitingnat",
+   "title": "Christmas coal: Trump signs 100% tariff on anthracite imports, citing national security - Fox Business",
+   "source": "Fox Business",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQejhBWDhnNkc0Y3FaQ3UwTVFoMXl6TGJjRHZ0MTVJMDB5MjBESHFndER5aW43TjY0cXZ1Y29HeDQ0Q2thbllFR0szb05ZTklFUy0tLUk1YkJIZVFFejI1WmZOS3NCckZ0RnFKQUw3SExldTY4ZzNPLV96ZEtySTNzaldqaEwwbUJDU3FSMFFYRDY0a2pCN3NvYjloNFFQWWQ3Skx6WFpWbmFDS3hPZFJmZ1JPTHJTTnZESU05aXZmSUvSAcYBQVVfeXFMTUtqT1VNcFQzbk94RWNWRC1fTEJCbEJZUmI2UE9MRHlneEcxb0lmUFZ0Zi1lWldha19INmEtQnNuRk5lVFRLM0k5WU5BUzFBZ0h3ZlpyaXVkUDNnNW53OUhkeGY4NTA2RVg0YXFjQ0NjUkJ4bkpBT2hUSWw3WFFZLWo0eUpSX3F2RVB5c1pTTW05THY2bVpVYlVaV2lhb0RTTlVfZW9EZTlwNVdjU2djb1o1S0hMU0hfWE5IVWhZMnlVSHRpOGl3?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -173,36 +185,49 @@
    "pts": 22
   },
   {
-   "key": "trumpjusthitanthracitecoalimportswithamassive100tariffwhoget",
-   "title": "Trump just hit anthracite coal imports with a massive 100% tariff. Who gets exempted? - MSN",
-   "source": "MSN",
-   "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOYnR1UUFzTzNtNG9CalUzbmw0X1J3Y3Vsb1ZMclhYZjJwTmZZSXFQcFQ5bm1pR3RtZ2dLWnp2ZFkySUVnOWg4XzNpWW1WTVRra1ZSZEt6Ulk4WW5QaWQtZDBFQ200U1JQb2RES2ExZjdxbU1iTTA4M2tLRWM4cXFobXJCZUQ5NXFPb3p6N3BZdUduN3FqVHZpZ0xFcnhCOGVLR1Rva0tkS1c0NGNoSDh4X1M2b0E4QXBUQXdNZUhNSG1Yc2hxV0ZqYk1mVQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "donaldtrumpjusttoldthefedthereisnoinflationbuteconomistshave",
-   "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - The Motley Fool",
-   "source": "The Motley Fool",
-   "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQM0VpUkxyX1kteWNIeldIcWdRV3Y5VDhTWmFvSlh6aVhIMS1Ma1I2cWp0TDQxVS0wM1FJbVVtN3hUQ3F3dHRLZnhwVVk2b0l3dENrRTNzQkVKSlZBbUJIOHhVV1pJSE9URDEwd1Z2dHFrMGZkTDZyZTdiWmFsMW9wTE9LdHVDM05FRmJZdVdmWWJkZGNaYVFiTzlFQ041Ry14QWx3Y3p6eV8tV1dndUFPVDgwQ2ZQSjhDeXdPLWtDWU1WUzFGN0ZvUnJwYkVaMTdJNzR4dU9PWk5HYlRoQ1k2T3hR?oc=5",
-   "themes": [
-    "rates"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsayshellsignchipsexportbillafterannouncingextensionoftr",
-   "title": "Trump says he'll sign chips export bill after announcing extension of trade truce with China - PBS",
-   "source": "PBS",
-   "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOd01TUkMyRHAxMHF3V1dQM1lUMU9fX2RkVHNiM3FiOXpfYUszQXNHajhJdUtFSnVRdUllZzA2aU15YVVXaVExbDlnTHRxNm8xeUlBNlpWTXIzb3FFQjdzUkVNb3hENU5lekZkYVRYaVRnTV8wUUNCNXBCWXF5SnJaek1scVZFaF9KV3k2R2NxZWR5VW4wU2YyWk1LVnpJV0tYRXJwWjJaZ0hCblhlMmNYRzR2TWZiUXFCR1RVeVpTMTZ3a1dGNmNaMg?oc=5",
+   "key": "trumpsayshewillsignabillcurbingchinasaccesstoadvanceduscompu",
+   "title": "Trump says he will sign a bill curbing China\u2019s access to advanced US computing chips - Boston Herald",
+   "source": "Boston Herald",
+   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBYemRCejZnZWVmU3dvU0hramhlcFlXcVNKb1RJTnlrX1ZrcTBCbXNMQi1wMFhhdGlNWnlSWmJlWEdjX05yc2VfOGdqZ3k5c2ZzUnpITnZ2LUxyb2dULWhNWmtXeXhocENyN2xoWmdicw?oc=5",
    "themes": [
     "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "cryptowonthewhitehousebutitsbiggestpoliticalbattleismovingto",
+   "title": "Crypto won the White House but its biggest political battle is moving to Congress - CryptoSlate",
+   "source": "CryptoSlate",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFAtcUNGSkZXNkhhMkFfclp6UUFacHA2dW0taGdSYzMwZGpQbjQyR2FIdlVSeW01VjFXLTlrVHlFa0wyV1J4ajdmVlN0RjQzSVc4Q2RURkl6c3c3NXBvVmlUWmtFaDloWkFwdzJiSGxnTGxQR0hEa0ZYOTRn?oc=5",
+   "themes": [
+    "crypto"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpreversescourseplanstosignaichipexportcontrolbillafteron",
+   "title": "Trump reverses course, plans to sign AI chip export control bill after one day - \uc7ac\uacbd\uc77c\ubcf4",
+   "source": "\uc7ac\uacbd\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mSWZ1aG9DaGwwY19pbXJ4SzBaVHN1WkFFTmk0THJkUEx3UEV6NFE4SUxBUm9tUGtfTktJM1NTNmpuZlg2eE1wRmdIOV8tM3dsXzZxOV8wWUtNSEVOWnRPMUl3?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsaysoilpricesarefallingexpectsfurtherdeclinescryptobrie",
+   "title": "Trump says oil prices are falling, expects further declines - Crypto Briefing",
+   "source": "Crypto Briefing",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQWTRqMkxIOGstOGQ5ZWl4Z2J2UEZCYmNXdkNiblZseXVIbmFCYVFwb1RLTVNBYlZDX19RTnBtSzUtRlg4dGM0NW1sdEo0bm5zVTJwY2tuTzdfVVp3NEVWUlhMclVZM241bV9xUWM0WEFUb182eWdra0lDRFBJNU9XZmpuLUUzdGNKb3VCRW1lbw?oc=5",
+   "themes": [
+    "energy",
+    "crypto"
    ],
    "trump": true,
    "trusted": false,
@@ -219,86 +244,92 @@
    "trump": true,
    "trusted": false,
    "pts": 22
-  },
-  {
-   "key": "uschinaextendtradetrucebuttrumpsayshellletcontrolsoncomputer",
-   "title": "US, China extend trade truce but Trump says he'll let controls on computer chip exports become law - NewsBreak: Local News & Alerts",
-   "source": "NewsBreak: Local News & Alerts",
-   "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQRy12Qk4xTVJsbTcxV1hGQlFITVFfLS1rZEZ5ZS13Y3ZnZTlnMEYySmRiMUpfQzUzNUk5Wk0tbHdqXzBRRlJZSzRlRl9vTDZUcnlnWUhqbWI0U2lVWng3U2RoMnV5bVFLdDBGSHNtQ3g1TGNsTW51aUdPUzViMU9TTmFBelNOV1ZRc0tQMHRPNWFNNlkwTXZlZE9ZSWZCOGRsU0h0ZlQ1MWFOUl9vdlluT2lHSkQxaHJGOXVtMjhwNzVVZThZeTJDWldoTlRtX216TkJES1lQSHJ2T3AxS1VjZTV3U1NDaF9zb2J4U29Pa1pRSC1namxOYQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "chinawarnsofglobalsupplychainchaosiftrumpimplementschipexpor",
-   "title": "China warns of global supply chain chaos if Trump implements chip export control bill - South China Morning Post",
-   "source": "South China Morning Post",
-   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxNX0VkUUJIRUJVSThTOGl6XzlqOEs1bloyZTVIWGVOcnNERW5fZXdwNHZiT1hIRDhYSDZEQlg4aXFHVFMyRFBRZnJoSFMzblhRSWxaQ0RXYWZUV2hua3QzTjJWUmhweHVjUmQ5aFdRTl9yNFVfZnBabFljbHZIOWZPOVhRT1BBY2txbnFhWERGdE54eXV6UGtWckg0MUNxMTh3Si1nMkJ6WWNRc29JSVIzUF96VU92YXhTTFBQd1FCWDMxdXAybS0ydmFYU05sY1R6Vk1GX0tRRnM?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 64
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 48
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 82
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 47
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 51
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 56
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 65
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 46
   },
   {
+   "sym": "COIN",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 47
+  },
+  {
+   "sym": "MSTR",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 45
+  },
+  {
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 66
+  },
+  {
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 1588 min old)",
+   "score": 76
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 2478 min old)",
+   "score": 57
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 2468 min old)",
+   "score": 57
+  },
+  {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 57
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 1259 min old)",
+   "why": "stale quote / market closed (last price 1588 min old)",
    "score": 48
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 2144 min old)",
+   "why": "stale quote / market closed (last price 2473 min old)",
    "score": 62
   }
  ],
@@ -313,7 +344,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 26 Dec 2026 01:59 AM AEDT",
+  "last_scan": "Sat 26 Dec 2026 07:28 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
