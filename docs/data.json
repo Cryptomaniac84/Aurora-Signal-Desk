@@ -1,10 +1,327 @@
 {
  "mode": "LIVE",
- "generated": "Sun 27 Dec 2026 12:36 AM AEDT",
+ "generated": "Sun 27 Dec 2026 05:24 AM AEDT",
  "fx_audusd": 0.6526,
  "signals": [],
- "events": [],
- "rejected": [],
+ "events": [
+  {
+   "key": "squeezedbytariffsandrisingcostsfarmerswantcongresstoreinintr",
+   "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump - NPR",
+   "source": "NPR",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVVPaTRMMDNSWUZDclVBblRzdXp4WTJ2MmxRLXJHLUxvT19SUVlBVmpraFRVb3pqN0VFWlZQZEtNY0pncVkxaWRIeUtjSnRYbGpNWURsX2tkbDhnNG5ta21Tcmt1MHhCamJJbDBwODl3UlJxUzFxRkJjMXl3RkVNZUFhN201Z0k3SEg2OUtMdWRxYVVEQmkyTXl3cTktNWRfNWs1NjRHYWdydHhjX2ZxaFBRd1MxU2ZhZ2pTag?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whathastrumpstradewareverdoneforusforeignpolicy",
+   "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Foreign Policy",
+   "source": "Foreign Policy",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNTmlUcFJLSlRTcVhJUFE1M1VwVW9EZVB4RHlJYWJCVDc3ZzJzSXRidGhyWHoyS20yUEpDNUdsV1VqZ19RZzRfeFI2cVZ3ZWc0WnB1Mmg5bnZ0aVEyYjZrNjVOS1pHM1pUVWdCTUVFYXFpaEhvbU9FRUJWYWJ5UVB6aGUzcVdmZzFBREY5M01nY1A?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "swissarmykniferegearsformushroomsand3dprintingaftertrumptari",
+   "title": "Swiss Army knife regears for mushrooms and 3D printing after Trump tariff hit - SWI swissinfo.ch",
+   "source": "SWI swissinfo.ch",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNa0QzbzhxZldQUjIwRVVKOGVUcmpHaGs3QzJacjI1bWNiTkhwMjg4V0E0T2dYZGJSUVRta3J2X1UxTk1QWHNJMmZpTlUzaUtIU3A5TWRSdVRhVVhSR0swR0dsRmMtMkQweU9DWE9XRjFZcml6aU9uX1ZELUIzeVZnVW1KWC1wTWpZUlpjb3kzRFZwTFhEcEhTOHp2ZkJGai1oSlJuMVZBVF9TRlB5WlM4OVdUYXB0aU9mNUtha0FJSU5JNWtLaGZKbmhB?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpimposesnewglobaltariffsdrawingprotestsfromtradingpartne",
+   "title": "Trump imposes new global tariffs, drawing protests from trading partners - DD News",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxOR0NjTmp1aFctaUVTVTdVRVRKc05TVVFmQ1R0bFhsdUtTME45em5rRDZSNFNqeWMyclJZNC11UXV6ZjVwbG81OXM2c1phQTZJclpGVGV5dl9NWHI0c0R2UERQR0Q1VWpXdW9maHJLc3p0cVhUZS1RYmYtQTVBalA1N0lLdjhxZGlHQjZWZmlaNnlYRXN4TjRBQnJxSmtoQQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpscanadianautotariffthreatputsusmanufacturersatriskagbul",
+   "title": "Trump\u2019s Canadian Auto Tariff Threat Puts U.S. Manufacturers at Risk - Ag Bull Trading",
+   "source": "Ag Bull Trading",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "rightsgroupshailrulingagainsttrumpsiccsanctionsthenewarab",
+   "title": "Rights groups hail ruling against Trump\u2019s ICC sanctions - The New Arab",
+   "source": "The New Arab",
+   "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUZXdk4wcnRrX3pXbkVWTm55dW5Rem9zMmlRaW9mUGI0clZhZkhRWW9hcmJOUDFMQmhITUFmaXMtR1BVOEplSk9ZQ0luQUxhM1V6cFlzUmN3T0tHeXJyaFlUZU9BQVlZSGp5V3J6T2FFcFFTSEF3bURiWlhzZTM3Uk5tMlJFMzdpanhj0gGQAUFVX3lxTFBzckxqVnRsMlE5Ti1jTG9xaVlYYktPZ0lEdFNUWk04R29FUXZtekR3T3ZHXzZIQUFIamZOM1RRQ1NMUkFBZzA4V1FPNTlGSEc4UVNja0dYd0dNLUlOVXFRQURQUGEyVUdIOW5LV21mMVVBM1lvb3JOOW91WTBsOVZLVW1ycUNUZ2ZuZTJtbnU4LQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumptosignbillrestrictingchinasaccesstoaichipsgulftoday",
+   "title": "Trump to sign bill restricting China\u2019s access to AI chips - Gulf Today",
+   "source": "Gulf Today",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeTZCQ0d4MjJyMWNkLXFiOGVWcGRLbGZmUFp3ZEZFZjUwRmdzVld0Q2Z1RlhROFlIQ1ZmLXlvcWRjdFhFVHFkT0RMc3c0a3N5T1dEbXpSbW9RemhUenE1VkVicllJOWkwN3RSaGstbjlJR2JueDM0SUhvaGhZYXd3TkxicVRJVHAyajBudFA0S3ZQNkcxQXJINXBMOHFDaEllMXFr?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsettoaddnewsweepingtariffsundeterredbymidtermsdefeatrep",
+   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
+   "source": "DD News",
+   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSS1fR1dvTXJhVFN4Y044a3IwMXAzME5VeUtHYWdHNVA3eGlwT1daV0dIdk93eGZtSndTR1NETF9FTHI3WEw1azFlYTllWEcxSk9ZRTFGSzRvcnlOMEdDaERXWUhlRUQxME9NQ1RnS0JkY1FaM2RsMjRvSXFtT0p6Rldzd2tueEVUSVJPUy1ZNjFDODVHdXFIaA?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpreversescourseplanstosignaichipexportcontrolbillafteron",
+   "title": "Trump reverses course, plans to sign AI chip export control bill after one day - \uc7ac\uacbd\uc77c\ubcf4",
+   "source": "\uc7ac\uacbd\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1mSWZ1aG9DaGwwY19pbXJ4SzBaVHN1WkFFTmk0THJkUEx3UEV6NFE4SUxBUm9tUGtfTktJM1NTNmpuZlg2eE1wRmdIOV8tM3dsXzZxOV8wWUtNSEVOWnRPMUl3?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whatwillchinadoiftrumpsignsthechipexportbillbeijingthreatens",
+   "title": "What will China do if Trump signs the chip export bill? Beijing threatens 'resolute countermeasures' - Nacionale",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQNGtFdDQ2c2tNczVhM193NkpZTEZIY3kyTDRCQm9IWG1xLXAzRmJQTGpzSjA2NmhoQlJxZzNVanNoWEo4ZUNOdC1CQjBmRjZWbVpPTWYtUXFJd1hqTUxsZzRRWkUxYWVBd05OM3NNSDU1RjhaYVdaaGRVYTQweEoxbDNvM2xWbWhMMWdhLTVoOGMxUk9feUNOOWp1Tm5SeXROdlUxd3ZCbVZfX3d5ZmpPSjA5X1hubDA?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "chinavowscountermeasuresastrumppreparestosignaichipbillnatio",
+   "title": "China vows countermeasures as Trump prepares to sign AI chip bill - Nation Thailand",
+   "source": "Nation Thailand",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1qWVo3d0hYLWF0NWhSNEpoVzRRRzZCT0xveVZGUzNuUlFjYXNHRTF0VFkzSDhIbjZMQ2NGNzNJTGtwNGgtWGxSY2VFN1JNTXJUZzNXZnFBUWxfeUo0OEE4?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "chinaweighsrareearthexportbanastrumppreparestosignaichipexpo",
+   "title": "China weighs rare-earth export ban as Trump prepares to sign AI chip-export law - CEO Economy",
+   "source": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPcXhRTjZ6Qzdvak9Nbll2RGU2WGIzU2V1cUlvRU5oVlA2X1UtdklNTmRtdDlNQkszZjZseUxWMW96R2Z4MjV0alY3TExaR19ZU2s3QlZZMG1vbU54ZVVmM1FZVFg3M0w3MHlTUkNpdlNxclVhTTZKeGVuVl9wdjd0RlZDeS1wN2Q1ZEJ4OTFmekpqYXZxVUtMT1hMZ0xLUkxvMUI4?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "opinionthecostofautotariffs103billionwsj",
+   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion - WSJ",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "lettersof2026irantariffsmidtermsroadsvaccineshousingmorenews",
+   "title": "Letters of 2026: Iran, tariffs, midterms, roads, vaccines, housing, more - Newsday",
+   "source": "Newsday",
+   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnVGQTMtaTN3YjgxQnZ4VmpqUVVXVUZpVUhoNERKdjBXdnhXWnNyMkhZcXFKSlA4SEd4aldPSTI0SkVkZVhET1ViSVRtQmhBZUlGMUo0U0NmLXpoMFM4N3oxbGFKakV2MUZ5WE1uY0M2d2lsUU10Y2ZHdGhTYnBLa3JVX1pTZHBWcElNRWwxSDl0QU52b24ydThYMWRhdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "wbgroupsradmortosupplyover6000secureradiostopolisharmedforce",
+   "title": "WB Group\u2019s RADMOR to supply over 6,000 secure radios to Polish Armed Forces by 2031 - Defence Industry Europe",
+   "source": "Defence Industry Europe",
+   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNdE5QV2VCdlpyRkVXZjhBUjhZRlJveW9wa2J2aHVkVXhSdm5RZGNaUnhBdFgtSkdDakhfRTYxVGZuYmxadjFsWmNhbE93UUUtZVZKeG4wcklpWXdXMkRCUXFZc25rRHdGaGZoa2tjWHZuVjdCdFU1TFJQS2xGWTMyeERCZVEtbnpZLU5kSXhuZ0kyc3VUdkFyaktmRldQa0VZVVI1WFJRRTFZUDhTRXlj?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "greeknavytakesdeliveryofitsthirdfdihnfrigatehsformionanewera",
+   "title": "Greek Navy Takes Delivery of Its Third FDI HN Frigate, HS Formion: A New Era in the Aegean and Eastern Mediterranean - Defence Turkey",
+   "source": "Defence Turkey",
+   "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxOWWtBa01OMmphNW94M2Vhb2gtTDB6eVF2aE5JNDNSbEc4UkttUU0zcHM2NmNjNzgxMmlFSk1WZzRsMFFZTzhPSnkwdkZuQTc0X3h6YjVYU3huRF8xa1pzbDRnUkhfc3RaUVp4SjNFREpKN0FiM05xTmQxQjNuQjJDZmxuanRiUDZYdy1CY2R5ckE5cVZNN2o1QlJDNElySTZoZk42ekNiVkY2bHNoYjV4Y1FPRk5Vd0pnNF9hU3RaRkVXMDhITHk4ODVTeVpENHUxbllqYWVqV045RmE1YkE?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "weeklydefencedispatchpakistanthreatensindiaoverrekodiqbangla",
+   "title": "Weekly Defence Dispatch: Pakistan Threatens India Over Reko Diq, Bangladesh Buys J 10CE Fighters, IAF Induc... - Firstpost",
+   "source": "Firstpost",
+   "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNRTdnTDdxUDYxeFJMTU5CcXFaSm9Ya09tTkM2V2lZODJnX2JIYkxYWmpRUVZSemRRZDVHc3ExNXdpbU5SUEx0ZlY2SUEzZWxQc1gwVE45MVZSLWl0OVBSbU5TQ29nU0pNRko1cE5nX29HamZKRDF3UUpST1pPRTl4ei1ONWItRXFRMzVLamx3QnZ6UFlMdllidnVGS3I0emxUMHc1TDNJTmdyTXpDX1dTa2JkVUtXcURhWnNwYkVpTVFTNFV6QzVxZG9pN1hmQVB4TnJpa1JxelBzT2hVZUh3LWpkLUl1WEpkaFc4R2FubXhGUVlfcmpkQkc4ZlRNNWfSAYQCQVVfeXFMTXM5YWFVbjhLSjlrNU5vZ2V1OTlWMmFORjZ0ODRsS3JfLUlZMzNmTnkwaDNtbUxZSUc1NkNYWWk3dk1Vcm1ybnJzenlvZktWMGJadmtoSnY4ajZ5UGZrUnVrWFhnSmxfb25NNk1ndlk0VGFNSElieUNqZjJVRXBZazdCWmtvbUdKbWtibmRvLTNhUnBna1EtNVRCY24tQWNJS19iUEI0MlJ1U1BVNEZNcHdUSWx2cXVKQTFzaXhlLTVCaGwtc3cwaGF6a0haUG93R3JiR1BHMGhQbUY2WjQ0eWlFRDgxanZhekZuNlYyaUtrSjF3Y3JJMHVtSXpUMGM4eVRJVnY?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "swandefencewinsnorwegianorderforfourmethanolreadycargoshipsa",
+   "title": "Swan Defence wins Norwegian order for four methanol-ready cargo ships at Pipavav shipyard - Maritime Gateway",
+   "source": "Maritime Gateway",
+   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxORUNESExVQXIzQWJKNDJQSnVrZ01CMFJ4aUpadV81QkE2eExzRHVYVnJLUGFoSzRNUmExR3M0Y1VqcU4ydGtNanJZWjNvUUNPUndFSjFyUTlGc2o3LXR3cUlLMVg4cmRwb2VtSVhVTVBrNnJkRkxwT3pOenVrbGNIeXFUUHpsS3MwN0h4dnFqX0VDajgyZFd0T3FsQVpDZy13dEs3LVY0MGVmLVk5UmRiNnh2ZUV6ejBhSEFQOXpDbw?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "karmanspacedefensesays950millioninlongtermdealssettogrowasmi",
+   "title": "Karman Space & Defense says $950 million in long-term deals set to grow as missile srders firm up - Defence Industry Europe",
+   "source": "Defence Industry Europe",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSUVjVGlCRHg5M1RlSGZBMmxrQk4wQ05aSm9UN0l4YWxMSFE1SFJOZG5EZzk2LU9CQmQ3TVZySS1QZWxSLTdlVU41UFJ2WlhmMkhXZW1zX095S2NKaU5KU1pFMHlaSlNTdFIwbHF2WEo2NEJLeVdEbDRXQlRjOTVCUGpVazg0S1NrYzBTTGR0TXoyYWVJeW5GdkZDMzFERVRQVF96bl9IU3NOMlBaQ3JpZ0FZLVNMZ2pwNFFRb2x0ZmY?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "royalnavyorders186millioninunderwaterdronesfromhiiukdefencej",
+   "title": "Royal Navy orders $186 million in underwater drones from HII \u2014 UK Defence Journal - UA.NEWS",
+   "source": "UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNQ1Rya0xXdGYyTjgzNm1wLXJwNnJEUVlYdXlVQk5jWG0xTkZTWHdrdzFJd2pONHVPS3JYZlMwZ1BjWTNETDZrRUJVSTN0OXhHTnpPMjhTVk12Q05JMFoyanJsOEc0dVZLZkJDWm95VVdtZ0c4VlFOcEdHQXRfc2N1SXgzbWN5MVBLTmVMTWxzUDNieUxKRW9GV1ZhUnM5SGNDdVRiNTJwMWFQUjU1TDYySmtXdVJTOS1nRGpqLWJQdE1GNjBJZDBEMnFkMUhRSUlrNkRJ?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  }
+ ],
+ "rejected": [
+  {
+   "sym": "GLD",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 56
+  },
+  {
+   "sym": "ITA",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 38
+  },
+  {
+   "sym": "XLE",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 74
+  },
+  {
+   "sym": "FXI",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 39
+  },
+  {
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 43
+  },
+  {
+   "sym": "AMD",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 48
+  },
+  {
+   "sym": "SOXX",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 57
+  },
+  {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 57
+  },
+  {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 66
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 58
+  },
+  {
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 56
+  },
+  {
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 56
+  },
+  {
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 2904 min old)",
+   "score": 66
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 3794 min old)",
+   "score": 47
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 3784 min old)",
+   "score": 47
+  }
+ ],
  "paper": {
   "stats": {},
   "by": {
@@ -16,7 +333,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sun 27 Dec 2026 12:36 AM AEDT",
+  "last_scan": "Sun 27 Dec 2026 05:24 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
