@@ -1,14 +1,38 @@
 {
  "mode": "LIVE",
- "generated": "Sun 27 Dec 2026 12:33 PM AEDT",
+ "generated": "Sun 27 Dec 2026 06:46 PM AEDT",
  "fx_audusd": 0.6526,
  "signals": [],
  "events": [
+  {
+   "key": "trumpcanadaautotariffsdeadlinewhathappensonjanuary1andisitle",
+   "title": "Trump Canada Auto Tariffs Deadline: What Happens on January 1, and Is It Legal? - Diplomacy and Law",
+   "source": "Diplomacy and Law",
+   "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5JU3NlTUtueXBCdE1idko5a1hoZFVMVWlrU3FWUl9JU0tGa3Y2RExnVjV1ck0tZ2dRX19MaUg5NlpubFIxR0F2MTN6UjJOMVV1Rl9HUnlNOUkyc2tOS3l4aG50c2hWajZ2MVgwZm55U0RTTEthb1F6SlNrbw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
   {
    "key": "squeezedbytariffsandrisingcostsfarmerswantcongresstoreinintr",
    "title": "Squeezed by tariffs and rising costs, farmers want Congress to rein in Trump - NPR",
    "source": "NPR",
    "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOdVVPaTRMMDNSWUZDclVBblRzdXp4WTJ2MmxRLXJHLUxvT19SUVlBVmpraFRVb3pqN0VFWlZQZEtNY0pncVkxaWRIeUtjSnRYbGpNWURsX2tkbDhnNG5ta21Tcmt1MHhCamJJbDBwODl3UlJxUzFxRkJjMXl3RkVNZUFhN201Z0k3SEg2OUtMdWRxYVVEQmkyTXl3cTktNWRfNWs1NjRHYWdydHhjX2ZxaFBRd1MxU2ZhZ2pTag?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whathastrumpstradewareverdoneforusasociacinalmendrn",
+   "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Asociaci\u00f3n Almendr\u00f3n",
+   "source": "Asociaci\u00f3n Almendr\u00f3n",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXhibWVJVnJUQWJOcmZZRVRHWnowU2NNVkxRZFZ0NjhFcUllNWRQWkVjZEVkNy04UDhUT0FNVUdvOGxrN3Q0NTlHbFlNeW53VEtlcktzRy15ZDltTVlENjkzdm9MUTctLWR3VEN1LWdkTlhEZnhpSGhaZTllc1NtMXlIUQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -41,46 +65,34 @@
    "pts": 22
   },
   {
-   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
-   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance - Keystone XL Back in Spotlight - EnergyNow",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQQjdCVng3Y2hPS19lZ1hqSDNtb012Um03Y2dJVjdjTzllSGZkZERVdHJ0SVBSOFNRWWFGaTV1N0dwZlgwT0V0WmVjczRsaTlZMkJQRXllTDdGQWRkdmF4b3dqTjE3Y2dnR3FYNENZVndONWY3dlhjemd1aXVpQWlkcTBOUWVOMVpQX3pqdlRHcktxcndFVFRtYmxTSzc1LXdNa2YybVVxY1VZbDA2a0RKcnNCQUNzUnc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsettoaddnewsweepingtariffsundeterredbymidtermsdefeatrep",
-   "title": "Trump set to add new sweeping tariffs, undeterred by midterms defeat: report - DD News",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxOSS1fR1dvTXJhVFN4Y044a3IwMXAzME5VeUtHYWdHNVA3eGlwT1daV0dIdk93eGZtSndTR1NETF9FTHI3WEw1azFlYTllWEcxSk9ZRTFGSzRvcnlOMEdDaERXWUhlRUQxME9NQ1RnS0JkY1FaM2RsMjRvSXFtT0p6Rldzd2tueEVUSVJPUy1ZNjFDODVHdXFIaA?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpscanadianautotariffthreatputsusmanufacturersatriskagbul",
-   "title": "Trump\u2019s Canadian Auto Tariff Threat Puts U.S. Manufacturers at Risk - Ag Bull Trading",
-   "source": "Ag Bull Trading",
-   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPNW9nUkkzUzZFWHdrNm9SSTlWb2dzZFloV1I5R05KdlVFN3JYWWhXMENSdk9UdFpTTTNBYkYxbFl6cHFNc2pweEI2OW4taExWSjFoT1hTamVmSExlU1B0MkpBYnlqNHpTNnQ2bUowb05BREtRVW53dmNHZFdrNkp2cnNRX242RjJwOW9TeTRCNnVhRjg?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "rightsgroupshailrulingagainsttrumpsiccsanctionsthenewarab",
    "title": "Rights groups hail ruling against Trump\u2019s ICC sanctions - The New Arab",
    "source": "The New Arab",
    "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPLUZXdk4wcnRrX3pXbkVWTm55dW5Rem9zMmlRaW9mUGI0clZhZkhRWW9hcmJOUDFMQmhITUFmaXMtR1BVOEplSk9ZQ0luQUxhM1V6cFlzUmN3T0tHeXJyaFlUZU9BQVlZSGp5V3J6T2FFcFFTSEF3bURiWlhzZTM3Uk5tMlJFMzdpanhj0gGQAUFVX3lxTFBzckxqVnRsMlE5Ti1jTG9xaVlYYktPZ0lEdFNUWk04R29FUXZtekR3T3ZHXzZIQUFIamZOM1RRQ1NMUkFBZzA4V1FPNTlGSEc4UVNja0dYd0dNLUlOVXFRQURQUGEyVUdIOW5LV21mMVVBM1lvb3JOOW91WTBsOVZLVW1ycUNUZ2ZuZTJtbnU4LQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "nvidiachipstochinatimelineofwhattrumpadministrationofficials",
+   "title": "Nvidia Chips to China: Timeline of What Trump Administration Officials Knew, and When They Knew It - Just Security",
+   "source": "Just Security",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOMXhkb1RhY0dCWUV0c2VzWTlfcXE1NEtnRXMtSDRLcmsyLUtoTjZDN3Rla0c5NHNrU3BvRUU4ZmhPeVFjamxCbnlZdmlfWnhYRjNaZ1BuRDJiME8wWFZYXzlKUHM1cElpNW1Bdy1WSkdaNGx1Zk1xcnlBSzZJbDhqeXlNaw?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "ukraineceasefireendswithoutextensionaftertrumpcallsitachrist",
+   "title": "Ukraine Ceasefire Ends Without Extension After Trump Calls It a \u2018Christmas Gift\u2019 - fish4news.co.uk",
+   "source": "fish4news.co.uk",
+   "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNdExnVTJMeTM1TElWdkpvTExFVEZMM2dnY214N1ctRmtFdTBheDVoWWZ1b2xXSlRmWnVGTHU4bzJxRGhtWGRpc2tMSnA2ckhIaGFZWlBGTFVYdENkTGRrbzdURmlRQnRRR3o1QV9UaGJRRDBlQm9qek9UZDNqUGhBaXNmUWRjVEE2Nl9lWVJB?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -116,7 +128,7 @@
    "key": "fromwealthtaxestotariffsweredoomedtorepeatbadpolicythekoreat",
    "title": "From wealth taxes to tariffs, we're doomed to repeat bad policy - The Korea Times",
    "source": "The Korea Times",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRFNhVGxEdnlHZWZKMWNjTmNXcUJKRDhadktDYzNSWkdadUtYRVVDVWpSOXVHRDdtblJhSDVLOHZiLWlESmxrQnlONGZRRVJKTEJ5YUxJcXdOMWNKSDlSX2NBNGZFNWxnTWkyVUNJenh1VWtIOTc0YWxpZy1UQTdnM21HZFgtdVBGaE14aGZJT2xzSWxEUURoTUlLaFZnbGRHdWhMQU9vVGZaWGvSAbABQVVfeXFMUHJQb0w4YW1ic2lJNDhjZGp4Rm5kUnRKQ2otUjQtYlpqRkdMZGJyZzN2NW9uU29kWXpGMDg0MUx5a2NlY2tvMGxPUGJyZWFkU0JJcXlBalVOQ3lJWDg4MWhHMjNVbkt4cGQyZ2FpaU93QUhyVnZNQUcyUjU3SnRkbi1mWEpGSVZ4dXpsVTBZdVZWU1NVcHBMb25sQm1sN2JUZkRsZXRYakpPV0Y4X3RlcWM?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQclBvTDhhbWJzaUk0OGNkanhGbmRSdEpDai1SNC1iWmpGR0xkYnJnM3Y1b25Tb2RZekYwODQxTHlrY2Vja28wbE9QYnJlYWRTQklxeUFqVU5DeUlYODgxaEcyM1VuS3hwZDJnYWlpT3dBSHJWdk1BRzJSNTdKdGRuLWZYSkZJVnh1emxVMFl1VlZTU1VwcExvbmxCbWw3YlRmRGxldFhqSk9XRjhfdGVxY9IBsAFBVV95cUxQclBvTDhhbWJzaUk0OGNkanhGbmRSdEpDai1SNC1iWmpGR0xkYnJnM3Y1b25Tb2RZekYwODQxTHlrY2Vja28wbE9QYnJlYWRTQklxeUFqVU5DeUlYODgxaEcyM1VuS3hwZDJnYWlpT3dBSHJWdk1BRzJSNTdKdGRuLWZYSkZJVnh1emxVMFl1VlZTU1VwcExvbmxCbWw3YlRmRGxldFhqSk9XRjhfdGVxYw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -125,22 +137,10 @@
    "pts": 12
   },
   {
-   "key": "thecostofautotariffs103billionthewallstreetjournalnewspaperm",
-   "title": "The Cost of Auto Tariffs: $103 Billion | The Wall Street Journal - newspaper - Magzter",
-   "source": "Magzter",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQQktsZk9Tc25XMWE1OXRiVWNlNUhMZnQyNk9aODBtNDVpVnpJemtBaWtnOFYtNlluU2NZalpNMjk3aGtmUVR4YW5KOVBaRUJCZjdlUGE4WHRWNWFBMVdweG0wdHNFUjdqb0VlYnJyZmY0ZDFzV2U3dEpBVWw2ZThsWkxkaUppYk8zZnoyeDNOZFF2a1hDck9FdV9fZVNmVTJnSGtiUw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "lettersof2026irantariffsmidtermsroadsvaccineshousingmorenews",
-   "title": "Letters of 2026: Iran, tariffs, midterms, roads, vaccines, housing, more - Newsday",
-   "source": "Newsday",
-   "link": "https://news.google.com/rss/articles/CBMingFBVV95cUxPMnVGQTMtaTN3YjgxQnZ4VmpqUVVXVUZpVUhoNERKdjBXdnhXWnNyMkhZcXFKSlA4SEd4aldPSTI0SkVkZVhET1ViSVRtQmhBZUlGMUo0U0NmLXpoMFM4N3oxbGFKakV2MUZ5WE1uY0M2d2lsUU10Y2ZHdGhTYnBLa3JVX1pTZHBWcElNRWwxSDl0QU52b24ydThYMWRhdw?oc=5",
+   "key": "nzforeignpolicy2027ustariffstestthetradehedgeb2bnews",
+   "title": "NZ foreign policy 2027: US tariffs test the trade hedge - B2B News",
+   "source": "B2B News",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxPTFQyR1FnbGtoTXZtaDVMS1B6bkh3bjJidmE2SlZTZ1pYV29YaEh6eDhkbjRlOGJBOWxrVHU1MGRVejJxck9wRFBRSU93bWhiTE1uRG9TV25hb2Iyb2EtS2h4aTRfd292S0hPMEpfSVhHS0tlbVdtSDh0THo2eV92NFg0Z1Nwa3VROEE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -153,6 +153,18 @@
    "title": "\u2018There is nothing to appeal\u2019: Judge rejects Pentagon bid to force trans troops to serve in their birth sex - Advocate.com",
    "source": "Advocate.com",
    "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85cFpDc0R5UWRZSEVyVlZ0emlxN0tldFg5LVdGVkg0OUFZeVY1RTBOOFotWmhYV1V1SmVEUTJLRzUyUXhuWGdLRjJHbm1oOE83eExXWWZBeER3U0RnUm50bG1YOGJDdmY2b2Q3T0JHREpHTnEwcEM3WDRZVUk?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "pentagonofficialtovoamilitarymovementsnearcubaroutinevoavoic",
+   "title": "Pentagon official to VOA: Military movements near Cuba \u2018routine\u2019 - VOA - Voice of America English News",
+   "source": "VOA - Voice of America English News",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQRl9WcWR1blhxSllLYjJVTVY0UHVoSFhUaVQ3aDBiMXhxc1FaM3AwNm84V0VVLUhfVGdIa1htYW9QdzVBdkpJYXM0bWp6VEVnR3JwalFXYnBvUXZXblp0WUFTbUpjYUM4VDdqVEdKS09qYXJBNEZBSWJMRVJheWEwdDRLSGNUdFVXTnE2SmhjU3llVk5mTjE4T1dCYUJUMUFLV0HSAaQBQVVfeXFMTXB4VGtsRE55czI0MmRXZTNORFllcENfcmdfQTV3VWp3MmRSS0RZTVFpX0Rjb1BrcDNrSEc1R0hHeGNuUFBRQmRRYU5naHp6ZkNxX2lGQmdGMFAyWEpxV1lJM1RKRW5QakNDVFZQT1dvd2o0RnZJNXpBX2FqbGJsN2tJaDFFUU5VZ1AxeTBmOTNxUVBaaHgtNTJjdEM4TF96Y3Y1cE0?oc=5",
    "themes": [
     "defence"
    ],
@@ -185,6 +197,18 @@
    "pts": 12
   },
   {
+   "key": "canadaawards141minammunitioncontractstogeneraldynamicsthedef",
+   "title": "Canada Awards $141M in Ammunition Contracts to General Dynamics - The Defense Post",
+   "source": "The Defense Post",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHNZal91YVc0RkN6LWN2S2ZhZElFTzdOX09jN2EwdWxDcEVMa3JOZ2tTZTIzVTQydEhGcTZ0RWFzVGZTYlYxd1lXS3NMY19yRldYZEJIOW9LaWtCS1hxZEpHMHRlcUd0ejh5cEMwamRzY2FUYXNwbVFtM0wwYldPQUxRRXNxa3Q2bV9qd1hnZFBqY1ctLWo0TVppQTNKMU41alBj?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
    "key": "wbgroupsradmortosupplyover6000secureradiostopolisharmedforce",
    "title": "WB Group\u2019s RADMOR to supply over 6,000 secure radios to Polish Armed Forces by 2031 - Defence Industry Europe",
    "source": "Defence Industry Europe",
@@ -197,34 +221,10 @@
    "pts": 12
   },
   {
-   "key": "polandordersthousandsofradmortacticalradiosedrmagazineeurope",
-   "title": "Poland orders thousands of Radmor tactical radios - EDR Magazine - European Defence Review",
-   "source": "EDR Magazine - European Defence Review",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVnNCaXdsZ043SG04TnJqdnNPZWJRMzhBTGhVUTFxcUx0S2RjSHFkb1FCN0FoM2dxNUdjVWFuUWdqbzg0cllMWXNROTA2VHBlSlpnaDUtTU9XS1piVWNlbi1IZ19fY3djWlMzQzF1QmpoQjQxTWpkNnNucUtvR1A3ZTN3?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
    "key": "whatisthefd2000chinasexportairdefensesystemanditsusersenvant",
    "title": "What Is the FD-2000? China\u2019s Export Air Defense System and Its Users - Envanter Medya",
    "source": "Envanter Medya",
    "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBtZzhONFhzaWo2M1hYSjdKbUMxWG5BUEtXOGd2TG16UC02N29QR1ZDSlc0M0dDb29OdEdLWFFtUWZ2VDBxRjJiYU5LNUxZMVR1S2dqQjVPNGZMUmJneUJ1YlNQVHBGazQtRHJhNjlpczhwTGhBTnc?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "nationaldefenceawards2027millioninsolesourceammunitioncontra",
-   "title": "National Defence awards $202.7 million in sole-source ammunition contracts to General Dynamics in Quebec - www.vanguarddefence.ca",
-   "source": "www.vanguarddefence.ca",
-   "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5YR2RQdndqbHFGWmFINWFyWS1DdTlDWWczRjFvSDlhbnhFRlRpUmJ3U2RXX3BsUDFwVFhtZ1puT2NKMk5BWm40WmR3YkFBdjZTN3BnTF9QV3ZhQTdnSVFGdXlwNXZMeU5reVE?oc=5",
    "themes": [
     "defence"
    ],
@@ -248,58 +248,78 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 56
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 3334 min old)",
-   "score": 40
+   "why": "stale quote / market closed (last price 3707 min old)",
+   "score": 38
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 74
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 39
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 43
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 48
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 57
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 3334 min old)",
-   "score": 38
+   "why": "stale quote / market closed (last price 3707 min old)",
+   "score": 57
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 66
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 58
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 3334 min old)",
+   "why": "stale quote / market closed (last price 3707 min old)",
    "score": 56
+  },
+  {
+   "sym": "XOM",
+   "why": "stale quote / market closed (last price 3707 min old)",
+   "score": 56
+  },
+  {
+   "sym": "CVX",
+   "why": "stale quote / market closed (last price 3707 min old)",
+   "score": 66
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 4597 min old)",
+   "score": 47
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 4587 min old)",
+   "score": 47
   }
  ],
  "paper": {
@@ -313,7 +333,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sun 27 Dec 2026 12:33 PM AEDT",
+  "last_scan": "Sun 27 Dec 2026 06:46 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
