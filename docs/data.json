@@ -1,16 +1,28 @@
 {
  "mode": "LIVE",
- "generated": "Mon 28 Dec 2026 06:35 AM AEDT",
+ "generated": "Mon 28 Dec 2026 10:16 AM AEDT",
  "fx_audusd": 0.6526,
  "signals": [],
  "events": [
   {
-   "key": "armylaysgroundworkfordeathrowexecutionsiftrumpgivesapprovala",
-   "title": "Army lays groundwork for death row executions if Trump gives approval - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzRjb0xPbC1DMk1ERUthMlZSQjhrRG00bzFKOGs2YlFFU0xsa1ZhZElNa1pLWC00VWVtNDNDVGtOSHR6cUNERnpCVU1oUGZDYV9vUlc2SjJuRmo1elctMG14bEhESlQyV3E5cnpaa1BCRFN1NnhZYjFBdXlVdFdmRXNnbWdCRmRnOGRqdVgxZHpyY0V3b3Ric3hzcTl5bWfSAaQBQVVfeXFMUERMemxQT09LZ3BCVVRwbmZoT0ZTSVpWMzRmNk1KeUlRVVNweEtMRUtDRElxTERLeXF6Mm9yOTFVNk5aTDUxSC04YXQwWWhkRW53VzRZT3dybDZRV0FDSFBVU0xUV0VOQUFUZTBLb3VJM3RDNU1sRHhmV294ZG41VmtFcHMyVWtKOUJoUmcxTjVnR1N1WnMzNHg0bUVIbk45eXltVV8?oc=5",
+   "key": "trumpwontsignchinaaichipbillbutwillletitbecomelawreuters",
+   "title": "Trump won't sign China AI chip bill but will let it become law - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
    "themes": [
-    "pharma"
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpsayshewillnotsignbillthatputstightlimitsonaichipexports",
+   "title": "Trump says he will not sign bill that puts tight limits on AI chip exports - BBC",
+   "source": "BBC",
+   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBWUzdCd2ZGSlhhOUhpOFB2ZGNTWnlEWmwtalZUcEdVU0xlb0xoT2NFcVR1Uy1wUEZuUHBVX1lldDFvdUFtbl9LX01SRUtHWnItVXhmNEV3Qnhjd2s?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": true,
@@ -53,10 +65,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsworldwithwarstariffsandpublicspatshereshowtheuspreside",
-   "title": "Trump's World: With Wars, Tariffs And Public Spats, Here's How The US President Reshaped Global Politics In - News18",
-   "source": "News18",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQdHVJZGdyQlBvT3V4NDItUUhDNDN1QkQyd3p6OW93TzJuendVZGdHcURpSEVDSzBESGtST3RYNWNEbFpHYUJ2OEFaS2hvWHpRSlN6WHRKX05iMVlycGplQ2Y1VnpDOGEtVkFwa3U4TVcwaTkxbHBIaFlRU3h2ZDE4em5DNmJOX1ZQMW9oZjdJSkZZY05ySjBMa3ZaQjVLc19LLUdTODBaVUkyYkhSXzBJWnppVUtpcTdH0gG-AUFVX3lxTFBkTWVPeXQzNUNOaDZvN2lPV0Zscjg5YUhBdk9LVkI5MS1ZakdfZDI2bkZGVUh3Y3FvZVNNZ3RPamt3dDUwcGFsaWd5MllYZjRRUXd6cHplQXpqc1dBdk8zVUQ1dkpjbThQcGZDZS1hbmhyRGZLX3Q0aXN3amlNUGs4U2dhNndYdUN2WUYySVozWmtxRHFra3gxWUNpMzJFangwMEZUamN1X2ktMzRsOVNNMjc1WHdMWTJDYUgxX3c?oc=5",
+   "key": "whathastrumpstradewareverdoneforusasociacinalmendrn",
+   "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Asociaci\u00f3n Almendr\u00f3n",
+   "source": "Asociaci\u00f3n Almendr\u00f3n",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXhibWVJVnJUQWJOcmZZRVRHWnowU2NNVkxRZFZ0NjhFcUllNWRQWkVjZEVkNy04UDhUT0FNVUdvOGxrN3Q0NTlHbFlNeW53VEtlcktzRy15ZDltTVlENjkzdm9MUTctLWR3VEN1LWdkTlhEZnhpSGhaZTllc1NtMXlIUQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,12 +77,72 @@
    "pts": 22
   },
   {
-   "key": "whathastrumpstradewareverdoneforusasociacinalmendrn",
-   "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Asociaci\u00f3n Almendr\u00f3n",
-   "source": "Asociaci\u00f3n Almendr\u00f3n",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXhibWVJVnJUQWJOcmZZRVRHWnowU2NNVkxRZFZ0NjhFcUllNWRQWkVjZEVkNy04UDhUT0FNVUdvOGxrN3Q0NTlHbFlNeW53VEtlcktzRy15ZDltTVlENjkzdm9MUTctLWR3VEN1LWdkTlhEZnhpSGhaZTllc1NtMXlIUQ?oc=5",
+   "key": "trumpnowsayshewillnotsignbillrestrictingchipexportspolitico",
+   "title": "Trump now says he will not sign bill restricting chip exports - Politico",
+   "source": "Politico",
+   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3dDR3d5R2IxWEVwMG55RTc5MTZMVzVaTUx2SERiQzVpS2Q5cjZnR0E2c2gtTjVqOHpzRm1mYlNaX1U4YzdFSkoyWXpkZ3ZpVnk5RGpXRWpfSlNDbldJWVRnRnV1dmFYLTQtMGVEYjNybGZOUGRJLTI1azhoTjcycm4wVWdzQll4SmVQVE1TMFp0cXFxdGRkNEJyTzN3X0FybWpONFRCbWtaSG9qNG5EaA?oc=5",
    "themes": [
-    "geopolitics"
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayshewillnotsignbilltighteningaichipexportrestrictions",
+   "title": "Trump says he will not sign bill tightening AI chip export restrictions - France 24",
+   "source": "France 24",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1NW9PSURqcXdsMFd1c3ViMDhUSjRfRW1nNUw2cXBYUEh2akphamIxZXhhNHk0dUZJWGoyTEROU1lQTlhseDdjRWZaY0I4cUdxeG9Bbng3LXFhTXI0eWRiV1laZVpNcXJ5SkFJQllQWHFKM0E4aWVSbGdfS2JadWVHNGYwWQ?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayshewontsignthechipexportbillbutwontvetoiteithernotus",
+   "title": "Trump Says He Won\u2019t Sign the Chip Export Bill, But Won\u2019t Veto It Either - NOTUS",
+   "source": "NOTUS",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DenY5bE03TVY1SWl1Y1ppQW94RFBlMzU5VnhzRE1pemdoZlVxTkJJaU56XzkzWmhSNzdnR1BnTWVUSF92T3JQbmJpQXM3QnlWeTQxR2RhQTZ5S0hibnNjb1BqTFVSVU5oTWtLX3pMSms2VXJkOVZtcG9wR01pQQ?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpwontsignsemiconductorexportcontrolbilltochina",
+   "title": "Trump Won't Sign Semiconductor Export Control Bill to China - \uc870\uc120\uc77c\ubcf4",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPM2dqcGEyeHEySFpiZTZ5LUxzOXFPbm1QUjJVYmE4NzJTb0NUQkc3bUprb0s5b05xRVVuYU5sTk1NYXM1eGNXT1lkcUVUdWNuajdtbGVPQ3RSSWx3Wlg0aEJHQ3g3S1hqNkJrelNXWEk5QUhzaTBZVW1ZUXBjV2pxUTg0ck4?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayshewontvetochinachipbandespitewarningofdangerousharm",
+   "title": "Trump says he won\u2019t veto China chip ban \u2014 despite warning of \u2018dangerous harms,\u2019 including to Taiwan - New York Post",
+   "source": "New York Post",
+   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1JXWDVXcURHTVNSWXhGcllwQ2tjZnlaR2JuT2RVYkR5RGVoR3dQZ1RIbm15OVpIcXN3RTg3OUlLZXFzWEp3amtYTlkxYUQ4Zlh5a1Q4RmNSMWhNbktRbE1fbXNBQnpCRFJ5V2JEaFhLcVRfVENNMVhfRmktak1xeVk0OFowa3Z5VkNHajltcWxDSFZZN0xXMVBYZDAwUFBKSUxMTlUzaVVnX3VEWXh5eEV6ZVo?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumptoletchipexportrestrictionsbecomelawwithouthissignature",
+   "title": "Trump to let chip export restrictions become law without his signature - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNS0t3RmZ3V1poNTE4Wk9SU3c4eFV2LW1EeTlVMmpxczBwSng5YzVJNzNpVTQzckJxYU81WC1QX0ljYjF1N1JCVmFOWjJjSTh1b2pldGxRakZQT2FTZExEUVlKUmdUVG9xaWJscDFpTUVEZENJR3VucDJwbzREOVFQWjBTS3F4TVV3bHY1LW1jQlJjT2gtVzMwSlYzSmxzR3RFNC02TGZLckNlbHFseG1Qa3Jhejl4QW9jeXVr?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -87,30 +159,6 @@
    "trump": true,
    "trusted": false,
    "pts": 22
-  },
-  {
-   "key": "opinionthecostofautotariffs103billionwsj",
-   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion - WSJ",
-   "source": "WSJ",
-   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "usjudgedeniesplaystation5customersrefundsforillegaltariffsma",
-   "title": "U.S. judge denies PlayStation 5 customers refunds for illegal tariffs - Mashable",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkdnZ1otUHFLekhPZTRLZnBub0xzcU1lWnRLaVVsMDBsUG5NMmh4QWtzc0dVWXdTUm5reldQSVN3RUZ3LWZGbUd6MFF1b2VaUjNzMDEtSWp4TFlUalBGYjdiR2EyNUhwOV9UVHpOamFPODIyc1JwSm5WVTFRRlRqTkhBeDU5TjFmcjlwaXpRdEU?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   },
   {
    "key": "costcoloweringpricesafternearly500mtariffrefundgulfcoastnews",
@@ -174,10 +222,10 @@
    "pts": 12
   },
   {
-   "key": "rheinmetallwinsnewdealforskyranger35airdefencesystemasiapaci",
-   "title": "Rheinmetall wins new deal for Skyranger 35 air defence system - Asia Pacific Defence Reporter",
-   "source": "Asia Pacific Defence Reporter",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQWVZ3MGVuOERTdUQtWnlUd0E0VVVjMktwV3VPWWVRRUlIT25QSjBEUW5Takl3bFpGbUpVd1FJZ3p6YVRSbWtjcWdNekplSU0wbEw5VkdOVW0wZDdqdFpBRGxRdHJGTTNWdUVRMXpOTmU5emlRWG1ZOUhXS29hRkJoZ21UUkpxLXJvc3I0VkJ0OFA3YmNTUGJBaDRvRDVvcFVVT3g4R3R5VmNmdw?oc=5",
+   "key": "lockheedmartinsaysaegissystemupgradeswillkeepaustraliasdestr",
+   "title": "Lockheed Martin says Aegis system upgrades will keep Australia's destroyers in step with U.S. Navy - Defence Industry Europe",
+   "source": "Defence Industry Europe",
+   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPRl9fNlJKU084V1c3NjFlZHBJRlU1VzducDd2ZTV4NG1NLTRlZ1hTNEdYTmJseVFUX1JtZ2VQV191MkFwWGU0OHlzNFpZUjBwcU5iTGs4MkF3ZE1UaXRLU2tPSDJ6bjNWT1UtNEphbWJkWDZNUS1QZmtxUjZkdnU5MXFORjR6V0sxREswT2xndWZlbFdCeVJfdVVHb1lXbkdpTVQ3SjRCY29wWTBybnFNZ0xMS2ZoNklPa2t5aVAtdFExMm8?oc=5",
    "themes": [
     "defence"
    ],
@@ -196,160 +244,97 @@
    "trump": false,
    "trusted": false,
    "pts": 12
-  },
-  {
-   "key": "aronditeraises30millioninseriesaroundukdefencejournaluanews",
-   "title": "Arondite raises $30 million in Series A round \u2014 UK Defence Journal - UA.NEWS",
-   "source": "UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ09yTTFPYkZKYmllNTVvOTRTTHZJQ1FGblVMS1Z4eDMyMTFNXzZibHppS3RTQzdyRGtTZTJodmR5cHpLaGVjWlg2Ui1WR3hiWVR6YjBTZURyMmVFeUlLMWhITllwZXBuZ0IzbXhsVHN6aVJwNkJObGVPQ1RFNDdfTzFEWDRkVURCVk1UX3hYMXhQUnJueHFNMUhsQjJkdUZMTkZZZ2V1Tzhydw?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "russiapreparesvastnewconscriptioncampaignasukrainewardrainsp",
-   "title": "Russia prepares vast new conscription campaign as Ukraine war drains Putin\u2019s military resources - London Business News",
-   "source": "London Business News",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNY0IteWtzVGhuNU5PTktpVHk0NTBucS1YOWFTUW5YQjFBQ1B5c0ktYms0cWw4NXZFcXRsOVZGdjlCYjFpRmdMTGl5RlQtLXZTNDRoVEpNVFpqdUgtUkczaG5YYklNbGR0RUg2VWlNV3FxT0VrN2VGLTJLNW4xU05rc2Q0RzNjb0s5aklDR1M5QnlQekI2SVl1ajFqeTdqbmNMTGRRVkt5X3g3enN1UnBhRGM0SVg4alRaZDBzWk1KWHhEMy0zOEE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "rfcoretosupply3daesaradarforsouthkoreanborderdefencearmytech",
-   "title": "RFCORE to supply 3D AESA radar for South Korean border defence - Army Technology",
-   "source": "Army Technology",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbjFhQ0NZSUU4cndvTUtuaXFuTUdIaTdPZ1Nod2l1R3lkRC0zdkh2OExrMGF3Z3R0WXNOU3V6YjlVeF9ZOEo5c2JoaFlMRl9rQ2FrZ3A2WS1VMjdYVl9UWE9HUm1kUVNyTlpETllKN2pObHpHM1FMY1hR?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "nodateforskynet6widebandsatellitecontractdecisionukdefencejo",
-   "title": "No date for Skynet 6 wideband satellite contract decision - UK Defence Journal",
-   "source": "UK Defence Journal",
-   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxORDdDOWVuRlcxdFJVYU9nSmxwd2ozcG91SVc0UFlPWnk2Q3hZRWR3VUg1bnp2dGQyV2IyUjZzcG1HSnVqYm00WE95MktpSnVNMVVvQXlGSDVIMTk2SHlXZi1Wak13N04xYWNSWjV6bXB4YUhyRDNFaldiaVFqRHVrNU5QU1pUNlQ5dS1WYW5fMUoxeHh6NzRj?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   }
  ],
  "rejected": [
   {
-   "sym": "XBI",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 49
+   "sym": "NVDA",
+   "why": "stale quote / market closed (last price 4636 min old)",
+   "score": 51
   },
   {
-   "sym": "LLY",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 76
+   "sym": "AMD",
+   "why": "stale quote / market closed (last price 4636 min old)",
+   "score": 56
   },
   {
-   "sym": "PFE",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 64
+   "sym": "SOXX",
+   "why": "stale quote / market closed (last price 4636 min old)",
+   "score": 65
+  },
+  {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 4636 min old)",
+   "score": 65
   },
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 56
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 40
+   "why": "stale quote / market closed (last price 4636 min old)",
+   "score": 38
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 74
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 39
   },
   {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 43
-  },
-  {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 48
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 57
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 4416 min old)",
-   "score": 38
-  },
-  {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 47
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 38
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 5301 min old)",
+   "why": "stale quote / market closed (last price 5521 min old)",
    "score": 52
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 66
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 58
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 56
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 56
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 4416 min old)",
+   "why": "stale quote / market closed (last price 4636 min old)",
    "score": 66
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 5306 min old)",
+   "why": "stale quote / market closed (last price 5526 min old)",
    "score": 47
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 5296 min old)",
+   "why": "stale quote / market closed (last price 5516 min old)",
    "score": 47
   }
  ],
@@ -364,7 +349,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Mon 28 Dec 2026 06:35 AM AEDT",
+  "last_scan": "Mon 28 Dec 2026 10:16 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
