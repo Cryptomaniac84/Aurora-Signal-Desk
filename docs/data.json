@@ -1,9 +1,21 @@
 {
  "mode": "LIVE",
- "generated": "Mon 28 Dec 2026 02:00 AM AEDT",
+ "generated": "Mon 28 Dec 2026 06:35 AM AEDT",
  "fx_audusd": 0.6526,
  "signals": [],
  "events": [
+  {
+   "key": "armylaysgroundworkfordeathrowexecutionsiftrumpgivesapprovala",
+   "title": "Army lays groundwork for death row executions if Trump gives approval - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPSzRjb0xPbC1DMk1ERUthMlZSQjhrRG00bzFKOGs2YlFFU0xsa1ZhZElNa1pLWC00VWVtNDNDVGtOSHR6cUNERnpCVU1oUGZDYV9vUlc2SjJuRmo1elctMG14bEhESlQyV3E5cnpaa1BCRFN1NnhZYjFBdXlVdFdmRXNnbWdCRmRnOGRqdVgxZHpyY0V3b3Ric3hzcTl5bWfSAaQBQVVfeXFMUERMemxQT09LZ3BCVVRwbmZoT0ZTSVpWMzRmNk1KeUlRVVNweEtMRUtDRElxTERLeXF6Mm9yOTFVNk5aTDUxSC04YXQwWWhkRW53VzRZT3dybDZRV0FDSFBVU0xUV0VOQUFUZTBLb3VJM3RDNU1sRHhmV294ZG41VmtFcHMyVWtKOUJoUmcxTjVnR1N1WnMzNHg0bUVIbk45eXltVV8?oc=5",
+   "themes": [
+    "pharma"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
   {
    "key": "trumpfacesjan1deadlinetoslap50tariffsoncanadianautospartsand",
    "title": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel - CEO Economy",
@@ -41,18 +53,6 @@
    "pts": 22
   },
   {
-   "key": "whathastrumpstradewareverdoneforusasociacinalmendrn",
-   "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Asociaci\u00f3n Almendr\u00f3n",
-   "source": "Asociaci\u00f3n Almendr\u00f3n",
-   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXhibWVJVnJUQWJOcmZZRVRHWnowU2NNVkxRZFZ0NjhFcUllNWRQWkVjZEVkNy04UDhUT0FNVUdvOGxrN3Q0NTlHbFlNeW53VEtlcktzRy15ZDltTVlENjkzdm9MUTctLWR3VEN1LWdkTlhEZnhpSGhaZTllc1NtMXlIUQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumpsworldwithwarstariffsandpublicspatshereshowtheuspreside",
    "title": "Trump's World: With Wars, Tariffs And Public Spats, Here's How The US President Reshaped Global Politics In - News18",
    "source": "News18",
@@ -65,22 +65,10 @@
    "pts": 22
   },
   {
-   "key": "federaljudgedeemstrumpsiccsanctionsviolatefreespeechdigitalw",
-   "title": "Federal judge deems Trump\u2019s ICC sanctions violate free speech - Digital Watch Observatory",
-   "source": "Digital Watch Observatory",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE11SmJmS2tpNkl2VEtiSVZMNzJQa0xfSHpMTjRkbV9yYzBpLUp5N1hENVRJS2F2UWdqMFhnS1E2eVp5RzAzRVgyaEVLYTFqWEpsUjBVZEZhYnhSUjBSX0tZUGFieUtybnJuTTE4UzJUNXlCNlAyMTNTT1RB?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "manydontknowwhatmydecisionistrumponsanctionswaivertorussiadd",
-   "title": "\u2018Many don\u2019t know what my decision is\u2019: Trump on sanctions waiver to Russia - DD News",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxPOF9IeHpBd3AxTWswU0pHR3JzQl9HVURoMmdSZTZpdldiRTJ5Y29QVF9Ga3hXbDctLWxVcXNkTV90OXhVRWF4cU82cE1BMEpveGV0U2ZEOUdIaWNiQWc5LS1fRWxnLVhkQ29meEF1XzdURGRGOExrUkZPNVNiT3Rvdld4VlByX3I5ZjZfcDAzOTVzcWlYZG12VlRVWks?oc=5",
+   "key": "whathastrumpstradewareverdoneforusasociacinalmendrn",
+   "title": "What Has Trump\u2019s Trade War Ever Done For Us? - Asociaci\u00f3n Almendr\u00f3n",
+   "source": "Asociaci\u00f3n Almendr\u00f3n",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxORXhibWVJVnJUQWJOcmZZRVRHWnowU2NNVkxRZFZ0NjhFcUllNWRQWkVjZEVkNy04UDhUT0FNVUdvOGxrN3Q0NTlHbFlNeW53VEtlcktzRy15ZDltTVlENjkzdm9MUTctLWR3VEN1LWdkTlhEZnhpSGhaZTllc1NtMXlIUQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -101,40 +89,53 @@
    "pts": 22
   },
   {
-   "key": "uscongresspassessweepingchipexportcontrolstargetingchinapend",
-   "title": "US Congress passes sweeping chip export controls targeting China, pending Trump\u2019s signature - The Star",
-   "source": "The Star",
-   "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxORk5aM1RGOGwzSWxacE9iYm1UdFdfbXFyYTFhRDhVZ1Q4ZTAyUkt0eFFwWkNrWWs5c0dMX2EzMTh4eGViQ0JrWVNHb09uUnZhMFRrN0R3V0wwbzhidVlMS2xDLXd3RHdmWEhMdDk3VFdjbHVMaTNIMFdzMnpZc3BoNzJtOFR2N3loaFFaam9DMkdISVluYkt2QzZNa3JyV0lCSlRMOXdJSHlRdU5hcXBvOWl6R1g1eUxtT2d3QjVoWFZJM01NWFpnZ0FIcXIxV0NPVmN6V2VGSUJDVWIyVFdkVWx3a2pFZXM?oc=5",
+   "key": "opinionthecostofautotariffs103billionwsj",
+   "title": "Opinion | The Cost of Auto Tariffs: $103 Billion - WSJ",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPQ1ZXQ1NnbUd3NHBOOWJ2cl9DeGprbDMtdTQwYXF4OG9QTjZhc3BkS1BVbjVON2R3UTVpSkZqNnVnemJXV29XYlMyU3B3cHhmZjJCY2xKWURxU3Vsalk2eTlycEd2cUhwM1AtSVhObDd1QnZ6RTZXWkxTYXJnUXgwOExpSFhrdw?oc=5",
    "themes": [
-    "semiconductors"
+    "geopolitics"
    ],
-   "trump": true,
+   "trump": false,
    "trusted": false,
-   "pts": 22
+   "pts": 12
   },
   {
-   "key": "trumpsayshewillsignchipexportcontrolsbillendingvetouncertain",
-   "title": "Trump Says He Will Sign Chip Export Controls Bill, Ending Veto Uncertainty - immigration-analytics.com",
-   "source": "immigration-analytics.com",
-   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOeEtBcE9rc0Jhd0dlMmdPWWpDVVEwUGJzVkc3WmZZcE82OGFYNjRvU3REUTFydC1aS09EVHF0VXZWYmtRQ25LNzJrYllCcmpkbkVISEhhNmxBNjJoWEhrSWI0VVY3UVNBaTRjSEUyUkh6TWhOZ1V4MlF2QnFNY3V6VElBakRWMHNVaEhMUG5YeG9oQQ?oc=5",
+   "key": "usjudgedeniesplaystation5customersrefundsforillegaltariffsma",
+   "title": "U.S. judge denies PlayStation 5 customers refunds for illegal tariffs - Mashable",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxNNkdnZ1otUHFLekhPZTRLZnBub0xzcU1lWnRLaVVsMDBsUG5NMmh4QWtzc0dVWXdTUm5reldQSVN3RUZ3LWZGbUd6MFF1b2VaUjNzMDEtSWp4TFlUalBGYjdiR2EyNUhwOV9UVHpOamFPODIyc1JwSm5WVTFRRlRqTkhBeDU5TjFmcjlwaXpRdEU?oc=5",
    "themes": [
-    "semiconductors"
+    "geopolitics"
    ],
-   "trump": true,
+   "trump": false,
    "trusted": false,
-   "pts": 22
+   "pts": 12
   },
   {
-   "key": "trumpagreestosignstrictbillagainstaichipsmugglingtochinadesp",
-   "title": "Trump agrees to sign strict bill against AI chip smuggling to China despite Beijing\u2019s threats - UkrMedia News",
-   "source": "UkrMedia News",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNemVnQkRaS1pXUFZJSDF6ZVM0V2NpLTU1WjQxMGZXU0syMjEtUm5Dd2JHa2k3N0YzWHNpVFUtZU9uMi1BTnFLbzFOYlUzWjB6V1RVcUZqSHhONmV4ZDYxZ194M3duTkp2S19yZk9UcjFXdjZ3M3hpYVRYLXJMRllkTnBB?oc=5",
+   "key": "costcoloweringpricesafternearly500mtariffrefundgulfcoastnews",
+   "title": "Costco lowering prices after nearly $500M tariff refund - Gulf Coast News and Weather",
+   "source": "Gulf Coast News and Weather",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQeTZLcTRvMkZvNmlIdWk2X29aUGNsUEtsVWVCZE1xUm8yUFRJcm9reERHdUFhMEs1bUhGUVBkZy1HSTVFalZ3ZHdfaGhkM01jZzAzOVhOVDNsSmZtQnV2RWN1NVVSakNRdDFHU3V1VlFtNlAtb3BfLTVkWFVTdTRqVkhqUEo2bXkxdG1OcWF4dUxCQ1BCSGJoeVZiaw?oc=5",
    "themes": [
-    "semiconductors"
+    "geopolitics"
    ],
-   "trump": true,
+   "trump": false,
    "trusted": false,
-   "pts": 22
+   "pts": 12
+  },
+  {
+   "key": "thefedjustrevealedhowmanycompaniesarepassingtheir130billiont",
+   "title": "The Fed just revealed how many companies are passing their $130 billion tariff refunds back to you: just 16% - Fortune",
+   "source": "Fortune",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNOTNmYkMzdGoxY0U2Q2l0WVBnMXNiNVlzbmV4U3ozZFBsQmY0V2dlOW4zUi1rZXlFWUFzM09BeTFtZVpBZEpNUzFxZ2hfREs1TmNiTmV5bWFWazRRRnkzWUMyS1c0cmkxNWQta0NKUlVaUHpWWXhNLVpLVUswRTZyY3cxZVZNN0o3Z05tdnVCSDRoY2s?oc=5",
+   "themes": [
+    "rates",
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
   },
   {
    "key": "fromwealthtaxestotariffsweredoomedtorepeatbadpolicythekoreat",
@@ -149,22 +150,22 @@
    "pts": 12
   },
   {
-   "key": "meetthefossilmuseumdirectorwhosuedthegovernmentover4266tarif",
-   "title": "Meet the fossil museum director who sued the government over $4,266 tariff bill for robot dinosaurs - Fortune",
-   "source": "Fortune",
-   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOTnRZV0FYbW13VEgxUGFfRTNVNGdURGFDRzRGYXRYTGM5eldJN280ZVJNYUJBdDMxelRiMGNVSUZrT1BsWDFpa2FXVW04enRMRjlnemp2cGFJWmdEWDhzaEE3UldId2FWX3dFdjEyYjhRWGRROENqSVc5OTJ6Q0dYbDZMOVBuTWl2UUt2S0drMlF5WElOQWdSd1BTM2R2T1ZkWDhBVEViZ05YeTg4dU5HLURuaXdoOWtsT3VEWWR6SXA?oc=5",
+   "key": "elbitsystemswins5billiongermanmissilecontractenvantermedya",
+   "title": "Elbit Systems wins $5 billion German missile contract - Envanter Medya",
+   "source": "Envanter Medya",
+   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPNnFpVFpGbER6dk1JTmVuU0lUdi1zX3pIM3ZMUXdkSHlac2VDTnNPSkhOSGNsdHpGVUtBSEJwOExzY3cwNmxibkJqZTllWVRjV0ZzbS1XODl4WTU3QjFSSFJMdmg2T1BnOFR5N1dDR2dqQjVFTk1kdmJtUm04WTEtamdYMzJ5WVBf?oc=5",
    "themes": [
-    "geopolitics"
+    "defence"
    ],
    "trump": false,
    "trusted": false,
    "pts": 12
   },
   {
-   "key": "thereisnothingtoappealjudgerejectspentagonbidtoforcetranstro",
-   "title": "\u2018There is nothing to appeal\u2019: Judge rejects Pentagon bid to force trans troops to serve in their birth sex - Advocate.com",
-   "source": "Advocate.com",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE85cFpDc0R5UWRZSEVyVlZ0emlxN0tldFg5LVdGVkg0OUFZeVY1RTBOOFotWmhYV1V1SmVEUTJLRzUyUXhuWGdLRjJHbm1oOE83eExXWWZBeER3U0RnUm50bG1YOGJDdmY2b2Q3T0JHREpHTnEwcEM3WDRZVUk?oc=5",
+   "key": "roostersscoutingreportwalkerfalloutmassexoduscloudtitledefen",
+   "title": "Roosters scouting report: Walker fallout, mass exodus cloud title defence - The Australian",
+   "source": "The Australian",
+   "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPOGt5b1JMM0o2V2tXa1JEY0JFZl9sVmw0N3JRNnBCTUdGX0RPZ296NmVRQnpXTzl1ZG56cVJnWkZjUi1DZjlCaW5pLUF5OXZfallDLTFNRzZKbWpVa3hRSWVXQmx2WFd5eVJsODVxWDJZRWFkWWJLUDE0eDVEYUljVWc1WDJlVWxOMU1LQlhIbDFTbnJINUFVdXJXam04Wlo5dWhPQ1AxU0JNdkpxcU5FMUo5UWxzYWxGSXFieE43NTdhMEJfUDY4WVpVRjhwb0MwV05SRFA3bmN5MF91ZWRmMExVRnVPVWx2ckZmcjBMeFdpY1I5LXNzSG05cUQ2Wm5pTW9CcTRfdUIyd0x4TlhRLTBtWQ?oc=5",
    "themes": [
     "defence"
    ],
@@ -185,34 +186,22 @@
    "pts": 12
   },
   {
-   "key": "aronditeraises30millioninseriesaroundukdefencejournaluanews",
-   "title": "Arondite raises $30 million in Series A round \u2014 UK Defence Journal - UA.NEWS",
-   "source": "UA.NEWS",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ09yTTFPYkZKYmllNTVvOTRTTHZJQ1FGblVMS1Z4eDMyMTFNXzZibHppS3RTQzdyRGtTZTJodmR5cHpLaGVjWlg2Ui1WR3hiWVR6YjBTZURyMmVFeUlLMWhITllwZXBuZ0IzbXhsVHN6aVJwNkJObGVPQ1RFNDdfTzFEWDRkVURCVk1UX3hYMXhQUnJueHFNMUhsQjJkdUZMTkZZZ2V1Tzhydw?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "rfcoretosupply3daesaradarforsouthkoreanborderdefencearmytech",
-   "title": "RFCORE to supply 3D AESA radar for South Korean border defence - Army Technology",
-   "source": "Army Technology",
-   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbjFhQ0NZSUU4cndvTUtuaXFuTUdIaTdPZ1Nod2l1R3lkRC0zdkh2OExrMGF3Z3R0WXNOU3V6YjlVeF9ZOEo5c2JoaFlMRl9rQ2FrZ3A2WS1VMjdYVl9UWE9HUm1kUVNyTlpETllKN2pObHpHM1FMY1hR?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
    "key": "canadaawards141minammunitioncontractstogeneraldynamicsthedef",
    "title": "Canada Awards $141M in Ammunition Contracts to General Dynamics - The Defense Post",
    "source": "The Defense Post",
    "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxORHNZal91YVc0RkN6LWN2S2ZhZElFTzdOX09jN2EwdWxDcEVMa3JOZ2tTZTIzVTQydEhGcTZ0RWFzVGZTYlYxd1lXS3NMY19yRldYZEJIOW9LaWtCS1hxZEpHMHRlcUd0ejh5cEMwamRzY2FUYXNwbVFtM0wwYldPQUxRRXNxa3Q2bV9qd1hnZFBqY1ctLWo0TVppQTNKMU41alBj?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "aronditeraises30millioninseriesaroundukdefencejournaluanews",
+   "title": "Arondite raises $30 million in Series A round \u2014 UK Defence Journal - UA.NEWS",
+   "source": "UA.NEWS",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOQ09yTTFPYkZKYmllNTVvOTRTTHZJQ1FGblVMS1Z4eDMyMTFNXzZibHppS3RTQzdyRGtTZTJodmR5cHpLaGVjWlg2Ui1WR3hiWVR6YjBTZURyMmVFeUlLMWhITllwZXBuZ0IzbXhsVHN6aVJwNkJObGVPQ1RFNDdfTzFEWDRkVURCVk1UX3hYMXhQUnJueHFNMUhsQjJkdUZMTkZZZ2V1Tzhydw?oc=5",
    "themes": [
     "defence"
    ],
@@ -233,6 +222,18 @@
    "pts": 12
   },
   {
+   "key": "rfcoretosupply3daesaradarforsouthkoreanborderdefencearmytech",
+   "title": "RFCORE to supply 3D AESA radar for South Korean border defence - Army Technology",
+   "source": "Army Technology",
+   "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9wbjFhQ0NZSUU4cndvTUtuaXFuTUdIaTdPZ1Nod2l1R3lkRC0zdkh2OExrMGF3Z3R0WXNOU3V6YjlVeF9ZOEo5c2JoaFlMRl9rQ2FrZ3A2WS1VMjdYVl9UWE9HUm1kUVNyTlpETllKN2pObHpHM1FMY1hR?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
    "key": "nodateforskynet6widebandsatellitecontractdecisionukdefencejo",
    "title": "No date for Skynet 6 wideband satellite contract decision - UK Defence Journal",
    "source": "UK Defence Journal",
@@ -247,78 +248,108 @@
  ],
  "rejected": [
   {
+   "sym": "XBI",
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 49
+  },
+  {
+   "sym": "LLY",
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 76
+  },
+  {
+   "sym": "PFE",
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 64
+  },
+  {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 56
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 4140 min old)",
-   "score": 38
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 40
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 74
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 39
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 43
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 48
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 57
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 4140 min old)",
-   "score": 57
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 38
+  },
+  {
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 47
+  },
+  {
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 4416 min old)",
+   "score": 38
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 5301 min old)",
+   "score": 52
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 66
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 58
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 56
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 56
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 4140 min old)",
+   "why": "stale quote / market closed (last price 4416 min old)",
    "score": 66
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 5030 min old)",
+   "why": "stale quote / market closed (last price 5306 min old)",
    "score": 47
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 5020 min old)",
+   "why": "stale quote / market closed (last price 5296 min old)",
    "score": 47
   }
  ],
@@ -333,7 +364,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Mon 28 Dec 2026 02:00 AM AEDT",
+  "last_scan": "Mon 28 Dec 2026 06:35 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
