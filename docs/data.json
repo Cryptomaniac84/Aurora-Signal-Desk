@@ -1,7 +1,7 @@
 {
  "mode": "LIVE",
- "generated": "Mon 28 Dec 2026 02:03 PM AEDT",
- "fx_audusd": 0.6494,
+ "generated": "Mon 28 Dec 2026 10:23 PM AEDT",
+ "fx_audusd": 0.6498,
  "signals": [],
  "events": [
   {
@@ -41,10 +41,10 @@
    "pts": 30
   },
   {
-   "key": "trumpfacesjan1deadlinetoslap50tariffsoncanadianautospartsand",
-   "title": "Trump faces Jan. 1 deadline to slap 50% tariffs on Canadian autos, parts and steel - CEO Economy",
-   "source": "CEO Economy",
-   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPeUZZdkpBakdKT0lNSUdXRndoSTdCcmJxTG9TLWRsWDNnUXBHcTNCLU5qMVhKY0NzaWxFa2ZiQ3NBQTF2MThZeEZURGJaX2lWLWdiR05fd2NRLVlJUU9OSWc3VmxvZmtIZFIxZ0pEenBVVkNkVkZFQmhoa3NLMUliTUxtRWJlTVBaX2UtZ3Zrb3FwWG5Ia3lsZ1JpY0FDd1lqLUE?oc=5",
+   "key": "opiniontrumpstariffreportcarditsuglythewashingtonpost",
+   "title": "Opinion | Trump\u2019s tariff report card: It\u2019s ugly - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -53,10 +53,10 @@
    "pts": 22
   },
   {
-   "key": "carneysayscanadanearingustradedealastrumps50autotariffthreat",
-   "title": "Carney says Canada nearing U.S. trade deal as Trump\u2019s 50% auto tariff threat looms - Philippine Canadian Inquirer",
-   "source": "Philippine Canadian Inquirer",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOQjg5QmZpMVh3cDFPT0VRMHdLeGdERHoydmJLY0U4SlhpanExVEo0Q3Vfd1ZUdElkdnVkVDY1SjZHT3VuSDZEcERqbF9hQ29xcGFQNE5xT2l0UWhUdHRGa0dhdGtNR25uUjhJNDc1dFRKajROZnVwejZuQ0xLUUxoOFpySTc4VVE3dzFOTmY2LWQyMnlxY0Z6Y3dsZmpWWjlIZ0lFNGtUejhVSk93SDlrVklObU1NY3lCTkdHUw?oc=5",
+   "key": "volkswagensq1profitsimpactedbytrumptariffsmanilastandard",
+   "title": "Volkswagen\u2019s Q1 profits impacted by Trump tariffs - Manila Standard",
+   "source": "Manila Standard",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQzdYU0MzZTB0Ym9kTVBxZE9iclFoVFB0WFlncmp4VURoX1h2cEpkMWMtM3BwYUFKYnhvWjlMbFZ5NVgxSVNQcGtKdEVKajZCdTlXRmROY0V4aVloSVlqYVZCSFhBQUsyTFloOFZrZ3ZtSnd6VktrMWJ0X3VWVm83c05pRXNXRmtQSGszeA?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,120 +65,85 @@
    "pts": 22
   },
   {
-   "key": "trumpdeclinestosignchinasemiconductorrestrictionbillallowsau",
-   "title": "Trump Declines to Sign China Semiconductor Restriction Bill, Allows Automatic Enactment Instead of Veto - BigGo Finance",
+   "key": "usautosectordreadstrumpscatastrophicjan1tariffsjustlikecanad",
+   "title": "U.S. auto sector dreads Trump's 'catastrophic' Jan. 1 tariffs \u2014 just like Canadians - CBC",
+   "source": "CBC",
+   "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQanFLVFRzLXE0SmdNSlRMNWMxRFRJLVN4VDFscTlOUUhNc0FnSWI5cXh5MlJqR0sycloxclRoX19oREdvbWhtOGxkRC11NW9VU0YzdXVuUWkwdmNwQnhzRE9panlEMVB3ZGYwMnR0anRRVExDZnhJQnBGS1dxSS1LaUxPNURua1NwWWMxdVQ0WkhtdE95Z0F5Nm43eGluaVRDQWc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "americancompaniesgot130billionbackfromtrumpstariffsbutjust16",
+   "title": "American Companies Got $130 Billion Back From Trump's Tariffs, But Just 16% Plan to Pass Any of Their Windfall to Customers: \u2018Does Nothing to Reduce the Cost\u2019 - TradingView",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNenNCN3ppdnd3OU1sWkItX0xNVWNhaTdSbGN6RnFsdlNTdkY2Zl8zSF9CeE9ZX2JyN2ppQ1pPT2o4ZG9iUE16TW1KcU4wMzlCdlRYdjRLTnVwRkpCUWRUeXVibndVYzRoVlFHNWJobE02QVhrcFBqSmFHRjh6WndBb3VHWDNTSlZ3czlqMXFXX1RoeHBNRC1kSFdySDRlTGRmWWU2R1NqQUcxWC1sUldEQ05DU2lRbDRXRE85XzZOeDFJcHZvWlg1Rkw3NTVUYTJhS0t3VTJrQVdxYklBbTZuempVMFhvZnRMbTJFcTRpaVF4WlBLQW9xNWhJeHVPYWhmUjF3Y1h1b2RFdE9oZmZsVk9fQ2N5Ukt6eTUtTlktZnJZVDZVc0FJWjZzZDRjYm1TWGJUOGdR?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpfaces1januarydeadlineon50tariffsoncanadiangoodspressins",
+   "title": "Trump faces 1 January deadline on 50% tariffs on Canadian goods - PRESS Insider",
+   "source": "PRESS Insider",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxORVpNZjFVM0pqM2RvbzhNY1BHNkQzS1BwMFozNGtoQmZ3SDdRR0hVa0J1TnRNWDl1elk4MWVjcTd2VzFJSnhKb0o5RFgwZXliOTVfeXBFS0pHaGJjdzZqTTNKWW5FNEVwZmtLN0hyRzNQOWJ6S3doNHNUU2tqTGdHRjYwSUNrWDQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whattomakeofpresidenttrumpstradewaragainstalljuicyecumenism",
+   "title": "What to Make of President Trump\u2019s Trade War Against All? - Juicy Ecumenism",
+   "source": "Juicy Ecumenism",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ubmFLa1VuZUhNdllaczdra3ZQWnVTSGJqWFJ3S19YRElLSlZEUGdoTWszLUVURldGcHpfVlMyd1hfZ0IzaWhVeFZDOFBJdGtWNW9RdnV2UWNoY19hekYtX1l6MGFOUHJZaGYtYUoxTUl6dHM0S3c?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "ussteelpriceshitfouryearhighup52inayearontrumptariffsbiggofi",
+   "title": "U.S. Steel Prices Hit Four-Year High\u2014Up 52% in a Year on Trump Tariffs - BigGo Finance",
    "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBaOU5wOEpiZmtYc2NtcG9xTUtSSEozRFNHVTVNaUlhcXU1a3BqTnNabmFVTFo1U1l5RWZqaWVMZVJHaGU2RDNUX2tBRXhVN2hCMk0zU0R3SUcyNXQ4NldhZFVmWnVkcFU2ekpoWWVYN3JvODN1b2c?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE9rTWhPREtOYWROM1haSVZ0enlVVDBUcXZ2Vk9VdGJXWWMtTmxkemxzd0kyZWdOZzZ1d1I2SWd6a0VDYUpyVGx1VjNTZkVudVdrUmQ3bkFwcWFZU2xzenR4TjdlRzB0bEJBWFBGbGJfN3ZfbmdwVWc?oc=5",
    "themes": [
-    "semiconductors"
+    "geopolitics"
    ],
    "trump": true,
    "trusted": false,
    "pts": 22
   },
   {
-   "key": "trumpsayshewontsignchipsexportcontrolbillbutitcanbecomelawwi",
-   "title": "Trump says he won\u2019t sign chips export control bill but it can become law without him - FOX19 | Cincinnati",
-   "source": "FOX19 | Cincinnati",
-   "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPVmhRZ3JQTTJ2aVJ6cDdvNUxLMGVMSFJzODdzbllGcUc5MTItZkVtdnltUUl5ZVRvbHJWOE5jNDhMNXdUNWs2T21iUy1zSFRLM1l4RTNVU1RJbGJuSHg2ck1kYk5NRWE0ZFlxLWRKZjJjS1hTYmFobVotdTlMUzlFcm50M3p5YzA2OWgtbWViTDFILUZvcWV1UVViLW0yUmlYbUtEMU0wSkxtUFJSXzlTR09YRdIBxwFBVV95cUxOZzV5MllQTWJOQTBGX2FNNlVEOTByaTA2d3c5TkFZYWVGNUhxVEEzMXpHNC1SRHlhbzNCdDV6MnZ3OWVndFBScmo1UHJxU1liSG42YlVKWXNGaTNyTDhtaEQ4d1RyOUZvWWhhNzBLVjRoaUxCQTk4UFNvMUtXbUpZYXZKSkNDSUdkcDR4V2JqT1RDUFJjTXd5cndubm9qTkNEemZHZFlhT3Y5RE9yb0dha1JjWUI3cE9CaGhDWENCWUFJQUpLNTBF?oc=5",
+   "key": "americancompaniesgot130billionbackfromtrumpstariffsbutjust11",
+   "title": "American Companies Got $130 Billion Back From Trump's Tariffs, But Just 11 of 69 Plan to Pass Any of Thei - Benzinga",
+   "source": "Benzinga",
+   "link": "https://news.google.com/rss/articles/CBMiywJBVV95cUxOS1RsQVZTU1ZKSzZjemVWSmtoSHVWUWZwMVJHSnRoS2Jsd01YdHhfMFVka3N0bTRTNGVadXFQcl9ybHVUYnZyZWdyOGhkSFVEaVdXYVlPTktBVndKTjdPOHY2UC1GaFlqTU1uQS04NXlBdFB0NWw1TUxXclpSV2FSRGZmc3JmMGJDZFZ3N2hWTG00Q21VZERsY2M5OGtzbkkzRGdYdkluS1YzRXQ5TzdOYWJsX25wWGZVRVV4V0N5TFlnNW1Cdm1renBaNHhLSHFJX1VLbW1wMy1YMEdmZW50clJIWWlZRDhFLUNBMU9xMHE4SVFGcFZnWnphQmpjaVpvVXJNSEpNNnNRQjlORmhxajc1enk2cU8tZDBGcVU0Yk1VcHVoaTc0Z1o4TGc4RElEUW5iQ2d0bHA2NzFjWDFicVB1QTkxZ1ZLeDZN?oc=5",
    "themes": [
-    "semiconductors"
+    "geopolitics"
    ],
    "trump": true,
    "trusted": false,
    "pts": 22
   },
   {
-   "key": "trumpsayshewontsignaichipsexportcontrolbillbutitwillbecomela",
-   "title": "Trump says he won\u2019t sign AI chips export control bill but it will become law without him - PBS",
-   "source": "PBS",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNZFIxNjR0U0syT2w3UFlmVUxEenBnR0w5dnVIUWs1MU9GX2p5M0RTcUo4SF9LalFfR1ZiSDNwNDNwRFhDeEwwTnMxZXlwcVdYWGJ4SlBLTHZveG9NVW1ZVzFSMEk2dHk4a2doYzQtc0o1eWFvcFEzRVdtU1pycm9GN2JlaVAwUnlhMjFmNVEwZUtzQ2hOVWM0T3NfUFF1Ym5MUVFCaXVWVk5fMmNBYjFZbmZSVThtMlpxS0twMURkTHh3QQ?oc=5",
+   "key": "exclusivetrumpwarnschipbillcouldleadtoworldwariiiaxios",
+   "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
    "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsayshewontsignchipexportcontrolbillbutwillallowittobeco",
-   "title": "Trump says he won\u2019t sign chip export control bill, but will allow it to become law - The Australian",
-   "source": "The Australian",
-   "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxNT195Tm9aWGxJbE5wQzJUczY1SVhhUTRXRXIyUzRkdFdST1RGZ2ZiMDB2c2RHSDlGa3FqRWRZT0U5OXJhUTl0Q2gzNnRqV2xRVkp5V2ZfNi1JMld5QU92UEZFTXBzaEU1Z04xeTZZTkZRRDQ0LVo5bVNMcF9hQXhweUJDOG8wNUpKUi1PVnh4bU1MU2tGMVRGek5uV3E4QWpXNkR3UjRTcENSZjdqak1QTXBkYU5uSjZOa3ZXRG56RTBrZnNjai1vNkRYdjA1RklrZzNiWmZ1SkJXcjVIUV9mS05Ya3pIRGk4VFFJMWZqSmRwZTk4U3h0VmVGV05CMkFZMFZPMw?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpnowsayshewillnotsignbillrestrictingchipexportspolitico",
-   "title": "Trump now says he will not sign bill restricting chip exports - Politico",
-   "source": "Politico",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPc3dDR3d5R2IxWEVwMG55RTc5MTZMVzVaTUx2SERiQzVpS2Q5cjZnR0E2c2gtTjVqOHpzRm1mYlNaX1U4YzdFSkoyWXpkZ3ZpVnk5RGpXRWpfSlNDbldJWVRnRnV1dmFYLTQtMGVEYjNybGZOUGRJLTI1azhoTjcycm4wVWdzQll4SmVQVE1TMFp0cXFxdGRkNEJyTzN3X0FybWpONFRCbWtaSG9qNG5EaA?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsayshewillnotsignbilltighteningaichipexportrestrictions",
-   "title": "Trump says he will not sign bill tightening AI chip export restrictions - France 24",
-   "source": "France 24",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOVzYyYWVlUWlwUUc1NW9PSURqcXdsMFd1c3ViMDhUSjRfRW1nNUw2cXBYUEh2akphamIxZXhhNHk0dUZJWGoyTEROU1lQTlhseDdjRWZaY0I4cUdxeG9Bbng3LXFhTXI0eWRiV1laZVpNcXJ5SkFJQllQWHFKM0E4aWVSbGdfS2JadWVHNGYwWQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsayshewontsignthechipexportbillbutwontvetoiteithernotus",
-   "title": "Trump Says He Won\u2019t Sign the Chip Export Bill, But Won\u2019t Veto It Either - NOTUS",
-   "source": "NOTUS",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE1DenY5bE03TVY1SWl1Y1ppQW94RFBlMzU5VnhzRE1pemdoZlVxTkJJaU56XzkzWmhSNzdnR1BnTWVUSF92T3JQbmJpQXM3QnlWeTQxR2RhQTZ5S0hibnNjb1BqTFVSVU5oTWtLX3pMSms2VXJkOVZtcG9wR01pQQ?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "didtrumpsaytaiwanispartofchinawhathischipbillpostsaidandwhat",
-   "title": "Did Trump say Taiwan is part of China? What his chip-bill post said, and what US policy is - Nacionale",
-   "source": "Nacionale",
-   "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNaTRnU2dkZGgzN2dvR2d0TjR5eGZjT3JrS3BrWjNUa0oyS3VvSEUzbnpsQVhjcnRNMTA3eFlQXzFCRHFLTUQ1ZmZSLUg1eU9IUFpyZE5RazlQZzYyc29rNGNEeXlhUG92ZkJ6R2RnZ2xpX19IYWlRc3NNQmstcDd6dlBYT3BxSFJvajJmVzJ0ZWRZeURsWWVKV0xTVHQ3dWwteG94ZUNrVkVLb19ERlN0OHp4T3FQbVVtX0E?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsayshewontsignaichipexportbillcitesdamagetofarmersandch",
-   "title": "Trump says he won't sign AI chip export bill, cites damage to farmers and China ties - Fox Business",
-   "source": "Fox Business",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNSU5ORFppUkY5bXFhZm5kbnp3N3ZiX0dGSjJMUG1NZEEzbURlTGY3QnhGUk1jTldpUDV6STVuQnBpejVWRkd4cVFSdFJITENPelVBZ2YxSE5fSkUyZnhKVWh3OGI0enp1aG5FRFpkR1IycEUxWVNIYU1pU2FDVFE2b3JmekpVWmE2MXNodkVUVVRmaWg4RDlCZF9yQ3pYZlNjWWM1U21iOEhkN2FKZVRJek9n0gG3AUFVX3lxTE1pRjJTd2VfaVhEUU5BTEJnNXV4WWhkM0NIdWhZZnMxalpFYU5uTWJPNUZDdUxlTVM1bXVFUnc4SFdHbGFRY1VaOVprYi1RQWd4RlY2M2VxYTlxc2VXcnRteXcwdHBMcUJPZno0LXRVM1B2Z2tDSDJ5aHMxMTlIdGw2UkVFUGFXRnJ6Z25vZU0ydEZRazREaXFYS0NFNlZQX0Exdm5iVXJlaU9vSXJWZ3MtanJXOFIzYw?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "explainedtrumprefusestosignbilltighteningcurbsonaichipexport",
-   "title": "EXPLAINED | Trump Refuses to Sign Bill Tightening Curbs on AI Chip Exports to China. How Can It Still Become Law? - Open Magazine",
-   "source": "Open Magazine",
-   "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNUUl3Y0pyc0drN3hwVUh1b3p4aTFjaDMxUk5kRzJnc05Ldzd4dzI5MmxkY1YtS2pZMnhnMGY2T0dRQTJ0LXB3a1BpOUZXRWhySFlydzk3anZ5MVNmZUVTcm80eUxMeVBGWVFoYWoxQ3R4TW5zaEZOZFRTbWpYdERFUVRiVWlzTmRRZkNBWGhuUVN2NkNmd3RGbXNsc3lJdkNYMjRvWDlMRnZQWG9xU3RadmVLQTM2dkZ2ajVqZDFkaTRRaHRSaXRCR3YzWnVVUTN6Umk0bGVIVlpfaDg?oc=5",
-   "themes": [
-    "semiconductors"
+    "semiconductors",
+    "geopolitics"
    ],
    "trump": true,
    "trusted": false,
@@ -197,10 +162,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsayshewontvetochinachipbandespitewarningofdangerousharm",
-   "title": "Trump says he won\u2019t veto China chip ban \u2014 despite warning of \u2018dangerous harms,\u2019 including to Taiwan - New York Post",
-   "source": "New York Post",
-   "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPc1JXWDVXcURHTVNSWXhGcllwQ2tjZnlaR2JuT2RVYkR5RGVoR3dQZ1RIbm15OVpIcXN3RTg3OUlLZXFzWEp3amtYTlkxYUQ4Zlh5a1Q4RmNSMWhNbktRbE1fbXNBQnpCRFJ5V2JEaFhLcVRfVENNMVhfRmktak1xeVk0OFowa3Z5VkNHajltcWxDSFZZN0xXMVBYZDAwUFBKSUxMTlUzaVVnX3VEWXh5eEV6ZVo?oc=5",
+   "key": "trumpreversescourserefusestosignaichipexportbilloverchinacon",
+   "title": "Trump reverses course, refuses to sign AI chip export bill over China concerns - NewsNation",
+   "source": "NewsNation",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNUWxSamszczVxYU9QS0ZIbDNSdnc1RUcyVFBSLTBZeEtfd1FoT3RLbWJPN2FHQVlacWVxejRJNlRQUWJUakNvOTA0SlAyZ2ZTZ2ZjNXd6bmJpeUZTR2plY1I1QW9mc3dXSWZhcFVLcFlrdEE4LVU1MDRaWjRwaFFKOHMwTmg5UdIBiwFBVV95cUxPem5PLTVPZXc4cU5ObXJnRnJGOHFTazN3VzRSdjFDRWFxVmdpRFJ2Q3hvUTJyLUl1eEpJd213TVlsLWxtN0QtTy1PaVJHd1FPdmVOUzEtTUt3S3dSbjFEYkpPX0h5QnlrZUdnajdvUXlIdGx0a3J4TjFPZ3Nkb1M5cWxtSjJlSHdKeEtV?oc=5",
    "themes": [
     "semiconductors"
    ],
@@ -209,10 +174,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsaysusshouldhaveworldslowestinterestratebrandsfedcountr",
-   "title": "Trump says US should have world\u2019s lowest interest rate, brands Fed country\u2019s \u2018most dangerous enemy\u2019 - Newswav",
-   "source": "Newswav",
-   "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQel9HdTdPaDFuVzVEcnQ1SzJna2xjMjF6d0ZSNGhPX2dJVWFNUDZIM1loR3h1U0FnaDF6QmR6WHNEQTJCemNNMF9tT25SQm5yaDNIWUhOenBNWnM2QXZ4VzNpSzYwUUtHRjhTUlRLM0R2VmRha0cxOHBCUmdUWktZb0lTVDRwSEhFRzJlc1VqNWhpMDNQRGc5aklIVkFJQWdNU1NiWTJNTGlzRl9Wd0xDbEJqOEMtV2s?oc=5",
+   "key": "presidentdonaldtrumpassertedthatthefederalreservewasthecount",
+   "title": "President Donald Trump asserted that the Federal Reserve was the country's \"most dangerous enemy,\" imploring the US central bank to lower interest rates once again. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzhzam1leXU3Z3Z2aFRBX2Z6LVRWWEpPUEN0bXAzRGsyMHpfd2oweTcyckJyX0Noam83REpjWHZqUnhQTHd1VUZZNTFzOUJOUjVhVFJOZ2tlQWhKT1R3OXNPSWtJZmQ0eGlIaWQ5UnUwb1VGZlZiWnFhUXlFdVJQeFRmaFNxZ3Vzd0E3TzNsVFRMM1pnVF94SHR2TUFrRFRQdUE5cmlwa2NMRnNaX0J1QkYwWFdEdHdCSkNNT2ZzTTRsMlViVjRnWE5WX1VfbDNCc093WllPNA?oc=5",
    "themes": [
     "rates"
    ],
@@ -221,10 +186,10 @@
    "pts": 22
   },
   {
-   "key": "trumpfiresawaythefedisamericasbiggestenemyandinterestratessh",
-   "title": "Trump Fires Away: The Fed Is America's Biggest Enemy, and Interest Rates Should Be the Lowest in the World - BigGo Finance",
-   "source": "BigGo Finance",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5ieVNwQjFBMW12QUZWMGduRHkyVTVRRmRCTE9sQmtNeFhmYUlrMjhKdko5ZWVoel9XcTY5dF83QjdUMUdnWDR3bEl5Y21EamxWaVJ6eEo0amIxVU00Ylp5cHkwTW1GSEFCeFV0eXlVTF9RMy1DVGc?oc=5",
+   "key": "whyistrumpcallingthefedamericasbiggestenemyinterestratesaret",
+   "title": "Why Is Trump Calling the Fed America\u2019s Biggest Enemy? Interest Rates Are the Fight - Around Prague",
+   "source": "Around Prague",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSjJRS3BVUzBjLVMzOTRTR29BN3ViUWZBSk91bVZNMkFCV3pkWmcyN2RuLUhJa01mWWdEczV5dmxfekR3OXd3WUw5ZHhSSzhMRm9Qc3hBS2E4SnRNREhiWmRMdzBybDFHeUFocU1vZUJOTllKT3BMNHNwODdMZ2N0WkE5WVFqcVB3TV8tTkFuLXpUaFZER3FtRmNDMjZaNG5JZkNsVUhBcVRNUWdJd2EyZXZLWVFFdw?oc=5",
    "themes": [
     "rates"
    ],
@@ -233,13 +198,48 @@
    "pts": 22
   },
   {
-   "key": "exclusivetrumpwarnschipbillcouldleadtoworldwariiiaxios",
-   "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
+   "key": "trumpcallsfedusbiggestandmostdangerousenemyoverinterestrates",
+   "title": "Trump calls Fed US\u2019 \u2018biggest and most dangerous enemy\u2019 over interest rates - Anadolu Ajans\u0131",
+   "source": "Anadolu Ajans\u0131",
+   "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQ05la3RtRVY2b1R5eWRTaVN4M25NV2wzbXVyQWlJSVJmVUpMY3oxblVWd3E5b1kyejFMNlBOR3VQUTNCSnE5VE52ai1xcmdOSnhsNlZsS1N5UVMzWTRiZzJQZ0NwS2stdWdjUlZDeTNrYmQ1TWVEV0EtRkEzUHl2YzhIVU1mZ1hLbDRGcXdpei1XYm1iMlNvWHR1VDd4R1F3a05TMmNSdVh3bWpx?oc=5",
    "themes": [
-    "semiconductors",
-    "geopolitics"
+    "rates"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayshewillnotvetobilltotoughencontrolsonaichipexportsth",
+   "title": "Trump says he will not veto bill to toughen controls on AI chip exports - The Guardian",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxNSlFhMU9LZGY1dDlXakFYaENiT1JYVzk2SHd6Y3h1ekt1ejFkVHB5R1V1NkNRRGNwTDFXbUV6M0pxRFBwWWYxeWpvbVRfM2NOX3dPWEJlMTRUMExPS2U4LU9iaUpnVlZXcms4dURKNjJ4RUpiVG40NzRGR2FvWTRIVk5ERWlidEVUcW53dGN0dmhzVTQ?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumptoallowchinaaichipexportbilltobecomelawthecanberratimes",
+   "title": "Trump to allow China AI chip export bill to become law - The Canberra Times",
+   "source": "The Canberra Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXVZSGIxRnh4XzEyd3Y2bjV5RUxDTlZmWFV4bUdPMUhvZ3RnVWlKQTViUWVYRDVXTm9qamc0QnRwNTlQQ1hjUS01Mlp2bEc1MnN4cHRTQmZUdENWbmF3QzlvOE1La1ZRM1BldEhGNzNxemhZZC1sM2F5QTM5UUk5ZWJSLU8zS0RTdU1kQXRySDFqSGtCQVBRVV90bzJ3M2V0cXBIdA?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpcallstaiwanpartofchinarefusestosignchipexportcontrolsbi",
+   "title": "Trump calls Taiwan part of China, refuses to sign chip export controls bill - T\u00fcrkiye Today",
+   "source": "T\u00fcrkiye Today",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOZjU2XzlrQUdyTkF6Nnh1eW5fdDRWSDBKajQtejlxM2dwWTRGa202eU5CVzM2SVB4ajMzdW8yWGxuRmVralZCbHFueThkSE5QOVJ1UVViUV9TR0FGSy1KM0VKcVVvdjVXc18tdmNBbEVRSFZmMjd5V255aHN5aVBRUEluOHQ2ZnFoQk8tUUp0WWxVa0JPeEpMYUZKQnZtc0ZpSUZGbENnLWxMcFV6OF80Q1cxZm5PRktK?oc=5",
+   "themes": [
+    "semiconductors"
    ],
    "trump": true,
    "trusted": false,
@@ -249,58 +249,83 @@
  "rejected": [
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 51
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 56
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 65
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 4863 min old)",
-   "score": 46
+   "why": "stale quote / market closed (last price 5364 min old)",
+   "score": 65
   },
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 56
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 4863 min old)",
-   "score": 40
+   "why": "stale quote / market closed (last price 5364 min old)",
+   "score": 38
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 74
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 39
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 57
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 4863 min old)",
+   "why": "stale quote / market closed (last price 5364 min old)",
    "score": 48
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 5748 min old)",
+   "why": "stale quote / market closed (last price 6249 min old)",
    "score": 62
+  },
+  {
+   "sym": "BHP.AX",
+   "why": "stale quote / market closed (last price 6254 min old)",
+   "score": 55
+  },
+  {
+   "sym": "RIO.AX",
+   "why": "stale quote / market closed (last price 6249 min old)",
+   "score": 90
+  },
+  {
+   "sym": "FMG.AX",
+   "why": "stale quote / market closed (last price 6244 min old)",
+   "score": 90
+  },
+  {
+   "sym": "PLS.AX",
+   "why": "stale quote / market closed (last price 6249 min old)",
+   "score": 52
+  },
+  {
+   "sym": "GDX",
+   "why": "stale quote / market closed (last price 5364 min old)",
+   "score": 72
   }
  ],
  "paper": {
@@ -314,7 +339,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Mon 28 Dec 2026 02:03 PM AEDT",
+  "last_scan": "Mon 28 Dec 2026 10:23 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
