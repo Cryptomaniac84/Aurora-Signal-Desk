@@ -1,7 +1,7 @@
 {
  "mode": "LIVE",
- "generated": "Tue 29 Dec 2026 08:37 AM AEDT",
- "fx_audusd": 0.6515,
+ "generated": "Tue 29 Dec 2026 03:00 PM AEDT",
+ "fx_audusd": 0.6511,
  "signals": [],
  "events": [
   {
@@ -9,6 +9,18 @@
    "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1 - CNBC",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1hS1owS1Q3VkotdGJ6TXA4bzlIVEhsaEpoWnBoSEVlX1Y2YmU2VVBqMHFZMXJTYnRtUnlNX0I4RE1aZzUzRVZDYkdCUTh4dmgwN3VjekN3WGVrSTBlWjRjczdRYklVa21RRmtwNEt4Nk1ka1psczhF0gF8QVVfeXFMTWZRV3BKNEhRM0U5MmkwUWxFMksyTnJLWmlocTVNMUdBUk9QbzFGendkNWNYRmNXWU1tYlUyMkYxbmJCR3h3azk3SmJaQms2aEhqOElUcFZ0OUFIdXE5THlFd1ZXeExrZWtoWnlheGhEd3NZNDltc2pFd1hocQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "atg20trumpannounceschristmasceasefirebetweenrussiaukraineabc",
+   "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENpeF9qZEUzUkk4VV9wUk9QSGVfUDhZNzMzQjJldDNXN0lId2RaWUgwQXZNMmhVWDRGWUFhV0M4U2llOUI4Mm5PMWs4akEzVzBJa1dDVXMyT1RYaS1HczkzVVNubTdtdURPdk9Zby1XSHZBRThQWVdkSlU1aFRlZmd2Yng0MUpwZ3o2RWpkbGlNVFFpZ0swQjhhSy1zNzTSAaQBQVVfeXFMTkRpZVNaeVprMUk2ZFpEVDZ0OU1xYmxLbmJWYjRtMkdsdjBUZ0UtSFFUTTI4X2Y0S3Q0MWlwRF95eG1SN3lxeHdMMkFCSDdPSlBWQWFRenFfeF9DRWRxRUR6THprYUY2dmxiLTF3dktJamVobDNQVzNsYTlYaWRKaUZ4RndkMnZSMExwcnR0N25yeVd6YmhRUHk0RDl1Mnhsd2NETWQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -29,44 +41,8 @@
    "pts": 30
   },
   {
-   "key": "trumpwillnotsignchinaaichipbillbutwillletitbecomelawreuters",
-   "title": "Trump will not sign China AI chip bill but will let it become law - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNMlI1em1EMVhDMS1PYVhCSktsS0hUQUNaSHdIeUw5dTQyUTlHOF8tRlc3ZG1JRnFHNnBGallLSERvYnJNT1VHeWJNajBsUFhSaExGeXBYdGx0UnlIZE5fQVRRX0d1anBkbkVGdTZSbjhCejdIM2NUUjBlV3dhaDlPbGFydFRqUDd6cC1oWTl5RUQwSDd6eHNRZm9uVzNLM2VYOC1nTjlOV1lUaUpLMmh2RlJBa0tQUnZ2WXVEag?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "atg20trumpannounceschristmasceasefirebetweenrussiaukraineabc",
-   "title": "At G20, Trump announces Christmas ceasefire between Russia, Ukraine - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNUENpeF9qZEUzUkk4VV9wUk9QSGVfUDhZNzMzQjJldDNXN0lId2RaWUgwQXZNMmhVWDRGWUFhV0M4U2llOUI4Mm5PMWs4akEzVzBJa1dDVXMyT1RYaS1HczkzVVNubTdtdURPdk9Zby1XSHZBRThQWVdkSlU1aFRlZmd2Yng0MUpwZ3o2RWpkbGlNVFFpZ0swQjhhSy1zNzTSAaQBQVVfeXFMTkRpZVNaeVprMUk2ZFpEVDZ0OU1xYmxLbmJWYjRtMkdsdjBUZ0UtSFFUTTI4X2Y0S3Q0MWlwRF95eG1SN3lxeHdMMkFCSDdPSlBWQWFRenFfeF9DRWRxRUR6THprYUY2dmxiLTF3dktJamVobDNQVzNsYTlYaWRKaUZ4RndkMnZSMExwcnR0N25yeVd6YmhRUHk0RDl1Mnhsd2NETWQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "donaldtrumpsayschinaexportcontrolsbillwillbecomelawwithouthi",
-   "title": "Donald Trump says China export controls bill will become law without his signature - Financial Times",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNQnVReGoyM2lrSFc1WjJLX2t3X0ItNUIzc1FUTlJhaWpzcXRzWEpIZGs4Qm9fbFRoVnM5aGJ5amgzRzcxVnBTVVpxMm1VaGYwNE5QcEtxQ1I4NUVYRFN5R3B4WEVHRVJXMFloMi05WWg5dVdJeVhqZUlvbVpaSENwZkczSVc?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "opiniontrumpstariffreportcarditsuglythewashingtonpost",
-   "title": "Opinion | Trump\u2019s tariff report card: It\u2019s ugly - The Washington Post",
+   "key": "opiniontrumpstariffsreportcardisevenworsethanyouthinkthewash",
+   "title": "Opinion | Trump\u2019s tariffs report card is even worse than you think - The Washington Post",
    "source": "The Washington Post",
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZVlCQ201a0RSS0F6QXFqc0c5OU1rM3VwYlljc0dxWjh4TDVPYzFVY3VpaFFrRjJDMFFlM2tRV0JvSjlLSU43OHRYVmhkQzBCTkFRRXMxZ08tanVwQS16Q251OGxrM3JlTUpOWmM1WmlYaXZfN1JOZVVXUzE5VkFJamxfWnllWnFMX0pHRERHM3ZnbzJ6WnFpZ09PQ3RVQXVxV1hzX3Z1M2l2cTZNQ0s3SFpzVUhTS3ExUW45UzVuSjRlNndy?oc=5",
    "themes": [
@@ -102,10 +78,46 @@
    "pts": 22
   },
   {
+   "key": "trumpcouldraisetariffsoncanadianvehiclesandautopartsto50onja",
+   "title": "Trump Could Raise Tariffs on Canadian Vehicles and Auto Parts to 50% on Jan. 1 - TradingView",
+   "source": "TradingView",
+   "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOLXQ3NTUxaGZ0bWhHYmxlQlhjOHJFc25HSklIc3pkekpFYlNVNVhMZ2pFM0VHbVFiLW9OZjlSdTlRZllHOFR5Z2FqOU1vYThtYXhQcHJfU3JKams0YjRJZUhla0x3QWNBZHFBbWZBUHEyc0dGbzVTazBLcmhlWUl6T3dSSTdiY3hFNFBJajJYcTBGT1hpcFZpRVptUzVfR0h4WEdISzhyWUt3QndmQjdYZW9uRE90b1I1SlJFWlQ3UDl1dmVXbXZXY1U3VE9DdVVTblpPRG13?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "willtrumpputnewtariffsonmexicononeannouncedyetbutadecembertr",
+   "title": "Will Trump put new tariffs on Mexico? None announced yet, but a December trade finding opened the door - Nacionale",
+   "source": "Nacionale",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQM1RTZ0wxQWE4UVM1eDhYY3RKaDgya2tUSDBnZVF6R1ZyVml1N2xSMlIzajFFVTlVZm40Y0dUYWF0RXNOS3NZd3hxbnY1R0JVVktnUE92YkxUdFNlVnphQng0b0RMTEJEUEFKWVZ3azlUaFp2OVg3VFN6THlxQVY2elF5YlFPN09wZHNBQnpGWmZzREk2YlpJV2lHdmM2b2FhOUN5b0lxV2tCOVU?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "uscanadatradenegotiatorsmeetaftertrumpsetsnewtariffdeadlinee",
    "title": "US, Canada Trade Negotiators Meet After Trump Sets New Tariff Deadline - EnergyNow.com",
    "source": "EnergyNow.com",
    "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPZFFXR09yZWZFb0g0RTUycGVURG83NHFKR2xGZm96U2lzT000cnRTMmplcnIxd2h5QXU5cEtwdUpreWg1NlZpWXg4TnBDWEs1UjgzT3VIeXNZMnljUTdkR0Z1djZtMTFaODBVOWJIZ1hsZVUxREx5TkVIcmtQLWFOTnJtbGZFVzZUWUQ0SFNCV3prNl9odjlBQ2pJQk14N1BhZ2c?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "volkswagensq1profitsimpactedbytrumptariffsmanilastandard",
+   "title": "Volkswagen\u2019s Q1 profits impacted by Trump tariffs - Manila Standard",
+   "source": "Manila Standard",
+   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQzdYU0MzZTB0Ym9kTVBxZE9iclFoVFB0WFlncmp4VURoX1h2cEpkMWMtM3BwYUFKYnhvWjlMbFZ5NVgxSVNQcGtKdEVKajZCdTlXRmROY0V4aVloSVlqYVZCSFhBQUsyTFloOFZrZ3ZtSnd6VktrMWJ0X3VWVm83c05pRXNXRmtQSGszeA?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -127,73 +139,12 @@
    "pts": 22
   },
   {
-   "key": "volkswagensq1profitsimpactedbytrumptariffsmanilastandard",
-   "title": "Volkswagen\u2019s Q1 profits impacted by Trump tariffs - Manila Standard",
-   "source": "Manila Standard",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQQzdYU0MzZTB0Ym9kTVBxZE9iclFoVFB0WFlncmp4VURoX1h2cEpkMWMtM3BwYUFKYnhvWjlMbFZ5NVgxSVNQcGtKdEVKajZCdTlXRmROY0V4aVloSVlqYVZCSFhBQUsyTFloOFZrZ3ZtSnd6VktrMWJ0X3VWVm83c05pRXNXRmtQSGszeA?oc=5",
+   "key": "trumpsaysfedabiggerenemytousthanchinarussiathehill",
+   "title": "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
    "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsnewtariffsshiftfocustobalanceofpaymentseconomistsseeno",
-   "title": "Trump\u2019s new tariffs shift focus to balance of payments; economists see no crisis - DD News",
-   "source": "DD News",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQZkdqbWtnb3VkSWpPNWFYMkFYa09RM203MTNjLUQ4XzNJNjBGWEtQOUNVT0V5ZEVyMEp5bXdmQ2tieUY0UVNBajk1dmFlVHJDNVpNeVJpRmJGb3o3WlUyRUQ1RVV5SHJPSDFTYzVwTkF3Tms2Y0xJZ08wWnZUc2VueXJvdGV4emx3bVNkZm4tLWpsR1NNSkZKdmlJSmRDODVISkFhRlpMTQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "americancompaniesgot130billionbackfromtrumpstariffsbutjust16",
-   "title": "American Companies Got $130 Billion Back From Trump's Tariffs, But Just 16% Plan to Pass Any of Their Windfall to Customers: \u2018Does Nothing to Reduce the Cost\u2019 - TradingView",
-   "source": "TradingView",
-   "link": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNenNCN3ppdnd3OU1sWkItX0xNVWNhaTdSbGN6RnFsdlNTdkY2Zl8zSF9CeE9ZX2JyN2ppQ1pPT2o4ZG9iUE16TW1KcU4wMzlCdlRYdjRLTnVwRkpCUWRUeXVibndVYzRoVlFHNWJobE02QVhrcFBqSmFHRjh6WndBb3VHWDNTSlZ3czlqMXFXX1RoeHBNRC1kSFdySDRlTGRmWWU2R1NqQUcxWC1sUldEQ05DU2lRbDRXRE85XzZOeDFJcHZvWlg1Rkw3NTVUYTJhS0t3VTJrQVdxYklBbTZuempVMFhvZnRMbTJFcTRpaVF4WlBLQW9xNWhJeHVPYWhmUjF3Y1h1b2RFdE9oZmZsVk9fQ2N5Ukt6eTUtTlktZnJZVDZVc0FJWjZzZDRjYm1TWGJUOGdR?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpscanadaautotariffscoulddoubleto50fromjanuary1asustradet",
-   "title": "Trump's Canada auto tariffs could double to 50% from January 1 as US trade talks remain uncertain | Hindustan Times - Hindustan Times",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPRmJWRTVKakQyVWtSOGhiSmxveWdETTB6VUJ5cllFejhZaGFMemlUcFBhLU8zSmtPMENRZWdEZzhRMUJPandicUUyZ0lxREZ0VXdWZGNVek1jWGxIMDVwU2p5U096dDkyVUdEWkowMWUwNXZ5cTN5OGstRkZXWlZka3FpelhrakJUY3U5Z3JYekV4WXNReGdMR0NXZ1pMNHh3c09LdmhrTEpGS1IwZGFsZkRCZXVQbWo5SFNNaGUya21kMlpPNkNXSUU3N3p6aE9uMEtQdDNTX3hnY1lIbXRaQjZ6SGpjVDNrRnpxd0hTYk5lX0YzVWRlZzdn0gH_AUFVX3lxTE1OczlKN25qbU03OFdya3FadTE3QUh0bllDSzFRLXpNbTQ4MkY1Z2hBei1HdXVDamVZOXptQUE1QzVnd3JSVzlwajVobGtoeUFHM2M5VkZyUUZMa0YtVHZGMmFjYVVaVmFaV3lwdy14S1ZJakw2UGhkTEZ2MnhJZVptR3BKakJpbnlvTXB3dUR4M3Z0X3JMdUwyeU96QUxDYnZYamNaSXg5OUY4TVp5UXRhN2c0eWNFRUtfaG9CLXR6RVdpa09RRzJmbVZMaHRvUkk1UTN3SlRHZFZrNktvbDB0X1ZJWm9NVGVOaVluUkx5cXJwYXl6UGh5WUdhb1RWbw?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumps50canadaautotariffisdaysawaywithnoorderissuedquartz",
-   "title": "Trump's 50% Canada auto tariff is days away with no order issued - Quartz",
-   "source": "Quartz",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5QN19udWdRUzlJdjlxbk5IWWQxS3JzdmFkV1hfNG5CQUFVM053djNzZlNWODJsNklrakluaDYtVFQyTnRtME9BWkVtZFZOMVZqb1pMLUtGTFp4REZmRjZfZzJSclN4R1QwNjNwVnViUVE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "exclusivetrumpwarnschipbillcouldleadtoworldwariiiaxios",
-   "title": "Exclusive: Trump warns chip bill could lead to World War III - Axios",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMibEFVX3lxTFBJR2pDNEdLOGNzbnRBSEpuQUlDcll0Um1STGxaMnpkemZUazJOWXdScER2bzl2WHBPMmZtQlJQS3JyQlVfMWozMmhjWEdxRjJxdm1JWmpLVjQ5eTkxVnczNGlkOHAzYWcwUUM1bw?oc=5",
-   "themes": [
-    "semiconductors",
-    "geopolitics"
+    "rates"
    ],
    "trump": true,
    "trusted": false,
@@ -204,18 +155,6 @@
    "title": "Trump Administration Cites U.S. LNG Export Security in Justifying Cuba Strikes - gCaptain",
    "source": "gCaptain",
    "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNMTJfaG9NNE9tLTR0S3Mzb1dHUUEyRGtpNVN3Q19fNEdSbkRrbDd2SFN2OC1KS2xqcDhGVm83Zy1CemkyS3JOdjh5OGxXNDhnUFZaWjgtdGpQbmN0SkhvczlNZjVPc1NCVW00YUYwMTJjMDBFX0dJUTI0S1RBWkw1UkU4LVdlNHFsdEdNamkySkFnMk1wUEVNNVNySlIwTGpv?oc=5",
-   "themes": [
-    "energy"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsaysusdealwithsouthkoreaincludes84billionforoilrecovery",
-   "title": "Trump Says US Deal With South Korea Includes $8.4 Billion for Oil Recovery - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxQTEpoVkx3blIzY21yRmtxeU1GNHRqTmItQzZsZ1VLWThJczJzN2NrclJQcy1vZmV6SU1Oa0U5NGk2SmhfMmtQTDZ4UzRVdjdBb1Z5bDdBemI3NFpKT3JYcGppaXRDWWhRY3RKOEJjei1MNVptZTQzWDByX0tIemZXT1ZmaHR5U0swZjBTRXdKZWt3UDNpaElISnEwcFdQTmJTM3hBb2NnMA?oc=5",
    "themes": [
     "energy"
    ],
@@ -236,93 +175,168 @@
    "pts": 22
   },
   {
-   "key": "trumpsaysfedabiggerenemytousthanchinarussiathehill",
-   "title": "Trump says Fed a bigger enemy to US than China, Russia - The Hill",
-   "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQZkxlZ2YtWkdqSnBVdzFVa3ZYYXM3VzBORDRZS0F5cFZiclpQaEg0ME00Tko0UGZ5NElJdmNoQnNDUHM1SlFaVmZGNUJBeWh5RGJsUjNFYnhxaVRia1dnWGdXaWFsSjVyZ3c4UnFmOEFhcm9yU2hLOElFcXh2THItaU9IUnRYSFI5WTlaeUVpMzBVRGowYWxrcHFfUTgzSUFwR05vbNIBqgFBVV95cUxOaVlMS0hIdzRCRUdMN2RRSmpYNE1IY3lQbVBablF0TnFRd2FsZ0o0Q2xuajRWZE5ScnlxUGRqYnlxVFY4RmZ1NW1JcFVOQm52Vm9YdXZRd0VvaTltYWVQRjNvRnVnUGZjY1ljeTllU2J0YzJUcmpabHkxeElkc1ZnSV90N1VLWS1rQ05BNXF3eEhIMjZNMXh4Qlg0MFE4Z0JLdDFuaUU2anhCZw?oc=5",
+   "key": "trumpwantslowerinterestrateswallstreetisdebatinghowhightheyl",
+   "title": "Trump Wants Lower Interest Rates. Wall Street Is Debating How High They\u2019ll Go. - Barron's",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPZHV2ZnBLV2NpaExLUkJnaEFGUUpNNnQzdmhRZzNTY3F1SXp4S015ZkxRSWlvVVhZelJSZjNSV2RGbVJKMUZhV0VJRlZVb2Q1V0hrZGg0SHBobTJNYWotM1dzeDFKZ2QzSElsemdHRVV4aFFVV2tBRXhWT2h2ZUxfQUNGRWprdw?oc=5",
    "themes": [
     "rates"
    ],
    "trump": true,
    "trusted": false,
    "pts": 22
+  },
+  {
+   "key": "presidentdonaldtrumpassertedthatthefederalreservewasthecount",
+   "title": "President Donald Trump asserted that the Federal Reserve was the country's \"most dangerous enemy,\" imploring the US central bank to lower interest rates once again. | via ANC 24/7\n\nLink to the full story in the comments section. - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPRzhzam1leXU3Z3Z2aFRBX2Z6LVRWWEpPUEN0bXAzRGsyMHpfd2oweTcyckJyX0Noam83REpjWHZqUnhQTHd1VUZZNTFzOUJOUjVhVFJOZ2tlQWhKT1R3OXNPSWtJZmQ0eGlIaWQ5UnUwb1VGZlZiWnFhUXlFdVJQeFRmaFNxZ3Vzd0E3TzNsVFRMM1pnVF94SHR2TUFrRFRQdUE5cmlwa2NMRnNaX0J1QkYwWFdEdHdCSkNNT2ZzTTRsMlViVjRnWE5WX1VfbDNCc093WllPNA?oc=5",
+   "themes": [
+    "rates"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpbetweenarockandahardplaceonchipexportcrackdownafr",
+   "title": "Trump between a rock and a hard place on chip export crackdown - AFR",
+   "source": "AFR",
+   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOdEdQamxlY09KbW8wT1FETzc2QUhtdHp2ZzdfemFXU3JhMjduWmRwT3JzcWFRZThlOTZUZVdpWWhiTDJNaFFXTkx1aEZrRnRPU2ZCWDhUOUFObWVWbV8wV3ZFTlo5YW5JVlloMFlKSjJ1eUYxMTFRZWF3ZWFBcmFWbUlkbmJKMk1zR2ZxN2NVTV9KMlBNRzE3R0tsa0pBeE1OUjdDSWFGZm1nVmRVRmc?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "chipstocksfallastrumpletsaichipexportlimitsonchinabecomelawy",
+   "title": "Chip stocks fall as Trump lets AI chip export limits on China become law - Yahoo Finance",
+   "source": "Yahoo Finance",
+   "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQMndWX3pFMFNyVTFxd0lnc19ocGlZMmxLRmFIc3lScUQ0eGVFNXRtNThfUlpXemcxOWdCckJJVE5MSGIxRU5VcnkxSzdRbFltTUFPOXpaSmlaQ0k2ejJjTWxwOVpwRDZUMFRkdndaR1d3U3daal9pd3UwV1ZoOThkRUVYaV9lZVdaTnFZTG1TYVpDdmxsUzREMjdzVWY1a2ZyanV5MlYxWkxDS054dW5UTE5OVFhiYUFwbzk4MEdBSFEycFhleEkwbUZXeURMMDd0YXc?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumptoallowchinaaichipexportbilltobecomelawthecanberratimes",
+   "title": "Trump to allow China AI chip export bill to become law - The Canberra Times",
+   "source": "The Canberra Times",
+   "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOMXVZSGIxRnh4XzEyd3Y2bjV5RUxDTlZmWFV4bUdPMUhvZ3RnVWlKQTViUWVYRDVXTm9qamc0QnRwNTlQQ1hjUS01Mlp2bEc1MnN4cHRTQmZUdENWbmF3QzlvOE1La1ZRM1BldEhGNzNxemhZZC1sM2F5QTM5UUk5ZWJSLU8zS0RTdU1kQXRySDFqSGtCQVBRVV90bzJ3M2V0cXBIdA?oc=5",
+   "themes": [
+    "semiconductors"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whattoknowaboutthesupremecourtrulingontariffstherealtruththe",
+   "title": "What to Know About the Supreme Court Ruling on Tariffs\u2014The Real Truth - The Restored Church of God",
+   "source": "The Restored Church of God",
+   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE5EVXQzOWxBWE1jazFlRDhQWFhpNGZ2RF9lRzhzaXB2SExiSVVYbTJsX1lreDhMZ2llTjVFanJ1amFJTE5jVTQ2bmNBTXhUMldseldLd0U4enFNcENWU1dF?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 84
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 86
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 38 min old)",
+   "why": "stale quote / market closed (last price 420 min old)",
    "score": 63
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 38 min old)",
+   "why": "stale quote / market closed (last price 420 min old)",
    "score": 100
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 38 min old)",
+   "why": "stale quote / market closed (last price 420 min old)",
    "score": 100
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 85
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 95
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 38 min old)",
+   "why": "stale quote / market closed (last price 420 min old)",
    "score": 92
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 100
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 82
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 92
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 38 min old)",
+   "why": "stale quote / market closed (last price 420 min old)",
    "score": 92
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 86
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 92
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 6868 min old)",
-   "score": 57
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 73
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 6858 min old)",
-   "score": 57
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 54
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 63
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 72
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 38 min old)",
-   "score": 76
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 84
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 6863 min old)",
-   "score": 62
+   "why": "volume not confirmed (0.8x normal)",
+   "score": 63
+  },
+  {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 47
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 47
+  },
+  {
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 420 min old)",
+   "score": 47
   }
  ],
  "paper": {
@@ -336,7 +350,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Tue 29 Dec 2026 08:37 AM AEDT",
+  "last_scan": "Tue 29 Dec 2026 03:00 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
