@@ -1,9 +1,21 @@
 {
  "mode": "LIVE",
- "generated": "Wed 30 Dec 2026 12:26 PM AEDT",
- "fx_audusd": 0.6496,
+ "generated": "Wed 30 Dec 2026 07:18 PM AEDT",
+ "fx_audusd": 0.6481,
  "signals": [],
  "events": [
+  {
+   "key": "trumpsplanbfortariffslegal500",
+   "title": "Trump's Plan B For Tariffs - Legal 500",
+   "source": "Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemwtU2l3azh0enFPaUlHdlNmUWh5VVJDZzhJUGI0bHFWSk5qcGtPYk9MV0U0a2JUaTYtUEhLLWNWTDBJbFRVVGVoTERpbU5ZRVQwUlJyNUpDSlhUcTlxc3V6MWw3VUpONFR4MGp5QjFCb3VkMGs4aDd6V1hpRmRoNHptSVBHQjVLcExxWVNpNmFXc3RpaTV3NUsydEQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
   {
    "key": "usautomakershavepaid103billionintrumptariffscarbuyersfootedt",
    "title": "US automakers have paid $103 billion in Trump tariffs. Car buyers footed the bill - The Independent",
@@ -29,10 +41,22 @@
    "pts": 22
   },
   {
-   "key": "hasthetrumpadministrationusedaitocalculatetariffsmashable",
-   "title": "Has the Trump administration used AI to calculate tariffs? - Mashable",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41TERXWEl5OUY4Tzg1UnVLbV84OVc2eVNkOFEwQUh6ZS1ZRDhlRWlBa1pzSVFnTHNXMWVDZGxkTndEeVJxUEU3cXJnOG1fSnpqZXRndEZqdkpMalNncWRTMmR1R0JUdw?oc=5",
+   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
+   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRxaTROTkdRdkg1ZXl3WFdSMEtPQ2M3b0xZdTdtU0tUTUxFelBQTXNFTVp2dzVmLU1VSGZKWWxXZUNZd1pqcVdWT1F3LXJTa25qUDZ1aGFVdjYtcGgwYnVaUmEycTJzLU92OWNoWkhGTzBnU2J4aDExc20wU2NUUklWcDRSWmVhVk9IZ3poOVhLeFFKZ1pMMGxrUlZ1eFBfX0dtMk9ZZUV0aUhROVFrSnk2cVdUeDJX?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpscubastriketeststariffwarysoutheastasiaaftervenezuelaan",
+   "title": "Trump\u2019s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran - South China Morning Post",
+   "source": "South China Morning Post",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPcUNaWC1WaDVtQ0lmejJ1cTM2aGxlWTZHSjFGLXdyeXJ5U3RUOVJSZ25QaUxsQ2ViMXhNQ29CRnZ2UTVQdmhBWE9rR1pyRlhObFlMUjN6em54SnRjcjhmOUQyUUU3ZDdUeG1aRU9qendaUklCbF9BVHdncS1mSnd2QVd0MXNOaEFiSWtKMWJyeVdxN2FOdWNKNmRDVjhSSG54dzRJOVFrNHM0Uk9JeGhWZGFuVFVwNHF5bEF1aE45ckx0VzlhM01OTmhJbUvSAcwBQVVfeXFMUFZjclQ1bkVIeExtNmNpLTc0YzFSbVEwNkVJSU5ZSjdzWFlHMFg3UmE5Qlk4bnBaclE1QVVYdnhURDM2aTR6SDd3aE9qRDVnOFBVVzIwTml4bXlHcXZVcUw3NU0ta01UYTVqUk15MXFOcmhOSEd6Rk1Zdlg4UDdEQ21wTi1iUkNPbXdwbDhrQ2ttSDI1OVdqclB6Vi1SX242cHRLWGRaeUR6a0lJVjlTQ1lHc29MSExZMlFRc2hCbU5KZUVPZDREV3Z3MW1X?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,34 +89,46 @@
    "pts": 22
   },
   {
+   "key": "hasthetrumpadministrationusedaitocalculatetariffsmashable",
+   "title": "Has the Trump administration used AI to calculate tariffs? - Mashable",
+   "source": "Mashable",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41TERXWEl5OUY4Tzg1UnVLbV84OVc2eVNkOFEwQUh6ZS1ZRDhlRWlBa1pzSVFnTHNXMWVDZGxkTndEeVJxUEU3cXJnOG1fSnpqZXRndEZqdkpMalNncWRTMmR1R0JUdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "whitmertrumptariffscausedrepublicanlossesinmichigannewstalks",
+   "title": "Whitmer: Trump tariffs caused Republican losses in Michigan - News/Talk/Sports 94.9 WSJM",
+   "source": "News/Talk/Sports 94.9 WSJM",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmRSeGszOFd1bFl3aU1vX3NXYjVWZFFTa2xUM2FwcnFSblVhM0otcUlieG5yTTE2VXJyaVB6bHJrdFVFUDFWbnBGZEJudl9fSzZTQVlfby1qQUZmZDRHbU5CdGF3OHJ6Q3ZOUkFBY0RCQ0MtclBTMVlrTUtjVXhlRUFkamFGR0ZDYmFyZTl5T2JaaHFfZEE?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpstariffscouldntstopitusautobigthreeonvergeoffirsteverre",
+   "title": "Trump's tariffs couldn't stop it\u2026 U.S. auto Big Three on verge of first-ever reversal by Korean and Japanese automakers - \uba38\ub2c8\ud22c\ub370\uc774",
+   "source": "\uba38\ub2c8\ud22c\ub370\uc774",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLR3BtMFhNWUpjWnJXQWFaSXBBZF9QMVZCa0ZVclY0SGEyOHZoRk94SkxQeUVKTUl1TWVmbl9iSkgxQVc3QnNMYkRvUzI2TDZyTFZfWXdQTmY3V01xdkQ3cmQ1NjF2Ynk5bk1KMXdoOEc?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "marketseyetrumpscommentsoncubapossibleincreaseoncanadaautota",
    "title": "Markets eye Trump's comments on Cuba, possible increase on Canada auto tariffs - Modern Ghana",
    "source": "Modern Ghana",
    "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSzd6aWpYZ3pOcDhEazRPeVNGSjhTSks4OXlnMGFzRFdKWVBVTzZ4VzAtUmhYSzlIXzg1cXMtM01RWDl3ekhHSWpTR2x2emlGSlh3ZjhGd0VlVExobzBF0gFcQVVfeXFMUFQ5MHFybURMRFBTWHM0X1FGUjRDejNGajN4ZWg5V21FSDBoaUhZSmQ5TjJIUHZ0OFBVeEktSVBZZmtuZVFTTTlPZUpFamZCNmMySDdUb2M1d0R6M3A?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsautotariffsareontracktotop100billionautoblog",
-   "title": "Trump\u2019s Auto Tariffs Are on Track to Top $100 Billion - Autoblog",
-   "source": "Autoblog",
-   "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPemp0bDZKdU1WdWZtcGtWaE1POWJjM0NtWDJ2SjFrdlRyaUZkYUxkby1RdXFIQVVGSm1HTzc0NFNLMWwwNDB0SWJ2dHNJYmZiNkFJUDJMT1VneU9nRktMT0k3XzM3S2dCLWg3WnNEcVk2T2pYMmFMRnlxTGlxbnJ5VndqekxkRExz?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "commentaryhereshowcanadianpolicymakersshouldrespondtotrumpst",
-   "title": "COMMENTARY: Here\u2019s How Canadian Policymakers Should Respond to Trump\u2019s Tariffs - Fraser Institute - EnergyNow",
-   "source": "EnergyNow",
-   "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPTGNJbmEyeEc1WndtLUxoMlZpZzlHSUdvaVhzUXZrZC14RVNnd2lKeUhGUTVCeFJ4ZEQzWkNUZUQ4ZDRmNTYwbEJsVDFGWVJDNHNSakpIcHdPempNaTRxVGh4TkJtSjQxNWtYRVUzamp2LTAtc051cXA5RFRBMzZINTBIN3RSZjBLZGlxNTAtSXJBVDRmeXNkQU94c3duX1Y1TGxKOW5sdGI5emduOUszMFBaZUVxUzdNZXNxRGVsSQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -163,10 +199,10 @@
    "pts": 20
   },
   {
-   "key": "tougheruschipcurbsputwashingtonandbeijingstradetrucetotestcn",
-   "title": "Tougher U.S. chip curbs put Washington and Beijing\u2019s trade truce to test - CNBC",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE54TnFtNXc2MFhSUG4waFh4QTl3MGJ2SEJTYl9tV0tXX1NDX3NKdnM2emhmOEdLNUpsTTRXNlVwSkt4NlBpNFZlclBjemtJWmp3VVc3NGtCcmlQdzVubTZDY3Z2OEMxWGFFREZvMFZ3Y9IBdEFVX3lxTE5SUUZ3M3hFTXB5czhaaTRuVnlSVVdEXzh6WER4OGdpQTNIOU9GdHhWbEZ6OGJLREY1Slc0Zl9keDJPcGhmUXZEN3FaanRXYzE4NG9sZWtzSGhpUXJDYTNpZjhDbGJKOU1JOXhSS2M1Ymh6Y1I1?oc=5",
+   "key": "howchinasillicitnvidiachiptradeintersectswithitsaiindustryfi",
+   "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry - Financial Times",
+   "source": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
    "themes": [
     "semiconductors"
    ],
@@ -187,24 +223,12 @@
    "pts": 12
   },
   {
-   "key": "uslambtarifffightwhythepushdefiesmarketlogictheweeklytimes",
-   "title": "US lamb tariff fight: Why the push defies market logic - The Weekly Times",
-   "source": "The Weekly Times",
-   "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxOTlI2N3o1S2d5UXEtTFlYWEVQcFdSZUE4VlgyRFhDNTZ3Mm9pdmlrUmo1Z2xZRjRqTWJjYTE1aWNlZGRaUE5feVpmVzRyODVxZXJzMDlKODJHQjdlbi1sUDRCTktmb04xZjQwT0NUZlgwTEZwbzJBekxuT2VmTV92SmZFd05EX05XVkZ0TDFSSUpTSXV0MUpFZjdWdXJpVk9UN21zUmpFb2o5dGZJRmtRTmhUbkxIX2pra3JFVGh0RlNhbS1OVWFYaGlsRzRkR3Q4T0c3R0Vud1E1Q0VDSjNMcTVVbl9xTl9pcHRDMW1CT2N6Z2RNdVE?oc=5",
+   "key": "electroopticsystemssharesease1inmorningasxtradeasdefencecont",
+   "title": "Electro Optic Systems Shares Ease 1% in Morning ASX Trade as Defence Contractor Trades Below 52-Week Peak - International Business Times Australia",
+   "source": "International Business Times Australia",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQZDJ2Z0QwcHV5N1J2cHF0TWRBZ1hUZGpNZEFadXhidlVEaFYyNWowdUNPdHpfTGZabHRscjJFTGpYaW9RS3J6MEdWUVFubDdka1I2ZzRkejZFQTZWZDhuOHVuVlYwZnRmNnBsNjI4RnpoYndjRUtRSUhPbmhjVWlmc1pteVU?oc=5",
    "themes": [
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "usandchinasecuretradetruceextensionstavingoffdamagingtariffw",
-   "title": "US and China secure trade truce extension, staving off damaging tariff war - Shipping Telegraph",
-   "source": "Shipping Telegraph",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOV3AybWRhVG9VSVh5bjViVUgwZDM2X1FiRWFLMEpBeEJiazlmaFZwQ0d3WXVKTDdudkVTTjRyV0YwWl92MTVlbmoxTnlKUFhUdGlBeWRXandXNFZhbk9CZjhSanZSSXlZdW9JR0ZTZ1RTRC0za0gtYS03YWFmYUxwZnJ0Ump3YkFqWU1IV2xyd3ZhY2Q5dlBCOHdaOGVUc3hnWEFPN05IQjcyUGZPdlhmX2NyX0p3MzVwUGg0?oc=5",
-   "themes": [
-    "geopolitics"
+    "defence"
    ],
    "trump": false,
    "trusted": false,
@@ -221,122 +245,98 @@
    "trump": false,
    "trusted": false,
    "pts": 12
-  },
-  {
-   "key": "papershellawardedfourthcontractbyswedishdefencematerieladmin",
-   "title": "PaperShell awarded fourth contract by Swedish Defence Materiel Administration in 12 months - Arctic Today",
-   "source": "Arctic Today",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxQMTE0XzlvX18zZ1NsUm9lU2JOaGhnQWg2R2JLaDcwWFpPaGhGbXJkTm9kU1ZyZTBMTDZYdURtVzRQU3BTbWFZQkJKWmJpbTh0QkxsYkJ2MkhLTERTTjY5VlBreHpqV3YyamRHMGthOWtpX2VaV0IzTll5Vm82ck5iYmZPaEx1djUxWm1WOWZtanpSd2M1YmZSd0NrU0RXT01LdEtzZUFmdjZKQ3hncWd1V0lmaFNWcFBoUjMtRzVpMHhIeXZEU1BRZ20tdWxRZzVBdWlnSk9vd1RraUZC?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
-  },
-  {
-   "key": "hanwhasystemswinsfollowonproductioncontractforcheongwanglase",
-   "title": "Hanwha Systems wins follow-on production contract for Cheongwang laser weapon - Janes Defence Intelligence",
-   "source": "Janes Defence Intelligence",
-   "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxOQTQtTnFhZ3d6dUhlWmZMMGV4ck54QTNpUnQ1cWViMHRmVXUydHFVVkRaeXMxM2p0ODJQUlFrZWZEUVhORWlxRDZfOEh1VXFDR1Fic0xUNENWVkZQYi1wbG5ZVzdjNEdfYnNoNzlLU1NzWUNlX3hOTnJ0VFpGMXhHN0dmQnRXMTF5czk2SlJqUkM2MnJVZ3NJRDJSY3drR3hsbUF5V3FEZ3d5LTNVVndYU0ViM3dhVER5dWU2RFFpZnE0WjB4eGlNZVhjREpvdnBIelluR21xLVFjVEtxRS0xcDNFbHFGQQ?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": false,
-   "trusted": false,
-   "pts": 12
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 44
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 53
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 267 min old)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 72
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 267 min old)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 64
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 59
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 63
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 267 min old)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 66
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 57
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 64
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 70
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 42
-  },
-  {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 82
-  },
-  {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 57
-  },
-  {
-   "sym": "IVV.AX",
-   "why": "volume not confirmed (0.0x normal)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 72
   },
   {
+   "sym": "TSM",
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 57
+  },
+  {
+   "sym": "SPY",
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 92
+  },
+  {
+   "sym": "QQQ",
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 68
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 188 min old)",
+   "score": 65
+  },
+  {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 267 min old)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 64
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 59
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 64
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 267 min old)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 64
   },
   {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 267 min old)",
+   "why": "stale quote / market closed (last price 678 min old)",
    "score": 55
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 267 min old)",
-   "score": 81
+   "why": "stale quote / market closed (last price 678 min old)",
+   "score": 90
   },
   {
    "sym": "WDS.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 51
+   "why": "stale quote / market closed (last price 188 min old)",
+   "score": 90
   },
   {
    "sym": "STO.AX",
-   "why": "volume not confirmed (0.2x normal)",
-   "score": 71
+   "why": "stale quote / market closed (last price 188 min old)",
+   "score": 55
   }
  ],
  "paper": {
@@ -350,7 +350,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Wed 30 Dec 2026 12:26 PM AEDT",
+  "last_scan": "Wed 30 Dec 2026 07:18 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
