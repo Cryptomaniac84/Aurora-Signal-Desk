@@ -1,9 +1,45 @@
 {
  "mode": "LIVE",
- "generated": "Wed 30 Dec 2026 07:18 PM AEDT",
- "fx_audusd": 0.6481,
+ "generated": "Thu 31 Dec 2026 03:22 AM AEDT",
+ "fx_audusd": 0.648,
  "signals": [],
  "events": [
+  {
+   "key": "trumpstariffshavebeenabjectfailureinachievinganygoalsexperts",
+   "title": "Trump\u2019s tariffs have been \u2018abject failure\u2019 in achieving any goals: Experts - Al Jazeera",
+   "source": "Al Jazeera",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWVOWXE3UVl2RzQ3N05qbGMxcGJCeTBhLWdvRVJBOTJLMzk3bU9JU0lGN19vZE9GUEE4Tmo3OHFacG0zdVBEM0RScDhEOTJvZEYwVkdXd2w2VHpyU19uWWJ5QlM4TzdmTHpmMU0tQTV1TV9DdDNzNHgxVXF0dzVZQXVfUXpxUFpCYzlrMXpmQkM3ZXp3MmhLU0hBREQ1MU41bDVUOV82WFc5ai15REt1WWxqalk2QdIBuwFBVV95cUxPbTl6OWZyMnctXzVySEtTOXlTdWR4d2otWERwYUhQR2liSnJRUlk3dnNqQTFBeHB1VzROTkZVOHY4X1NYWi1XMUotMXhsdlpOdU96ZG5XVHR2TGRvRWp5R0hkZkhqay0wOG5EVXhtV1kwMzZMRFVGeU1tZDc4VUlZOVpKRUk2WkhuLWV6dC1lUDMwamphbjFSRzJaSGh5bWtfQzlCQmJyNWpNOFdFLVM1czFBWnlxOXNDbEFr?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
+   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
+   "source": "EnergyNow.com",
+   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRxaTROTkdRdkg1ZXl3WFdSMEtPQ2M3b0xZdTdtU0tUTUxFelBQTXNFTVp2dzVmLU1VSGZKWWxXZUNZd1pqcVdWT1F3LXJTa25qUDZ1aGFVdjYtcGgwYnVaUmEycTJzLU92OWNoWkhGTzBnU2J4aDExc20wU2NUUklWcDRSWmVhVk9IZ3poOVhLeFFKZ1pMMGxrUlZ1eFBfX0dtMk9ZZUV0aUhROVFrSnk2cVdUeDJX?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "canadiancarmakerscautiouslyoptimisticthattrumpwillholdoffont",
+   "title": "Canadian carmakers \u2018cautiously optimistic\u2019 that Trump will hold off on threatened Jan. 1 hike to 50% tariffs - Toronto Star",
+   "source": "Toronto Star",
+   "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxPNjh2MnQ0N0JEazBtLWYwOGdVdXJJVkwxZmdicVVOSDlVQUozaVU4MlZtWnFVZDF0UDdGV0FVMGFnemdubUstcGxvejNyVUl1alYteGxsZGxFVU9sVERuVlZ2T1pWSUlmdmpWdkt6d3BaN2dQOHlycDB2Zl9RM3lMRC1HVWNfTXJheVZsTjdHLWRLR0NmUTFOZ0lLRFVIdWVyUGJfVi1TUFk4V0thamRqTGd0RWR4OGV0YmJpQlNjRi1DbVJ5MlFyZWJPX2gwXzZhWVhZei1STkJnVTJyWUFBeWpxMXV0Zmt3RXJwUjZCUkxha0dzOEp0N3NHS3pNU2U1aGJRQ0Z3YzNRNHplUFowREdBN3c3UQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
   {
    "key": "trumpsplanbfortariffslegal500",
    "title": "Trump's Plan B For Tariffs - Legal 500",
@@ -41,18 +77,6 @@
    "pts": 22
   },
   {
-   "key": "trumppauses50tariffsoncanadaastradetalksadvancekeystonexlbac",
-   "title": "Trump Pauses 50% Tariffs on Canada as Trade Talks Advance \u2013 Keystone XL Back in Spotlight - EnergyNow.com",
-   "source": "EnergyNow.com",
-   "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdFRxaTROTkdRdkg1ZXl3WFdSMEtPQ2M3b0xZdTdtU0tUTUxFelBQTXNFTVp2dzVmLU1VSGZKWWxXZUNZd1pqcVdWT1F3LXJTa25qUDZ1aGFVdjYtcGgwYnVaUmEycTJzLU92OWNoWkhGTzBnU2J4aDExc20wU2NUUklWcDRSWmVhVk9IZ3poOVhLeFFKZ1pMMGxrUlZ1eFBfX0dtMk9ZZUV0aUhROVFrSnk2cVdUeDJX?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumpscubastriketeststariffwarysoutheastasiaaftervenezuelaan",
    "title": "Trump\u2019s Cuba strike tests tariff-wary Southeast Asia after Venezuela and Iran - South China Morning Post",
    "source": "South China Morning Post",
@@ -65,22 +89,10 @@
    "pts": 22
   },
   {
-   "key": "trumpsnubsaichipcurbscallstaiwanpartofchinawhatsbehinditalja",
-   "title": "Trump snubs AI chip curbs, calls Taiwan part of China: What\u2019s behind it? - Al Jazeera",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNQk1WNDhVYXlNUjVLQTkySHlhLVhEaWRVTm1LM2lJNHVFaDlpOHhZSGVqYVZTQWpKaUwyTkV0SjJGajk3RGhqLTZfZDZwZHdOQ1VfdWlmampUS1lidkxqN19PQno1ODNxUnlma1hEb3hOQXlhN3M2S2dxc2syMHdQVHhmZUdrck95MWE2VlNiZkc5eVNvbHpmakY5MnZEemlTTjhtNnp3LWE1bmQwS1Uw0gG0AUFVX3lxTE9WS2pwejFsNm9fSkRiQ3FYajlaUDB1YnpjVGhOS0hkWWxtcVB0Q3hFemRfQ1NnNzluLVFkQW5qVXJ0LXBfSTBlWWVjNDczaEpTRVI3aVZRVk4tNWhiZTlzbDlzUEVpVkRWdjVnSEdKQ2tWTnhaT1ppWUI3eDRYRGNTN3N5dEIzWFVJT3dlM2U0b2NjX01obXlYN0kzTVUzb1ctMjduaDZHeHJya3cyb1loM0V2Qg?oc=5",
-   "themes": [
-    "semiconductors"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "congressoverrodetrumponepsteinitdoesntmeancanadiantariffsare",
-   "title": "Congress overrode Trump on Epstein. It doesn\u2019t mean Canadian tariffs are next - National Post",
-   "source": "National Post",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPeTA2WDFLN1dHMWloX2h2Z1hLSVBtdGxoeFBVd0k1djJoZUp0YmdYYjJBNXlqVXVXb1hWYllHR1BDUHdtZDgtcjRXQ2lsVW5qeVRvZzRxV3NWRjFud1lXOGJ2WERRSGJnb29Na2ZtelFBa0x2eV9yWDFVZ3lFcXRkYmhnOTZ0M1JlTUxvSDludVk1MWpNZkkydmJNTWNzWHgtM3A0Mm1yMmxrZw?oc=5",
+   "key": "fedeliplansustariffblitzastrumpsautodeadlineloomsyahoonewsca",
+   "title": "Fedeli plans U.S. tariff blitz as Trump\u2019s auto deadline looms - Yahoo News Canada",
+   "source": "Yahoo News Canada",
+   "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8wcVFFMlRhNEZ5MTdDOHNoTUFKbXB0Q3VWUUFDQkNPTmZiMl8taTNsQ2QwYVlpNXp0cHV1aTg3SElhT3Z4V1lXdnIxVlJMT2FwdVU0NXZicUpOZXllVWFHMzdLQ0t0T3pFSkY2NERRTko2dXRtOVRv?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -89,10 +101,10 @@
    "pts": 22
   },
   {
-   "key": "hasthetrumpadministrationusedaitocalculatetariffsmashable",
-   "title": "Has the Trump administration used AI to calculate tariffs? - Mashable",
-   "source": "Mashable",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE41TERXWEl5OUY4Tzg1UnVLbV84OVc2eVNkOFEwQUh6ZS1ZRDhlRWlBa1pzSVFnTHNXMWVDZGxkTndEeVJxUEU3cXJnOG1fSnpqZXRndEZqdkpMalNncWRTMmR1R0JUdw?oc=5",
+   "key": "cna938rewindstocktaketodaytrumpannouncesthendelaystariffsasi",
+   "title": "CNA938 Rewind - Stock take today: Trump announces then delays tariffs, Asia market outlook - CNA",
+   "source": "CNA",
+   "link": "https://news.google.com/rss/articles/CBMi-wFBVV95cUxQNWt6Yk9GT3JNSEtHODV2ZEpWS1k5S0N3dFBvWjBYVTJzemQ4Q25FZ3F6TFJSUU5qOXRXam9CU1NJODJrTS1kdXppWlczTENmblJ0LTd3ek1CTjFKYlFRRDc0WnMxLU5zRFZ5Uk9GRDVYalZhOFEyckR5UzdjLUVUNnZlVTJvcHlsdGxXZFNzalRTYmxLRlRrRGFnRTFFUkFFMkJVQmxRY3NMVlp0MWtzVnJDQTBlOTZ1bnN5VlZaNmxWQzFjUDVHNWpGMU81dmppbTFacEVDN3RTUTAxSXF5ZDdxMHBfTDIySU55cV8teUlLdEktODRhNjladw?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -101,60 +113,24 @@
    "pts": 22
   },
   {
-   "key": "whitmertrumptariffscausedrepublicanlossesinmichigannewstalks",
-   "title": "Whitmer: Trump tariffs caused Republican losses in Michigan - News/Talk/Sports 94.9 WSJM",
-   "source": "News/Talk/Sports 94.9 WSJM",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQTmRSeGszOFd1bFl3aU1vX3NXYjVWZFFTa2xUM2FwcnFSblVhM0otcUlieG5yTTE2VXJyaVB6bHJrdFVFUDFWbnBGZEJudl9fSzZTQVlfby1qQUZmZDRHbU5CdGF3OHJ6Q3ZOUkFBY0RCQ0MtclBTMVlrTUtjVXhlRUFkamFGR0ZDYmFyZTl5T2JaaHFfZEE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpstariffscouldntstopitusautobigthreeonvergeoffirsteverre",
-   "title": "Trump's tariffs couldn't stop it\u2026 U.S. auto Big Three on verge of first-ever reversal by Korean and Japanese automakers - \uba38\ub2c8\ud22c\ub370\uc774",
-   "source": "\uba38\ub2c8\ud22c\ub370\uc774",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFBLR3BtMFhNWUpjWnJXQWFaSXBBZF9QMVZCa0ZVclY0SGEyOHZoRk94SkxQeUVKTUl1TWVmbl9iSkgxQVc3QnNMYkRvUzI2TDZyTFZfWXdQTmY3V01xdkQ3cmQ1NjF2Ynk5bk1KMXdoOEc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "marketseyetrumpscommentsoncubapossibleincreaseoncanadaautota",
-   "title": "Markets eye Trump's comments on Cuba, possible increase on Canada auto tariffs - Modern Ghana",
-   "source": "Modern Ghana",
-   "link": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE1iSzd6aWpYZ3pOcDhEazRPeVNGSjhTSks4OXlnMGFzRFdKWVBVTzZ4VzAtUmhYSzlIXzg1cXMtM01RWDl3ekhHSWpTR2x2emlGSlh3ZjhGd0VlVExobzBF0gFcQVVfeXFMUFQ5MHFybURMRFBTWHM0X1FGUjRDejNGajN4ZWg5V21FSDBoaUhZSmQ5TjJIUHZ0OFBVeEktSVBZZmtuZVFTTTlPZUpFamZCNmMySDdUb2M1d0R6M3A?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsthreatenedautotariffscouldbedelayedindustryanalystsays",
-   "title": "Trump\u2019s threatened auto tariffs could be delayed, industry analyst says - AM 800 CKLW",
-   "source": "AM 800 CKLW",
-   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNeVhNUE1NcUtJSkF3QXRNTTkzZnFpUjZtZzV2YkxlSlp0QnJ3OHd1NS1kTFltanVxZXpnOHhmdFdOamFPcGNybTY3b0d1WGV0UkVQZTFqcTQ0Tk9hbTVtTkdGVklDQldGNm5IWGpYcWIycURLUWJmdHk1eW1Gc1NCZ1RjaHg0S1Q1dEhzRE9ob19HbDJMTFdLSERZMXRod1Q4djRN?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumplikelyviolatingconstitutionwithtruthsocialpostsfedtowal",
-   "title": "Trump likely violating constitution with Truth Social posts fed to Wall Street, judge finds - The Guardian",
+   "key": "trumpprobablyviolatingconstitutionwithtruthsocialpostsfedtow",
+   "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds - The Guardian",
    "source": "The Guardian",
    "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
    "themes": [
     "rates"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsayswillnotaccepthighoilpricescrudedipsednewsnet",
+   "title": "Trump says will not accept high oil prices, crude dips - Ednews.net",
+   "source": "Ednews.net",
+   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxONHJ5OUJWaEVkcC05SVViaDNPa0kxYUNJbkkzbWw3eUJSd0RYcHplN2tfeFZ0UmdyRW5McklwSkl5ZUc1eXpxSFVyVFdwVU11enQ4V291QlZYb0hqUHlwRUV4b3lISlBKOHppUzlGU2hNNmpXalFqR0tvQlBVMjRpMEJ3?oc=5",
+   "themes": [
+    "energy"
    ],
    "trump": true,
    "trusted": false,
@@ -174,19 +150,6 @@
    "pts": 22
   },
   {
-   "key": "commentaryfedwinswarofindependencebutbrickbatskeepcomingreut",
-   "title": "COMMENTARY: Fed wins war of independence, but brickbats keep coming - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPZWRnMWFPVVFubm56WFdEM1Fvc1lrTWRvalpiMjdXV2NSRkNWYlgzRUF5ZG9DNGpYT0N3NDNBaDlIQ2p0bHVaQ1Y4TDlXUVFualBvWl9GMVY2dWNIWVJuZ2MyOXNWdHozenZOSUdJSGFPZUhKTElwVE5DNTV2aEtfeVdXcGxtVURubGdTOXg0cmpYQ3dUUkx5OUNJRHQ2aERpMWZzV0FOM25QbUlYMEFneTM0MmxrZDF6SWZEYk9fdXhpMS0xU0E?oc=5",
-   "themes": [
-    "rates",
-    "geopolitics"
-   ],
-   "trump": false,
-   "trusted": true,
-   "pts": 20
-  },
-  {
    "key": "commentarychinacouldrescueoilagainin2027opecmaynotwantittore",
    "title": "COMMENTARY: China could rescue oil again in 2027. OPEC+ may not want it to - Reuters",
    "source": "Reuters",
@@ -199,24 +162,24 @@
    "pts": 20
   },
   {
-   "key": "howchinasillicitnvidiachiptradeintersectswithitsaiindustryfi",
-   "title": "How China\u2019s illicit Nvidia chip trade intersects with its AI industry - Financial Times",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOZWtkOHJwSEowNWpXT2pwMWtubENRM2dpb0t4eVZrSWViZTBJbFgtaGlYNkEzMzhtd0xOMTdFM0xnRFY3cnVEZ2Iyb1daSHRVLXhaVUlsSXBDMG05R2Z2MXlRT21GMldmZFlEOHdNQnl4a081VFI2OUdXSHVtQV9XdS05QnA?oc=5",
+   "key": "turkishdefenseministrytorecruitnoncommissionedofficersandcon",
+   "title": "Turkish Defense Ministry to recruit non-commissioned officers and contract soldiers in 2027 - ssbulten.com.tr",
+   "source": "ssbulten.com.tr",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPZmpZeW1mUFJhcmhNSklrSnZZUWZuUHlENkdsZ0lvWWpCNHVvaFpuaExaa0pDc1p5Z0g5eG4xUWtKNzBoekxpeDVDYV85ZDdsVWl5eVRJUzlQTFRBeF9yRG03UUt1aWtoV3ZjWlJ0Q1VPbUx6UnZOVm1OMVE0bHFwZEh4VmJqa1pUUVl0bkdLM1ZpeVhrVnhwSlJtYmtXMGExbXVUN2hsczFDVmNOa25jUk0xRmhrVHd5Z19MSEM1RF90Si00ZmdVZWVGMVlyaTZLWTB2aA?oc=5",
    "themes": [
-    "semiconductors"
+    "defence"
    ],
    "trump": false,
-   "trusted": true,
-   "pts": 20
+   "trusted": false,
+   "pts": 12
   },
   {
-   "key": "newyearbringspotentialfornewtariffsrecyclingtoday",
-   "title": "New year brings potential for new tariffs - Recycling Today",
-   "source": "Recycling Today",
-   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQc0szdzk1RmNsd0luaDhEaWQxUHFoS3BfekdFZzZLZlhQRVNfSXYxVWNiSDNhOXo4eGhaMWlLRHUxVDA5SGJVMEpfUTViVHJsdm10S1UxZExJZXM0M3RzaC1HVWYwNG1XWVNibFpJUVhqaUd0VTRVTEVKb2RJOGJoNDlvVDFRWF9yb2JPeGxhNElBTEh6QTdCTUhMd3NDTGVTUnFZYnY5eGpaUQ?oc=5",
+   "key": "romaniasarcticstreamsigns53mlneurodealwithdefencesectorclien",
+   "title": "Romania's Arctic Stream signs 5.3 mln euro deal with defence sector client - SeeNews",
+   "source": "SeeNews",
+   "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQb2ZkeHFJbXZRQlRiek1aYlV0bmVjUVBvcGxHZ0tsWDFUdGZZenFGSE9pMXdlWmdMWl96TnlncW5Pb1B2cGMtMzVsRzBuZjQwcndkNHg4MEFxb29RZFNEbnhTZmw2THhwM1pOOXhzNEQ0Vkk0NHRGRUdNYWxYWUxHZC1ZaDRBajJBbFlOMVB6T2tYZUJKdTc2VDRDM3VFR0ExQTNHMU1LMVJyUQ?oc=5",
    "themes": [
-    "geopolitics"
+    "defence"
    ],
    "trump": false,
    "trusted": false,
@@ -235,10 +198,46 @@
    "pts": 12
   },
   {
+   "key": "zodiacwins659mcontractforriverclassmissionboatscanadiandefen",
+   "title": "Zodiac Wins $65.9M Contract for River-Class Mission Boats - Canadian Defence Review",
+   "source": "Canadian Defence Review",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPYXZGanVNTWtaTmNiUzhNQTRPZ0g3dU56bl9rd3h1LVhXaUh6cFIzbnNpd2VWUDluV3Y2SDZyWnhyQW9JdUV2T3JlblNKX0l1R2xQSlNwNUN3bVJvbVBySmpzbi1lb01jNlo4TWtZOGNsRzVLSHprb0ZteFVvSElyZHAtQ3hjY2x0amJjS3Q1SHZ1SW1QTUE?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
    "key": "iselectroopticsystemsholdingsasxeosfullypricedafteritsnewdef",
    "title": "Is Electro Optic Systems Holdings (ASX:EOS) Fully Priced After Its New Defence Deals? - Simply Wall St",
    "source": "Simply Wall St",
    "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxOVENySWl4SWgzOVRiVXkyNmNiSXpLODJ0c18yV1FtSHhqR1dCQ01jQjFHUG14X09DWHdWWTdpNlp5aDlLcm55VU9ha1VwRHM2SXhuSFNnempUUkdyTU01TXgtZEVSUlA5RXpFR2ltM19RNk1ia1dPTV9FVElSX1l5NzVranZ6UENWdU5tbkZqUWNsUHoxSUcyT0ZUak9JRmtMd1dzUGhCSE5xd0NFZC1hcG9LRlktVHlqNENfVXlOWloyMDRzTWprNkxaVkhKVEt4R3lGZU9NRXBQTHNlazdwN1RXYlRoZlAtNDVsX9IB8gFBVV95cUxPT01XaGpuenF3RWUweGd4LWNwM1I2T1NuZG41WGxkT1h1UkR4Q0ltQ2stcjFMb2dSRkpnR25OV2VoNWhOZ3h4SnpqS0hLODFReG9UQ0NEUzh0QkdReHF3QkU5VTljT0tTWFd6eE1kSnNfMVNUUTJpTWd3U2ZEMUlscDktNHRBRDRuakcwN0VmYTdoXzNEWGxoaUxwa2V1WTJVT0VBYWtnVFpmel9jM1BCdTBaZFVZaEJQaVU5ak85SHc5S29XZ1VWRTlmVHBIVFAtaW1Ydkh2b1lxNUMyVGptSmJlcDNMOW5yRFItXzJZTW1pZw?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "kierssharepriceralliesasitwinsa600mdefenceinfrastructurecont",
+   "title": "Kier\u2019s share price rallies as it wins a \u00a3600m defence infrastructure contract. Should I invest now? - Yahoo Finance UK",
+   "source": "Yahoo Finance UK",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOSlJVYi1TR2ZWeXc4eUEwSklQMnQ4SVEwQms2dGFxMEFwMFZzUjhHTWJPaldabnZYZTdYREdiUzAyTkNwSjF4NG9ERmIwd1ItaVo0VUFNQ3ptTGJYeTZSVmZtRUJuZWNpYWhCVnU3LU9rOGUxTWNhME9HbTR3ejBpM2J2b1U?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": false,
+   "trusted": false,
+   "pts": 12
+  },
+  {
+   "key": "royalnavytobuymorethantwentyminehuntingdroneboatsukdefencejo",
+   "title": "Royal Navy to buy more than twenty mine-hunting drone boats - UK Defence Journal",
+   "source": "UK Defence Journal",
+   "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOQlFpVjNVX0JSVmg1ZUEzei0ybzBiSUZJSjE0VTJ2NlFqRUVBb3FiWGRLQ1R3T09sbzk4amRKWmNFeHdUSTN5d01pYkF2aURBSUxGQ05SQWZmZXdDbC10bUVtcG5XQTM5UVFreXBMR1NrZi0wUHZoaV85MGRHR1BUMU1tdDlPZmkyYmdpSGNDU2xCMGJmNjU4?oc=5",
    "themes": [
     "defence"
    ],
@@ -250,93 +249,93 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 53
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 40
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 72
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 38
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 64
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 38
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 63
-  },
-  {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 66
-  },
-  {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 64
-  },
-  {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 72
-  },
-  {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 57
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 38
   },
   {
    "sym": "SPY",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 92
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
   },
   {
    "sym": "QQQ",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 68
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
   },
   {
    "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 188 min old)",
+   "why": "stale quote / market closed (last price 672 min old)",
    "score": 65
   },
   {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 64
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 64
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 64
-  },
-  {
    "sym": "XOM",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 55
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
   },
   {
    "sym": "CVX",
-   "why": "stale quote / market closed (last price 678 min old)",
-   "score": 90
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 59
   },
   {
    "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 188 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 672 min old)",
+   "score": 92
   },
   {
    "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 188 min old)",
-   "score": 55
+   "why": "stale quote / market closed (last price 672 min old)",
+   "score": 57
+  },
+  {
+   "sym": "LMT",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 39
+  },
+  {
+   "sym": "RTX",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
+  },
+  {
+   "sym": "NOC",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 40
+  },
+  {
+   "sym": "NVDA",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
+  },
+  {
+   "sym": "AMD",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
+  },
+  {
+   "sym": "SOXX",
+   "why": "volume not confirmed (0.5x normal)",
+   "score": 40
+  },
+  {
+   "sym": "TSM",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 39
   }
  ],
  "paper": {
@@ -350,7 +349,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Wed 30 Dec 2026 07:18 PM AEDT",
+  "last_scan": "Thu 31 Dec 2026 03:22 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
