@@ -1,14 +1,28 @@
 {
  "mode": "LIVE",
- "generated": "Thu 31 Dec 2026 09:06 PM AEDT",
- "fx_audusd": 0.6487,
+ "generated": "Fri 01 Jan 2027 04:52 AM AEDT",
+ "fx_audusd": 0.648,
  "signals": [],
  "events": [
   {
-   "key": "copperjumpsaftertrumpimposesnewtarifffinancialtimes",
-   "title": "Copper jumps after Trump imposes new tariff - Financial Times",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5OdEo1MXdzVUtzOUVOVUFmeEN6ZlZSbllHT3RxOHFKcUlaTDJtenIyTWV4UklwUzRyaUlwTExaMHNXd3h6QXd4R19rVDZJRXdYX3FOZ1hrOWNIRFdneXpjZDdKU0VDampiSWNIU3NXNUQ?oc=5",
+   "key": "oilandcopperjumpastrumpimposestariffsandiranspeculationgrows",
+   "title": "Oil and copper jump as Trump imposes tariffs and Iran speculation grows - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNWlWNlRCQmtCM2ZVcUh1UXFremZKQUFPVk5DUHBBOTVWVnp6QkR3TEpsdmFmc1JNR3N1UEZWV0hPcnRYQlhKVTYyTUI1ZXNFVEVETXdrZnhXcEpONWJtUVJrSnlnZ3FsaVB1eVR4YVJrUmNPSEhVU3BValJTOVB4ZlQ4bw?oc=5",
+   "themes": [
+    "energy",
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "chilevowstoraiseconcernswithusovertrumpscoppertariffsbloombe",
+   "title": "Chile Vows to Raise Concerns With US Over Trump\u2019s Copper Tariffs - Bloomberg.com",
+   "source": "Bloomberg.com",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQWmdNaFo5cVdTQUJBcFdfUGdFWXZwUE1ObFJNdGFDX0dXenhqT09rYkVoX2tScHpFYnBMaDR4bEhNUk52S2U0M2U3ZGF4VUR5Y1JZdW51SjliUnVpU2FfUUVpMFFENkFZdnRBNlUzTDdaRWNuUUNiMmprZV9aMG01VDR1WjBHdlp4b0s5Q0NPOFA2aVpkUlNDZDVnanNKbjBjclQ3LXEzTlhISGNHTVJLdXo3a3FsZw?oc=5",
    "themes": [
     "mining",
     "geopolitics"
@@ -18,10 +32,23 @@
    "pts": 30
   },
   {
-   "key": "bullyfeuderuptsbetweentrumpandontariosdougfordoveruscanadatr",
-   "title": "'Bully': Feud erupts between Trump and Ontario's Doug Ford over US-Canada trade war - ABC News - Breaking News, Latest News and Videos",
+   "key": "coppersurgesaftertrumpimposesnewtarifffinancialtimes",
+   "title": "Copper surges after Trump imposes new tariff - Financial Times",
+   "source": "Financial Times",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPb1M1OUVWb2VEVXRRVGJzUnVsaWpaeUV5eVVwVFNKaWZPZ0JIenVLeHg4ZUdQOFUxOUU1LW11R3QtZTBpNm5IX2UtRldOZ3RIY2I0YXNGUDBTZmQ0M2x0LVBXcHFQa3FOaUpMV3B4X1BJMjI0al8wWEtwc3Q5REttbXZfb2k?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "somerepublicanlawmakersskewertrumpsbeefimportsslamcanadatrad",
+   "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News - Breaking News, Latest News and Videos",
    "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxORng2eU5QQWk1a21qSHlmMjZGR1ExSDh6NXAyNW1HZkd3ZE9HWl81SFRyT0xEcjJQTVg4bFBoT3ZMekNwN3pHd1cxZXBvSndhRkpseFZOM2hpalJidkd4VUl6bUpuTHN6cFgzUkszSVdzeFdLYlZ4NTJ5TFozNWYxdG5sWVhYaVJSN1hydWk3RzlERE1HNHVGUNIBngFBVV95cUxNWmljYjB6Vms3NUV3Qzg0MWxQcUo5VFI2RzFTTzNmSmhYM0VMODlDTjhfT19uaXhaOVM5azhnNXlJTEV3aFk5M3NWdnFxaEZsRVV6VzdGbGdpeEF6UG84cS1kNFVNT01oN21SODg3ajZ1SzdYZVozd2RuczViT3VGeUtTYjY5TmpqVV9YLWFtZTBJd3JpVENwVGM4c21WUQ?oc=5",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -30,34 +57,113 @@
    "pts": 30
   },
   {
-   "key": "usairlinesurgetrumpnottoimpose10tariffsonimportsofbraziliana",
-   "title": "US airlines urge Trump not to impose 10% tariffs on imports of Brazilian airplanes - Reuters",
-   "source": "Reuters",
-   "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUFNvLXNaQkNxdTZRbkpQNkVZMlZ1OG1Od0FKTGtZbUJGX2ZZWVB5QVdfTHdtR3ROMXN1REpmZ2loaUEwV2xMVFRLTUJ3NWFzOVE5TVl3MmM0eWR3TktORHlYMDZBZjJacTNUcTRza0ZjdGI5UnJKM2dNWEE1dnRZUmpXVDNaeTNkX2FFT3g3OUNzQk95eUh6S1psdFlZS2xjU1FxalBzOWktUjEyMkVITW9PSjkyLXExdGkyVDhWc1R6TnRMc2xJYWYwUHJJOWNQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpimposes15importdutyonrefinedcopperfromjanuary1reuters",
-   "title": "Trump imposes 15% import duty on refined copper from January 1 - Reuters",
+   "key": "trumphitsrefinedcopperimportswith15tariffreuters",
+   "title": "Trump hits refined copper imports with 15% tariff - Reuters",
    "source": "Reuters",
    "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPS0wzbFFhYTlBOFFPcDlDb1FlWVZuYXR4WDBmQnFINEJzOVNreFJUODl5dGNDWng3S0lYUEt3cHBqc2h5MXZuZ3N5MTNNc1V6V1hFdGd4eURBRFB3RzBZaHdUdkprbTRWY0lSUnVMeGRnekhieDljNGZibVA3Z1NHeTRzQWdkb1ZsblRnX1NvOGxHS2g5aVRfc3hSaWUwTGhlX29NYUtiVzJiVGdhRVJpQjNpck1QSzFmNVE?oc=5",
    "themes": [
-    "mining"
+    "mining",
+    "geopolitics"
    ],
    "trump": true,
    "trusted": true,
    "pts": 30
+  },
+  {
+   "key": "copperpricessurgeastrumpputs15tariffonrefinedproductcnbc",
+   "title": "Copper prices surge as Trump puts 15% tariff on refined product - CNBC",
+   "source": "CNBC",
+   "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFAyblBzTS1ycnBSUHFMZ3g4aXBLS2NySU4xeW4xbHZMOGtaSW5DUk1OdkVUeGZINzVPN1hta0NYbm45Z3lqUDdWX2kxQ3g4UFBSeUNzOG9UVWRsUkt5Rnoyam5CSkhjM1ZaNVdVeDVxaWLSAXZBVV95cUxOWmdpdXdCZmVCZUJSam1wRWhyam84U3N3eDNxT0plbG9qZmwzRTZScTFxWHN3dENEX2hzTXdKSy1SLTdTMUVwaWJKY2MwMFhVWmNUQWI0anhjWFY4eHJIekhYY2dpcndwUjhGM3N4Zko5OXBFOFZR?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpshocksmarketswithcoppertariffsweighingonlasttradingdayo",
+   "title": "Trump shocks markets with copper tariffs, weighing on last trading day of 2026 - NBC News",
+   "source": "NBC News",
+   "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOYmVQWGI0aEIzYWJQbDZIUjFQcWN1QWlITkN5WEZyQVJOOEZDN0ppSHVYcURsZG40aDhta2Flcl90Y285U19GaWtGR2hmTFQ1bzVuVS13Q1I1TmxaMHo3NWJ0UWltam5VUlRNSVhGdGRndDdGTW9hdEVsOUNjSG9oeDVIYl83cWY2Xy1YdHc3VG5xakU?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   },
   {
    "key": "coppersurgesover9astrumpimposesusimporttariffsminingcomau",
    "title": "Copper surges over 9% as Trump imposes US import tariffs - Mining.com.au",
    "source": "Mining.com.au",
    "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "despitetrumpstariffsamericastradedeficithitarecordhighreason",
+   "title": "Despite Trump's Tariffs, America's Trade Deficit Hit a Record High - Reason Magazine",
+   "source": "Reason Magazine",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVmoxdmxvblhyTElHZ3RCYWpmTFY2RmV5MHNEV0RNTjlkLXllZXl3ZTJkcXp0T1dETVNqdFljQzlXMFdXOXRwRWpodWpRTU5hMldYRTNLX3F1N3JPVk82Tzl6M1V6YjBQbkVIdWY4SDJFS245MDFjdTY1WUJ5ZDJwcXZ1N3dUak8zZmtCLWVxQlNxX0RMbEFZSnVR?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "copperpricesoarsinnewyorkastrumpimposestariffonrefinedmetalm",
+   "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
+   "source": "Mining.com",
+   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpimposes15tariffonrefinedcopperimportsjoltingmetalsandst",
+   "title": "Trump imposes 15% tariff on refined copper imports, jolting metals and stock markets - CEO Economy",
+   "source": "CEO Economy",
+   "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQWnd0Vm9Mc3FiQ2VyRTBzTGpXTkJsLUhRTFdXMUdfQXo1bTdRemQxRzMzZndEVFp5aEs3b3QybmZHbUNGY1lVakxvTktKTmxZcmJOV1k1YXczNUpVQmdybXVydFdyQi1INGdMbUhIQjhOa2R6Z2xJQmpEQVRSbXRzNXVGMlhhN0N5cENnZXVMSDBjSko4M1VDR1hiUkVOclhJb3BR?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpstariffsreshapecoppertradeetfsinfocusnasdaq",
+   "title": "Trump's Tariffs Reshape Copper Trade: ETFs in Focus - Nasdaq",
+   "source": "Nasdaq",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPV0pQLVRicUx2OWVtV1lUak1lT0twY0JMXzVQLUJ0MV81Y0I3ZkpyaXJpWEtQNGdlbVVXa3AwSkNIbURrN2RkbWFpNG9tME83MWc5dmFKRW42UWhnRWVoN3V1U1B3TFJxQlJaVjBjaEJ0QTB3ODEtUENnNTNNYmVxaXFwdGY?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "minersleadftse100ascopperpricessoarontrumptariffsproactivefi",
+   "title": "Miners lead FTSE 100 as copper prices soar on Trump tariffs - Proactive financial news",
+   "source": "Proactive financial news",
+   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPdGJfOE9oMVBQMDUxVDVDZlRqN2FORG03cEpFNm1DWFNDaDV4VlFTM3JGM3R1RkNmZjVBQ3d1d1VURHE5dG5iazVGRnlmemhwNmRGanlBZTBVT0RIbERkS2k5NWZFR29pbTdINUFOV2I2QTd6Qi1BOWM5RjB5SmttcDMxTEtpUDFuQW40WDJvblRZTmxSSzB1cTBwUHc1aVMzcFU5M0VDbmhXbGhLcHVmb2dUNkp4SGtRWmV5WGM3Z01lRHlsUnZXM3p3?oc=5",
    "themes": [
     "mining",
     "geopolitics"
@@ -81,22 +187,10 @@
    "pts": 22
   },
   {
-   "key": "trumpstariffshavebeenabjectfailureinachievinganygoalsexperts",
-   "title": "Trump\u2019s tariffs have been \u2018abject failure\u2019 in achieving any goals: Experts - Al Jazeera",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOeWVOWXE3UVl2RzQ3N05qbGMxcGJCeTBhLWdvRVJBOTJLMzk3bU9JU0lGN19vZE9GUEE4Tmo3OHFacG0zdVBEM0RScDhEOTJvZEYwVkdXd2w2VHpyU19uWWJ5QlM4TzdmTHpmMU0tQTV1TV9DdDNzNHgxVXF0dzVZQXVfUXpxUFpCYzlrMXpmQkM3ZXp3MmhLU0hBREQ1MU41bDVUOV82WFc5ai15REt1WWxqalk2QdIBuwFBVV95cUxPbTl6OWZyMnctXzVySEtTOXlTdWR4d2otWERwYUhQR2liSnJRUlk3dnNqQTFBeHB1VzROTkZVOHY4X1NYWi1XMUotMXhsdlpOdU96ZG5XVHR2TGRvRWp5R0hkZkhqay0wOG5EVXhtV1kwMzZMRFVGeU1tZDc4VUlZOVpKRUk2WkhuLWV6dC1lUDMwamphbjFSRzJaSGh5bWtfQzlCQmJyNWpNOFdFLVM1czFBWnlxOXNDbEFr?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "minersleadftse100ascopperpricessoarontrumptariffsyahoofinanc",
-   "title": "Miners lead FTSE 100 as copper prices soar on Trump tariffs - Yahoo Finance UK",
-   "source": "Yahoo Finance UK",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQZWhCMjAwaGZON0tIWW95d3JCUHROcWE2UjRjQ2lGTF8xQVhYcjVyaFNKeF9kcTB6TXVodFdoVzRGVFlPSmFiM0ZKLUtucXJscGJ5emNMaEF0dnQ5SC1wcDNxV00zanZnT3JzZTltNldPRG51Vm9YOVcwMFNReE9XeExR?oc=5",
+   "key": "trumps15coppertariffsendspricessoaringworldwideeuronewscom",
+   "title": "Trump's 15% copper tariff sends prices soaring worldwide - Euronews.com",
+   "source": "Euronews.com",
+   "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPaVN1Q19FSzFKOGFuYzdVdWJKOFl0S2tlX1dsUVJDS1dQNmVxaVpwNTNJUkw2SVA3c0Y3bjJFTUl3Q2J2SnhRYlZtSGlqSXc4andaTWx2V2dtUm00OWlXZi1KdkIxa21vU0VkZ2ZMcjRNODk4Zmg3RTJ4d3Fuc1FROGgzZ3FtR1E1M0lNUlVCUHdPR0tiZWNwa1d2a043czB0YXhnRzJ5enZ1RllFSXRrdWJMMGhSamRNMEI4MVVEeUgyQlFz?oc=5",
    "themes": [
     "mining",
     "geopolitics"
@@ -106,10 +200,10 @@
    "pts": 22
   },
   {
-   "key": "copperpriceforecasttrumpstariffsparksarallyabove630fxempire",
-   "title": "Copper Price Forecast: Trump\u2019s Tariff Sparks a Rally Above $6.30 - FXEmpire",
-   "source": "FXEmpire",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOektFRVlNVVkzQ090bjhub0hkTWx4WnFDMXJ1LVRsX1dRdGMwczNSZ3ladlQ2dFpQaUE2LUZkUTJFRnBVMjVhd1F1RU40OTI1TW02OFNhcnQwMUpMZktTZDNrQkQ5TEpFSVBsV2pnWXp3dTB4LWJqTkQyeTdXaDNJNzFJZFZKSkdZRzVQNUp5NllTSVlDUEgtOE5panRuS3JKSlFoT01BWU8zRkhta1JNd2N3?oc=5",
+   "key": "freeportstockandmorewinnersandlosersfromtrumpscoppertariffsb",
+   "title": "Freeport Stock and More Winners and Losers From Trump\u2019s Copper Tariffs Bombshell - Barron's",
+   "source": "Barron's",
+   "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNOF9uZ3pORFV1X2FpZDhDS292M0xCakxDS0RnSE92UW8xLWxWOUg5dWpuT2M1bjZma20tbGdWa0dVWUhiSE9kc0dRNl9YZGhJWFItak0yWkhra0xkQ0MxTTdGZWtTM1NSRGl0UlNWNDdlYmJOTUExRDkwQlo2ZHJ2azFTZw?oc=5",
    "themes": [
     "mining",
     "geopolitics"
@@ -119,10 +213,10 @@
    "pts": 22
   },
   {
-   "key": "copperpricesoarsmorethan18innewyorkastrumpimposestariffonref",
-   "title": "Copper price soars more than 18% in New York as Trump imposes tariff on refined metal - Mining.com",
-   "source": "Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
+   "key": "trumplevels15percenttariffsonrefinedcopperimportsthehill",
+   "title": "Trump levels 15 percent tariffs on refined copper imports - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmc2TnBmTDFpeWxIbFlOUDVLSGg4SDFtbk5NTUVUZXkydWZoc0k0cVQ2VVFROEg3aHhlWlVtN1BQZU1rSjlxTXpuRzZERkJ6Z3IxSGl5VnVFWWhfYzFGUkdZaGI5MURCR2tmZWFQSHVZRHZPbXRxb21iaVl4UkJKWW5BZVYtWGtUZXRSOXZSZ9IBlAFBVV95cUxNOWgwTVU1N2xpWVl6d25wRlROWWhobDJYVnJILWRGbE1iSmFmMURUNmtGbERyeGVZeDlNNTl6M0ZPeWFFdTFtRGRsU0dqTWNEcTBUdTl4bnZCZnY2TVcxa1NKWFJfTzVJT280RjhleGlRb1N2OEx2TXZfSU5UNzBDanlrcW5IVFY5VFVqY0tsOFc4aV9h?oc=5",
    "themes": [
     "mining",
     "geopolitics"
@@ -132,87 +226,13 @@
    "pts": 22
   },
   {
-   "key": "trumpstariffskeepchangingtheirreasoneuropefinallyhasareplymo",
-   "title": "Trump\u2019s Tariffs Keep Changing Their Reason. Europe Finally Has a Reply. - Modern Diplomacy",
-   "source": "Modern Diplomacy",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPcEt5QWgzR0NoWHVucE5tbU8tT1ozVExBOVlNcGJrM2dsWWxlMXhLUGEwQURKV0ptenlLN3VXT254eXRJRlVVZk1Semd5X3V1TF9jQ2xxUXl0b2lnakk0eFdIR0dCQVRnRGNTekVwMFZtd3M3UXZOSXhlM2VJcGoyMXBwVlVlVDZKRVJmMTZaVzdmUnZDcDJFUFJ4ajBUdHNJMHVWUGVEZDN3am8?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "usairlinesasktrumpnottoimposetariffsonbrazilianjetsthenewyor",
-   "title": "U.S. Airlines Ask Trump Not to Impose Tariffs on Brazilian Jets - The New York Times",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE4tVWJpVzh4cHh1SkRoa2NIa1RVTUROWGVQcHlXUWVwM2FLMjhxTWpZWTR4ZUpsRWcxMjBzeEFzTEdVUWpNQ3ZYcENjNnpFRkJESFVqa3ZTY3NoN1hKM2F2akVjT3d0aHFBbGJ6OUVNdUtrbGNkNmlRV1hLNXAxUQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpslaps15tariffonrefinedcopperinshocknewyearseveambushthe",
-   "title": "Trump slaps 15% tariff on refined copper in shock \u2018New Year\u2019s Eve ambush\u2019 - The Independent",
-   "source": "The Independent",
-   "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOcmZXamNsSjUtblpjOEJnYmNYVVV1Z1hkekoyMm5TUDVScFRZWVpWZXI4OVdTLUhEby1FRUxKSWxQUFJzTmNweFBRTzd0bjNSNXR4NlU2R21QenJuOWpQUTZhMUNYOEVzQXVrbzMtb2cwbGNpdk1NOGV3UUt1TmVGY0xFbTEtd296OEJoLWdHemVGTi1JNlhqMkxDVF9Fc2dqY2RvdEU5c2ZLM2VycldrSA?oc=5",
+   "key": "trumpadds15tariffonrefinedcopperupi",
+   "title": "Trump adds 15% tariff on refined copper - upi",
+   "source": "upi",
+   "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPSEktYzR2TXBBampZYUFJOW8zdGRQaEE2STZpOVFGUExGVVJwY0xMWHYxaXQzbzVjekZRQXhYNGlxUF9KQVYxLWxhTUFXa1lwN3NUN0o1dTZqTHZYZkljdVJqOXdIU0wxdFQyRUNwSnNvaDcyUkZhbHUzMS1HX0twQzA1ZmIxbkZPWVJCRWNYSmRYR3N1QVdPWDBn0gGfAUFVX3lxTE1nd2Ftbmp6VVJzWERvSUVxVEU4QVlzU1VudjZGRy1YNjNNMmpVMzBWeU9KbkdIZjBSbTBCMmZlYmFiTVR3Ui1FTmpiOWliSHk5ZGFTNG55SXJWWXBfZXBUUHZScERGZ2pjTV8yVkl1ZnEwazMxVTI4VkxaTlBKamJ6dTd0ZVZsRWJERGFpQm8yaTJDemExVEZCdy1QY2xkSQ?oc=5",
    "themes": [
     "mining",
     "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpimposes15percenttariffonrefinedcopperimportsfromjan1the",
-   "title": "Trump imposes 15 percent tariff on refined copper imports from Jan. 1 - The Jakarta Post",
-   "source": "The Jakarta Post",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNOTJ0N3p4MTlTcXhucXNTYjBXQnIwVjNQbjNITjNDVkdkVnhncjI0S2tlaFhmU2NFZ3NoaXFVemtQLXFsMkU3UEc5NXYwNHYtaDhIeHNobEE4SVFVcVlDbWl3NVVCYy1PNkJISzZwbkxPUzdXdEVmYkk3aGFSdzIycVl3UnpWdEFSMHF1YlJHY014R1JwTlcxalc2RUk2MXdvNlpjOV85dmRUVjVmdUhrcVNyZFVWRFJXdW9Z?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptariffsimpactvoltasbluestarleadlossesasacstocksfallafte",
-   "title": "Trump Tariffs Impact: Voltas, Blue Star Lead Losses As AC Stocks Fall After US Copper Tariff Order - NDTV Profit",
-   "source": "NDTV Profit",
-   "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOdENYRHAxOW1rVloydTVaWEdzS3ZISzdrSVhhWlhYdWZJTE15WnFRTTIwZzg2dnpwRG1MTFFPQkh3NHhDcWkxVEkxaGhtOENNQ2hjaXowNE56RVhZTjJOTW52TXY5a00zclhtblNHRzFJaTJERmJLWmMydjRuVmlWbE1HOEd5WWpPR3R1WUlnMzFjaThuSkRmeXhCZkFQeVpPeHp4MVdQVVFLbjd6QndmY054TjNndG5fWlpPT0dmTGxJLU92dUxVeERkNXF5TC1TMmhTWVQxVdIB3wFBVV95cUxPZTdla2FXNjgzWFJweVl5YVFWeG9vbzhDeTR6X0o3MXVkbFBibnRVNHZrM3JHTmEtbVU4U2pmMDdmdUt4Z2lucVZ5YldVOF82UTlZVzJ3bDBVeGpwcktxUEN6U1Jockx4RWptTmpUb1c1M1VYSmI2RldDakhWYXBXVUVTandzbTY1NU9STU94NC05ZFpIQk1YS3AtX2twajJTUXNMRDRONkE1TGtqREEtWU9EdVV5aUc5Ym5ldUMxRG5vUGlUd01PNEoyVmxtZ0dESkwtYkdRV1pCb2dNeTM4?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpprobablyviolatingconstitutionwithtruthsocialpostsfedtow",
-   "title": "Trump probably violating constitution with Truth Social posts fed to Wall Street, judge finds - The Guardian",
-   "source": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOZWk4cWZiTnR1YjhuUzBmMTFOaUFxS3puRFJtY1VYUjM2OU5ZQ091ZmtzUEtsTWhkTm5YcXRwV05OUUswakZEb3JDYTlPWmhlOHE5STVuUGtQN1NFUDVjR0RJU192SWl6WnVtVGFlcFkyWUNOclRLRWdIbG83d1BjVmdkZXc2MTI1aUk1eg?oc=5",
-   "themes": [
-    "rates"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "presidenttrumplikelyviolatingtheconstitutionwithtruthsocialp",
-   "title": "President Trump likely violating the Constitution with Truth Social posts fed first to Wall Street, judge says - 9News",
-   "source": "9News",
-   "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOQUZrZmYzLTV4V2ZCR2xzVjY2Q21kd3JHUVNfZHpMUU4xOEtydXM1Y2U0emdYcDlDSGRFZmo3dzllMVpLRzhDaUJJRFNNS3hFRkRMTHMyNDBlNGhWeFdTN0J4Wmh2WTZ5TVpfQTNMaTVYVWc3emtsZEFINnZLLUtSYmtObE9UaFNCZHBQTHBmTEZZTHltcENaSmMzRmwwemlpWm1WOEpZdmg1RFAxZW04U2xNaHlDYW4wMFktM2VXSlhNZw?oc=5",
-   "themes": [
-    "rates"
    ],
    "trump": true,
    "trusted": false,
@@ -232,22 +252,10 @@
    "pts": 22
   },
   {
-   "key": "usimposesnew15importdutyonrefinedcopperundertrumpsdecisionth",
-   "title": "US imposes new 15% import duty on refined copper under Trump's decision - The Uttam Hindu",
-   "source": "The Uttam Hindu",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9pOV9rbmtpQmNibm9QVmlZUndRRmFUTkZUbjBsdmVGNmJpX3J6NHhQNnJ0NWZHUmhXVGZmVlZ4c09pSDQ2M2lDSUJOdWUteTdSLUU4NkhnRjRIS0VkQWxRY3plcVgxMUVSdms0Z3hWSFZmbUxIR0c2cjlOS0rSAYIBQVVfeXFMT3FlWjJPZTFadnhBTWFDV2lad0lrZlVwdVA1VlR2bmsxM0x4S0NBbkViTUlKNnYtdTBjTEVEWWwtSGZ6NFF2MXVjQkpIU3E2M0YxVlpyeGFudlBhazhEZ0lxX3R2MDlaU2ZNZTV4a0tURS1iRm4yXy1Sbk5KUDRRUml4UQ?oc=5",
-   "themes": [
-    "mining"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpadministrationtoimpose15tariffonrefinedcopperimportsfro",
-   "title": "Trump administration to impose 15% tariff on refined copper imports from January 1 | World News - Hindustan Times",
-   "source": "Hindustan Times",
-   "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPZ2FsNVFJT29WLV9XaHFBVjRVNEpIdlAtU1Fqcy1qVTgxcUx5ZzE0UnFnd3ZacmdlMkp5dGI2Z0xPQ0toU0JSLVpWLWNiNGY4bVJxVmZTVzg4OFlPNVNwb2ZPdURuUWd4a0JVYXdyOUNQdWVoNTNuNWhraV81TUZ2eDRkYjhyMUowQVZUUUd3d1dDVzRDblRESFRoc3pfYi0wckJ0ZFBSRFN3Mnhsa19zeVpkSE1weGlnUFRuQk5wM0t6ajBMN0Y2N3Ffamg4RXRLOVFPdWl2Yk5LNk0y0gHiAUFVX3lxTE5RLTlrREl4aWkzdHZoSTRXZmx4UFdrNXc1WE5xNDh4eE9VTWJqZjNJc0lHeFA2SDJiNDY1WndYd2lxeFRpZVdaR2p1YnpuTHVlVVZ1ZlFXT2NmMXoxQnozZklTYjRGY21nSGswaHVoSmdqVWczajZhbmdLWUhCLVRGX185elQyVU1IRDFxcm1iRms5WmtudUhvZjBRaE5QWlUzV3ZLRGpfc3hOeEp2T3BzN2YwTGxlTmxEX0tWeW04eDFERjZwMmhDYzlaSTltaVpNOWl2cEVYQ0s2VS1zNW93NFE?oc=5",
+   "key": "whitehousetariffspurscopperpricesurgebriefsfinance",
+   "title": "White House Tariff Spurs Copper Price Surge - Briefs Finance",
+   "source": "Briefs Finance",
+   "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNR1hDOEJqR1Q1OEN1N0M1NEg5M3ZIREJibHJKX0dIMFJzWUtzTFp2WVV2bHRrRlpOOGMyQmJGYXZZTVVlOTBIWTdXWGNzcERDWGlabVlhbUZNaUM3QkRTeUpiNVYxOW45dnVnX1BydzRrMnNkTXhBVWhjN1l4dTdjeWIxc3NlaUFaaVJzRTUzZXRpQQ?oc=5",
    "themes": [
     "mining",
     "geopolitics"
@@ -259,104 +267,84 @@
  ],
  "rejected": [
   {
+   "sym": "XOM",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 62
+  },
+  {
+   "sym": "CVX",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 54
+  },
+  {
+   "sym": "XLE",
+   "why": "volume not confirmed (1.3x normal)",
+   "score": 54
+  },
+  {
+   "sym": "WDS.AX",
+   "why": "stale quote / market closed (last price 883 min old)",
+   "score": 65
+  },
+  {
+   "sym": "STO.AX",
+   "why": "stale quote / market closed (last price 883 min old)",
+   "score": 65
+  },
+  {
    "sym": "BHP.AX",
-   "why": "stale quote / market closed (last price 416 min old)",
+   "why": "stale quote / market closed (last price 883 min old)",
    "score": 85
   },
   {
    "sym": "RIO.AX",
-   "why": "stale quote / market closed (last price 416 min old)",
+   "why": "stale quote / market closed (last price 883 min old)",
    "score": 85
   },
   {
    "sym": "FMG.AX",
-   "why": "stale quote / market closed (last price 411 min old)",
+   "why": "stale quote / market closed (last price 878 min old)",
    "score": 85
   },
   {
    "sym": "PLS.AX",
-   "why": "stale quote / market closed (last price 406 min old)",
+   "why": "stale quote / market closed (last price 873 min old)",
    "score": 100
   },
   {
    "sym": "GDX",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 65
-  },
-  {
-   "sym": "GLD",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 61
-  },
-  {
-   "sym": "ITA",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 85
-  },
-  {
-   "sym": "XLE",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 80
-  },
-  {
-   "sym": "FXI",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 65
-  },
-  {
-   "sym": "XOM",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 64
-  },
-  {
-   "sym": "CVX",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 57
-  },
-  {
-   "sym": "WDS.AX",
-   "why": "stale quote / market closed (last price 416 min old)",
-   "score": 57
-  },
-  {
-   "sym": "STO.AX",
-   "why": "stale quote / market closed (last price 416 min old)",
-   "score": 57
-  },
-  {
-   "sym": "SPY",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 72
-  },
-  {
-   "sym": "QQQ",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 71
-  },
-  {
-   "sym": "IVV.AX",
-   "why": "stale quote / market closed (last price 416 min old)",
+   "why": "volume not confirmed (0.2x normal)",
    "score": 46
   },
   {
-   "sym": "NVDA",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 62
+   "sym": "GLD",
+   "why": "volume not confirmed (0.1x normal)",
+   "score": 53
   },
   {
-   "sym": "AMD",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 72
+   "sym": "ITA",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 46
   },
   {
-   "sym": "SOXX",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 72
+   "sym": "FXI",
+   "why": "volume not confirmed (0.3x normal)",
+   "score": 47
   },
   {
-   "sym": "TSM",
-   "why": "stale quote / market closed (last price 786 min old)",
-   "score": 71
+   "sym": "SPY",
+   "why": "volume not confirmed (0.2x normal)",
+   "score": 36
+  },
+  {
+   "sym": "QQQ",
+   "why": "volume not confirmed (0.4x normal)",
+   "score": 38
+  },
+  {
+   "sym": "IVV.AX",
+   "why": "stale quote / market closed (last price 883 min old)",
+   "score": 44
   }
  ],
  "paper": {
@@ -370,7 +358,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Thu 31 Dec 2026 09:06 PM AEDT",
+  "last_scan": "Fri 01 Jan 2027 04:52 AM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
