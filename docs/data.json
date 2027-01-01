@@ -1,7 +1,7 @@
 {
  "mode": "LIVE",
- "generated": "Fri 01 Jan 2027 10:04 AM AEDT",
- "fx_audusd": 0.6478,
+ "generated": "Fri 01 Jan 2027 02:46 PM AEDT",
+ "fx_audusd": 0.6472,
  "signals": [],
  "events": [
   {
@@ -9,6 +9,18 @@
    "title": "Trump hikes Canada auto tariffs to 35% - CNBC",
    "source": "CNBC",
    "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpraisestariffsoncanadiancarsandautopartsto35abcnewsbreak",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -30,42 +42,6 @@
    "pts": 30
   },
   {
-   "key": "trumptohitcanadiancarswith35tariffinescalationoftradewarfina",
-   "title": "Trump to hit Canadian cars with 35% tariff in escalation of trade war - Financial Times",
-   "source": "Financial Times",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNa1hBTFhDNlRpN0NlTHNqVmpodTc2aFBWTUE5elMwM0xQUm9mcFZDcnJHRElpSkxRVGd2VXI1WmZQZnJaQUR3aExSMjRzZVIyMnhLdW5HQmczNlRMdExiaFcybzdXT0JPN0FsRncta2F5blItVTZyUVV4b21oaXNPN0tUZko?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpplans35tariffoncanadianvehiclesandpartsbloomberg",
-   "title": "Trump Plans 35% Tariff on Canadian Vehicles and Parts - Bloomberg",
-   "source": "Bloomberg",
-   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOcHF6Z1F3Q2ZhUk1NMHZHa2NPLWZ6RjRSSVdEd3FESmFHZlZOQlg0bTBiTThiYkZ0NTNhOXBROTM4V3ZKc3JhUDFIcnJMVGlZa3p0U0VudjBjWWhUdkxvWXVLLUtXQndRSDlnWjNXWDUyQk9IY0NmaFZmV2dJWGdoOVNPZnJaV2dsRlYwNTB4clc1cGtKbUwwY2dzTnZwcmo3M3FFTVR3?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpraisestariffsoncanadiancarsandautopartsto35abcnewsbreak",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVo?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
    "key": "copperpricesjumpthemostsincejuly2025aftertrumps15tariffcnbc",
    "title": "Copper prices jump the most since July 2025 after Trump\u2019s 15% tariff - CNBC",
    "source": "CNBC",
@@ -79,16 +55,53 @@
    "pts": 30
   },
   {
-   "key": "somerepublicanlawmakersskewertrumpsbeefimportsslamcanadatrad",
-   "title": "Some Republican lawmakers skewer Trump's beef imports, slam Canada trade war - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeUYyS05relNIU1VLMUdYajFkcHROQTh3Q3hudTF6S0VNeDJ6bGpqRWxlckpPYmRVUXQtVC1GaEdUOWItZk9XY0ZkbFQyZm9LbklPaXh0U2hYb0xCa3hVNFYtbE5jYUIwX3M1dEpEd2ZVYllIekw3eGFrR3Z5ZnZGOU1zV3FLS09IbC11YUdjUG15UXhobkR6Nm12c19tMjd2aHF3WXpMVXBReGvSAbABQVVfeXFMUDRCRU5IcDVoTU9UMm1sTmNwZnd1cTdYQ2I3V1hiLW1pUDZTUDY1djFpU1ExeHF3TjlGMUVlMlhTRjdQXzhQU25HcUpDN0VEdHRYblQxZ042OTVpaWV6UkVXT2tWaDh3QWRPZDRLZTN1Wk9oOGdyRURRN1ZVOHg2cld4X003TC1ZZnlROVNEeU1NbkZUZjNyZzNBNUppZUd6bi1MUUI0STlfVVltUVpUMWk?oc=5",
+   "key": "trumpraisestariffsoncanadiancarsandautopartsto35reignitingtr",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war - The Guardian",
+   "source": "The Guardian",
+   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
    "themes": [
     "geopolitics"
    ],
    "trump": true,
-   "trusted": true,
-   "pts": 30
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "copperpricesurgesontrumptariffsasmoremetalduetomovetousminin",
+   "title": "Copper price surges on Trump tariffs as more metal due to move to US - Mining.com.au",
+   "source": "Mining.com.au",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpraisesustariffsoncanadiancarsandautopartsthecanberratim",
+   "title": "Trump raises US tariffs on Canadian cars and auto parts - The Canberra Times",
+   "source": "The Canberra Times",
+   "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNM1N0ek1OZWt2QmlMSTlmZndsc3FUUlRKVjYzaElSdXpfbzQwNVZWZWdEam9kbE1Zcjl0RVVkUERyaURXVGpBeVktWl9WRkhkeXQ3M1lFQjV5emZyaHRRR2lDQU5nUndmbVhnbThGX1lNQ2MxdkZ1VmFVS2JsUGdUZUs3UjRwUU9JeklmZGFLU2U5aVlId1RKRjFLRHMxMG9PY3NsVlF3?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "canadianautoindustrybatteredbytrumptariffspreparesfornewones",
+   "title": "Canadian Auto Industry, Battered by Trump Tariffs, Prepares for New Ones - The New York Times",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQZDJSZWRCTkY3alR2SFRiejB5TlhqOTJwVGlMcnZQSHdnQ01kUG1XYWt1X2F3Ykdnbk50TDU5d1JRQ0xWV3padjJVSDNjSFdUX3ItTV9mamRoQWJMSURDeTViM3RtQ1Frck5Ec1owUDVET0pfdG8zcDg1QWgxVnZMaQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   },
   {
    "key": "trumphitscanadawith35autotariffsamericansaresettopaytheprice",
@@ -96,6 +109,19 @@
    "source": "CNN",
    "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB0TmRTbl92OFM1VDhFc19oekJPUHVEa2J2Y1Fjd25PSHNKRFI5UW93MkNSUnVpc0ppbUFoRl9TbEVrYWpDMVYyeFdYWC1NcElEb0QyYXVsRzBFb0FXSVpMelJPeVFnZHJVdG1Qam9zTTJLMXpma1lRaldn?oc=5",
    "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpscoppertariffssendbhprioshareshigherthewestaustralian",
+   "title": "Trump\u2019s copper tariffs send BHP, Rio shares higher - The West Australian",
+   "source": "The West Australian",
+   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRm4tSjRST0JOdTRfWE4zbHdBU2ZjMmpXTUFKWTJhU0oycWgwcVVBdUQtM0x4T3RuWjhObVVqeWtNb2M3OUZ6NGpIUXU0S1lWaVNJVWlJaHl3TERtUzRNNXRXTmo1NWNubkowX0FsV09FWFNiaHZyQ3RJVjViRjc4ZmR1bmFidXZFZ2d6YjF5SU9pSG5HQTVYNUdodlZpTXlodjFyWm1PTkRQWDNYUHl0Z2ZDeUNpeEhDWHhPWkc1ZVRIOWpnVW1LUTk1MXI?oc=5",
+   "themes": [
+    "mining",
     "geopolitics"
    ],
    "trump": true,
@@ -115,35 +141,10 @@
    "pts": 22
   },
   {
-   "key": "coppersurgesover9astrumpimposesusimporttariffsminingcomau",
-   "title": "Copper surges over 9% as Trump imposes US import tariffs - Mining.com.au",
-   "source": "Mining.com.au",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpraisesustariffsoncanadiancarsandautopartsto35cbsnews",
-   "title": "Trump raises U.S. tariffs on Canadian cars and auto parts to 35% - CBS News",
-   "source": "CBS News",
-   "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTFBoQ3BtdWxvOGoxbkhpRXdWVElpeTlvZ2ptcVNFVFhWcUlxTXpIRm54MWstNV9LenpOT3V4eXBDYjUyWXh2T0NqT1RNQVJlc3FKdlp4bWM1aEptWkdVMXcxcV92M0hIejdkWVZCaE96X1pXa0c1YXc?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpraisestariffsoncanadiancarsreignitingtradewarthenewyork",
-   "title": "Trump Raises Tariffs on Canadian Cars, Reigniting Trade War - The New York Times",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNSE9PblRORUlhd2IwREMwTE9pWDRyTjNHdVdKbUJQOXN1Yl8taGEwcDRGZXZhU2tvaVMyVmxBcDRrVkk1TkNHLUx4aXFnM2N3N1FjZzVVcFo1YTBCbG9BcmhYbU1ERnpSMkVDTmV4d2VYSXBYeml4MFBtZlhYcWFhU2FR?oc=5",
+   "key": "trumptoraisetariffsoncanadiancarsandautopartsto35percentthew",
+   "title": "Trump to raise tariffs on Canadian cars and auto parts to 35 percent - The Washington Post",
+   "source": "The Washington Post",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSk5BVlc0TG5LUmQ2aGM0elNIYzdURG5CbjBXTnVfWVA5THBYMDV1SlNaQS1CWmhNT29sNzBCb1FpWm1YQk5xNDN3cnpyVi15ZHVqdzVDMFNjZ3NNVFY0TlB6SENjNGpFLS01QUs3Wk5pSkNjVmdObXJOdnVpTkt0b1lKWUFEQjhWWmhuandjZlhwTEVPQk9RQ1FLblFBZ3AwSkI5cHIyYXhoekk?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -164,19 +165,6 @@
    "pts": 22
   },
   {
-   "key": "coppersoarsinnewyorkastrumpimposestariffonrefinedmetalthenor",
-   "title": "Copper soars in New York as Trump imposes tariff on refined metal - The Northern Miner",
-   "source": "The Northern Miner",
-   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMHp5VWNBYWZPc0tJay1yeXRqeUdTRFE0M0ExUk85cnUwbWIzQ0xsRVRTelp5cERobmtwTENYb25QNzNKRU9IcXJTaHhPZHRzeHl0bmRlY1BLUGFkUzYzQ1dCS1ZZdi0tZllvNmtZcDZreDNjNHpUaUtRLTNjMGtKSW5iaTZKQmRQdjFtcDhmdkIxaGFDZUhVVWdBczY2dDNZc3N1LUpxRjU3WFdlb0lRQjRR?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "copperpricesoarsinnewyorkastrumpimposestariffonrefinedmetalm",
    "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
    "source": "Mining.com",
@@ -190,10 +178,22 @@
    "pts": 22
   },
   {
-   "key": "trumpplanshigherautotariffsoncanadaescalatingtradewaraxios",
-   "title": "Trump plans higher auto tariffs on Canada, escalating trade war - Axios",
-   "source": "Axios",
-   "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFB0Ynk0WUV3MHRNZ3BBYVhhcV84Q05pdkJRMHNKb3NlSHU3R29aZVFVeEVFcF9ScVl4VTBWV0tnZFM1T0h0NElxSkl1NWs0SFh0LU9jYUE1QlZWZ0w3Z1dqSTRjcmZmUWRB?oc=5",
+   "key": "trumphikestariffsoncarsautopartsfromcanadasupplychaindive",
+   "title": "Trump hikes tariffs on cars, auto parts from Canada - Supply Chain Dive",
+   "source": "Supply Chain Dive",
+   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNemxOSE42OEg2UjdUcm1hYm1mSUc3Rl9od2R5ZC1nTERSNVEzTEUxVUR5WkdqU0MwMDlNeE9DQUJhNGFpWWpXSWczSkFiejM1TGFUdzNST0NpYUU1VXpWR2MwZVVHV00xc3FsR29fR3ppVldWRE1mNEhyOGt3b0VPVEQxUFd5ZWRrT0N0YVd0LUdmNTBZVm94Qk9kZw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsignsordertoraisetariffoncanadianvehiclescoreautopartst",
+   "title": "Trump signs order to raise tariff on Canadian vehicles, core auto parts to 35% - Automotive News",
+   "source": "Automotive News",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxORHEzeVNOcFFTWWExMWxQZ0h6ZDZRUkprM2lPZzFhVWl0cHN1eURUOE1fdk9BN3V3OUx5R3dxeTRZeHl1dWgxenhsN0laOWdIM3ZaMjZlbXFaSEZoMVlQX1A1RmlPUE9GN1BBWjZkVFUzMkFHSXVTV0lVM2MxYWkxZnl5RzZZeVpmc1E0N1k5bUg?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -214,22 +214,9 @@
    "pts": 22
   },
   {
-   "key": "trumplevels15percenttariffsonrefinedcopperimportsthehill",
-   "title": "Trump levels 15 percent tariffs on refined copper imports - The Hill",
-   "source": "The Hill",
-   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmc2TnBmTDFpeWxIbFlOUDVLSGg4SDFtbk5NTUVUZXkydWZoc0k0cVQ2VVFROEg3aHhlWlVtN1BQZU1rSjlxTXpuRzZERkJ6Z3IxSGl5VnVFWWhfYzFGUkdZaGI5MURCR2tmZWFQSHVZRHZPbXRxb21iaVl4UkJKWW5BZVYtWGtUZXRSOXZSZ9IBlAFBVV95cUxNOWgwTVU1N2xpWVl6d25wRlROWWhobDJYVnJILWRGbE1iSmFmMURUNmtGbERyeGVZeDlNNTl6M0ZPeWFFdTFtRGRsU0dqTWNEcTBUdTl4bnZCZnY2TVcxa1NKWFJfTzVJT280RjhleGlRb1N2OEx2TXZfSU5UNzBDanlrcW5IVFY5VFVqY0tsOFc4aV9h?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpadministrationannounces15tariffoncopperin2027wwwmarketp",
-   "title": "Trump administration announces 15% tariff on copper in 2027 - www.marketplace.org",
-   "source": "www.marketplace.org",
+   "key": "trumpadministrationannounces15tariffoncopperin2027marketplac",
+   "title": "Trump administration announces 15% tariff on copper in 2027 - Marketplace.org",
+   "source": "Marketplace.org",
    "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3hUUUlDVVdkSXBUWTJnbHRkM2FTVURlTEVfZFpsX2czV25Ea1N5eUVKSEkyai1DQzl3a0V4UXE2a3dpR3FsUnBqTEUzcDJYME9OM0lWY0FkOTBUVDBZUkF0TlJnNWItZl9kZ2I0cjhpYmljeEZIUzlTcVd2bHVucHMtdzd6N0p6eVVZdHo2TWw4VDg5cExVMi1UTQ?oc=5",
    "themes": [
     "mining",
@@ -250,72 +237,85 @@
    "trump": true,
    "trusted": false,
    "pts": 22
+  },
+  {
+   "key": "trumplevels15percenttariffsonrefinedcopperimportsthehill",
+   "title": "Trump levels 15 percent tariffs on refined copper imports - The Hill",
+   "source": "The Hill",
+   "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNTmc2TnBmTDFpeWxIbFlOUDVLSGg4SDFtbk5NTUVUZXkydWZoc0k0cVQ2VVFROEg3aHhlWlVtN1BQZU1rSjlxTXpuRzZERkJ6Z3IxSGl5VnVFWWhfYzFGUkdZaGI5MURCR2tmZWFQSHVZRHZPbXRxb21iaVl4UkJKWW5BZVYtWGtUZXRSOXZSZ9IBlAFBVV95cUxNOWgwTVU1N2xpWVl6d25wRlROWWhobDJYVnJILWRGbE1iSmFmMURUNmtGbERyeGVZeDlNNTl6M0ZPeWFFdTFtRGRsU0dqTWNEcTBUdTl4bnZCZnY2TVcxa1NKWFJfTzVJT280RjhleGlRb1N2OEx2TXZfSU5UNzBDanlrcW5IVFY5VFVqY0tsOFc4aV9h?oc=5",
+   "themes": [
+    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 125 min old)",
-   "score": 54
+   "why": "stale quote / market closed (last price 407 min old)",
+   "score": 65
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 125 min old)",
-   "score": 90
+   "why": "stale quote / market closed (last price 407 min old)",
+   "score": 92
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 125 min old)",
-   "score": 72
+   "why": "stale quote / market closed (last price 407 min old)",
+   "score": 80
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 125 min old)",
+   "why": "stale quote / market closed (last price 407 min old)",
    "score": 92
   },
   {
    "sym": "BHP.AX",
-   "why": "stale quote / market closed (last price 1195 min old)",
+   "why": "stale quote / market closed (last price 1477 min old)",
    "score": 85
   },
   {
    "sym": "RIO.AX",
-   "why": "stale quote / market closed (last price 1195 min old)",
+   "why": "stale quote / market closed (last price 1477 min old)",
    "score": 85
   },
   {
    "sym": "FMG.AX",
-   "why": "stale quote / market closed (last price 1190 min old)",
+   "why": "stale quote / market closed (last price 1472 min old)",
    "score": 85
   },
   {
    "sym": "PLS.AX",
-   "why": "stale quote / market closed (last price 1185 min old)",
+   "why": "stale quote / market closed (last price 1467 min old)",
    "score": 100
   },
   {
    "sym": "GDX",
-   "why": "stale quote / market closed (last price 125 min old)",
-   "score": 53
+   "why": "stale quote / market closed (last price 407 min old)",
+   "score": 65
   },
   {
    "sym": "NVDA",
-   "why": "stale quote / market closed (last price 125 min old)",
-   "score": 79
+   "why": "stale quote / market closed (last price 407 min old)",
+   "score": 72
   },
   {
    "sym": "AMD",
-   "why": "stale quote / market closed (last price 125 min old)",
+   "why": "stale quote / market closed (last price 407 min old)",
    "score": 92
   },
   {
    "sym": "SOXX",
-   "why": "stale quote / market closed (last price 125 min old)",
+   "why": "stale quote / market closed (last price 407 min old)",
    "score": 92
   },
   {
    "sym": "TSM",
-   "why": "stale quote / market closed (last price 125 min old)",
+   "why": "stale quote / market closed (last price 407 min old)",
    "score": 72
   }
  ],
@@ -330,7 +330,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Fri 01 Jan 2027 10:04 AM AEDT",
+  "last_scan": "Fri 01 Jan 2027 02:46 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
