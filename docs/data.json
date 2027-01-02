@@ -1,33 +1,9 @@
 {
  "mode": "LIVE",
- "generated": "Sat 02 Jan 2027 12:01 PM AEDT",
+ "generated": "Sat 02 Jan 2027 06:42 PM AEDT",
  "fx_audusd": 0.6478,
  "signals": [],
  "events": [
-  {
-   "key": "trumpraisesusautotariffsoncanadaintradewarescalationbbc",
-   "title": "Trump raises US auto tariffs on Canada in trade war escalation - BBC",
-   "source": "BBC",
-   "link": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFB1RmtzX1h2TnA3QTVSYkpBZDVHTk9wS0F0OHhBYWUtZ0k1Q3BfbGZ6STY4RHlyVXM5T051UEduZlVINDJBNHYxNTZhMG1BWENDWGpmbGZRVXpZNUU?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
-   "key": "trumpshigherautotariffscreatenewtradedilemmaforcarneybloombe",
-   "title": "Trump\u2019s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg.com",
-   "source": "Bloomberg.com",
-   "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
   {
    "key": "usautosuppliersseekafuturebeyondthecarindustryastrumptariffs",
    "title": "US auto suppliers seek a future beyond the car industry as Trump tariffs bite - Financial Times",
@@ -53,18 +29,6 @@
    "pts": 30
   },
   {
-   "key": "trumpraisestariffsoncanadiancarsandautopartsto35abcnewsbreak",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC News - Breaking News, Latest News and Videos",
-   "source": "ABC News - Breaking News, Latest News and Videos",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": true,
-   "pts": 30
-  },
-  {
    "key": "trumpraisescanadacartariffswhyitsamajorescalationoftradewara",
    "title": "Trump raises Canada car tariffs: Why it\u2019s a major escalation of trade war - Al Jazeera",
    "source": "Al Jazeera",
@@ -77,10 +41,58 @@
    "pts": 22
   },
   {
+   "key": "trumpshigherautotariffscreatenewtradedilemmaforcanadascarney",
+   "title": "Trump\u2019s higher auto tariffs create new trade dilemma for Canada\u2019s Carney - The Japan Times",
+   "source": "The Japan Times",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFBySW11MURlSndiMmItQnpCOTRCTEFFZkRqYTBfZHVEM0JHaDNEcTlra1lSNkstN0JkVW1hbkRmX0g5NXhYLVZhRWhaVVN1eU51aXpxbVByMFo1SDNXVUNLREJNYVhuNHhLSjNuZzhwTE5UNkZOTDFXY0ZmS0NlazBBdUVLd00?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpbooststariffonautosfromcanadato35from25inlatestprotecti",
+   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - Japan Today",
+   "source": "Japan Today",
+   "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQaWJ4UlRtMkpOWFpxSGJ0enhLVW9WN09SVl9uT29CVUtsdWpUeE03Z0EyN0ZVR0hiTnJuZzM4cXZTdW9iaUd4REUyMVRja1UxWjMydVN5WWpSdTZTQk9tVFRoXzZzbFRxRFVhOENfaVJLejZ5UzBZT2YzSmJyNTdJVGVRX0NWMkdXYnZGbUh6RTFuSTJCYjNVMGE1cWZBYWdTbEsyQ21yN04tb25tNkdoZkZFVGNFMXZ4UFlLUHlMeFVWSEk4eGV3OHY1M2Fvdw?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
    "key": "trumpautotariffincreaseteesupmoretalkswithcanadawsj",
    "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ",
    "source": "WSJ",
    "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpdoesntblinkaskitchencabinettariffsdoubleto50percentwood",
+   "title": "Trump Doesn\u2019t Blink as Kitchen Cabinet Tariffs Double to 50 Per Cent - Wood Central",
+   "source": "Wood Central",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeVZjY2FUU3dnanZVblZwOUtDX3JySzcza3BoNmJBM3lSMG1odmZ5NG1aY25BeXV1VXlxanJwVmRuVl9vR242ZVJsOGw3ejBoS3JpSldNeTlsY0NmWWNWN05qT1NwQQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsplanbfortariffslegal500",
+   "title": "Trump's Plan B For Tariffs - Legal 500",
+   "source": "Legal 500",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQemwtU2l3azh0enFPaUlHdlNmUWh5VVJDZzhJUGI0bHFWSk5qcGtPYk9MV0U0a2JUaTYtUEhLLWNWTDBJbFRVVGVoTERpbU5ZRVQwUlJyNUpDSlhUcTlxc3V6MWw3VUpONFR4MGp5QjFCb3VkMGs4aDd6V1hpRmRoNHptSVBHQjVLcExxWVNpNmFXc3RpaTV3NUsydEQ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -102,30 +114,6 @@
    "pts": 22
   },
   {
-   "key": "carneyweighspushingbackastrumpescalatestradewarwithcanadathe",
-   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
-   "source": "The New York Times",
-   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpshigherautotariffscreatenewtradedilemmaforcanadascarney",
-   "title": "Trump\u2019s higher auto tariffs create new trade dilemma for Canada\u2019s Carney - The Japan Times",
-   "source": "The Japan Times",
-   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFBySW11MURlSndiMmItQnpCOTRCTEFFZkRqYTBfZHVEM0JHaDNEcTlra1lSNkstN0JkVW1hbkRmX0g5NXhYLVZhRWhaVVN1eU51aXpxbVByMFo1SDNXVUNLREJNYVhuNHhLSjNuZzhwTE5UNkZOTDFXY0ZmS0NlazBBdUVLd00?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "democratstocombattariffsincongressbuthavelimitedswayovertrum",
    "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes - CBC",
    "source": "CBC",
@@ -138,10 +126,10 @@
    "pts": 22
   },
   {
-   "key": "donaldtrumpreignitestradewarbyraisingtariffsoncanadiancarsan",
-   "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
-   "source": "Sky News",
-   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
+   "key": "carneyweighspushingbackastrumpescalatestradewarwithcanadathe",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -162,18 +150,6 @@
    "pts": 22
   },
   {
-   "key": "trumpdoesntblinkaskitchencabinettariffsdoubleto50percentwood",
-   "title": "Trump Doesn\u2019t Blink as Kitchen Cabinet Tariffs Double to 50 Per Cent - Wood Central",
-   "source": "Wood Central",
-   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeVZjY2FUU3dnanZVblZwOUtDX3JySzcza3BoNmJBM3lSMG1odmZ5NG1aY25BeXV1VXlxanJwVmRuVl9vR242ZVJsOGw3ejBoS3JpSldNeTlsY0NmWWNWN05qT1NwQQ?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
    "key": "trumpsnewcanadatariffssparkabacklashonbothsidesoftheborderin",
    "title": "Trump\u2019s New Canada Tariffs Spark a Backlash on Both Sides of the Border - Inc.com",
    "source": "Inc.com",
@@ -186,10 +162,10 @@
    "pts": 22
   },
   {
-   "key": "ondec31presidentdonaldtrumpsaidheplanstoraisetariffsoncarsan",
-   "title": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 GEOFF ROBINS, AFP via Getty Images - Facebook",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2tHV2hvMGN1RDNidV9TOVF1bGVxS1J6aUZmODJ1TWdVWmstbTlnRkpSX1hESTUzbjNYV244blMxcHpQbEZZSTFEcXN6WFRPRGJFdWdjcDY3UmJLRFJWeVZzWVQzcUsyRE9ZZkN1cXRKOGFZT1ZnMDJSTUpZTUdnalRkUklyS2h2elJVbllrRm1rcF9KcG1sZVBURnI5dTRFTTRuV1hyaTQtYkFQS3pWbGtnQ251aWE3Uk40aVliTlJ0MkRuOTNzX0hlQTdqUnpYQnR3cUx6eDJKMFlBTkhB?oc=5",
+   "key": "donaldtrumpreignitestradewarbyraisingtariffsoncanadiancarsan",
+   "title": "Donald Trump reignites trade war by raising tariffs on Canadian cars and auto parts - Sky News",
+   "source": "Sky News",
+   "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTkIxQVc2c2ZGb1pUdTZiQkpTa2FhSmRMYUg0SldwN2xPMmZvbjlJY2hOS2RtS1Q4YUpIUDd2Um13eVF1Z3pTVUJrcTVuNkxCalhxaDg0NHJCTUU1UHkzQnVUci1TRzVrYmZ3Z1AtZExTOHB5UWRFZWlNXzc3dklZNlRNZzM5c0t3VmdXcUNCTTYxSmdRMFB6ZkUwcmpiTjhCbEFzeW55QkNOdkFYR2pKVzNWN1dUZ096dnlV?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -198,10 +174,46 @@
    "pts": 22
   },
   {
-   "key": "trumpbooststariffonautosfromcanadato35from25inlatestprotecti",
-   "title": "Trump boosts tariff on autos from Canada to 35% from 25% in latest protectionist move - The Washington Post",
-   "source": "The Washington Post",
-   "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNR3NpODQwbGtoVFdFYjB6Q2xNM2NNc3BtekpsNHh1YnAzZ29nNGhuMHhyZl95aFR0OVNnaEhtRG5yc3ZUN0k1cldLXzFkdkNPQU5VM3lySG5NeFlnRXI2MEFpaXZNakVkc241VS1fVTIxbWNLXzMzWDNKTk9wVE1Hc2JucmY0SjQ4Qjg3ZU51ZFZVb0xZTWUtejNQY2c2X3NiUWVVUll4cGMxTXBhMlh2bjFkSWVNd3Radm9zRTBOaXhqTTg?oc=5",
+   "key": "trumprevivescommunistcontrolacttotargetdsaovercubadefense",
+   "title": "Trump Revives Communist Control Act to Target DSA Over Cuba Defense - \uc870\uc120\uc77c\ubcf4",
+   "source": "\uc870\uc120\uc77c\ubcf4",
+   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQkQ0SVdUa1M4b0VxRWE3YThuMkhDUy1ZWlBxQVBSX0QzZVlSc3BTVF9vcEowYkRNMm1Hb0RVQ3FHMmg0Q2QwNE1Ua1lOa3RBcThFN1ljaFBUeTR4UjFEdUwwb1NqNFptOTlUQ0gtOU4yODNZY0tLck4tSWZSc21yWGQ3WEI?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "congressrejectstrumpsdepartmentofwarnamechangeabc13houston",
+   "title": "Congress rejects Trump\u2019s Department of War name change - ABC13 Houston",
+   "source": "ABC13 Houston",
+   "link": "https://news.google.com/rss/articles/CBMiqghBVV95cUxQUWNtelN3NnNBblpGVjY2ampCRXVjdktnd2kxRTVoTExNclpzaFY5MDdlaU1TaHF0Y2ppZlRXY1RfaWpqb0R2dEJhWmFmaXMwRHBWY1ZSUnM2d2JkZUNkY3lBMzhVVGV5dEpNOWlxVHFOZ3NmVEF5TzNkLUVNTjJOdE9zb0wwSXY3SGh6ejlrXzMzQmdWcjNuQXBTaTFXcjRncElZQjNyc3NBemRONUUwUFhSaU5PU2dmNmpHc3FjOWZuamYzWWFNaEtET0hCYTNKbGlSWllveWhRUWViRW1QUjU0SXhSWFdTWUgycjluWVdZZXFPbkFCUWhYRmNHR2VWZHNSRW5Kcl9IR05RNUYwWlpkSnFkTDZzaDM3VGN5c2dDY3Vxa21EYmdBUmtvYUlFY2gwbmNwbW1PX0VMMU1PN1FMTmZRLURrMjRIaUMtaTVsMVktaWtMdFVIb19yaFBLQlhCRDJxNldoS2NGREw4bmNEc1dKMjZVbDNBNUdsc1dudWtDNWxtUlJkZVkwaTVZeUFyWFN2OEZmNllRS0pLMGRUYi1sMVBDSTJCVkM1ZUt3b3Q3SkdXcjY5cTdjd0tzTHFMMUdfQTBqNkcwVWRUdEdxWG5uc0hISFE0Y2tyYk5fQUZSS05EQUxJaWgtZDVSTXRGal8tQ295Sk9RVXQybUVjaWNiSHNQcUJ5ZldXdnRVVDVEMXJxOEhUbmsyU0Z2cEdkSWRyUXZiY3d2UTBibnFldG1kTEZCaThOZUVMdDRTYkNzQ2RpbjhyWFM4QzJ3ZXZXakw3LW5veU5NajFNZ0hOWThvNW9OcGpacTA3RExUUTlJeERYN1VkZGMyMWNKVzAzem5SYWlXSTBUeHI5T0Y4Y3lYOHJlQS1DaU9iNFFuSkpFWktLcFlRTF9rQnN5QXd0SG1nWkZqeG5TUEV2dTNEZ216LWNHUExKNnpHRXFoQWZyc2Eyc01vVGRiQk5CRzl3aHdYR0lsUWN5bi13c21sUnVRS3ZGTjVzV3BZYUFzYVJfNWlqMjBhZ0lmTzBtOVRSMnZjam5iWkprM0JrYXlGSDd6enNRa2ptZHZJN1lvNklSTEJYTTRrRV9mWjMyUm44dlpGSnpwRjNmY2VwdkVvRDdVRjBWNW5QUVBHYUYtV0hDVTlwcWtQMGZrV2E2ZkdacC1PT2k0NHBXSkpkc1RLNnJacW1sbk1RLXBUZkxNWlFTLVBUSDZlLXBvQ3lqcTdYNlRjNnFIeXQ4azc2NE0talhraWpXN2lqTEhaOFhiVF9WVzdnVUhZdXk4YnRzYkNQM29ueWhxVldEdXlxOFRiejYwT3hNRV9oZFU5Zmtvekl6U2Foc29sdnppZ0ZDRTRNTlc1eWZBeEdmQmVFcUZQZDdMRXVKUHpadG1TeEVtNFVWX2R6d2RB?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "usiranwartrumptakesresponsibilityforfreshiranstrikesclaimshe",
+   "title": "US-Iran war: Trump takes responsibility for fresh Iran strikes, claims he was target of assassination plot - Nine.com.au",
+   "source": "Nine.com.au",
+   "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNSExfUXIzSzRlRWhQWTlpOThnZlFWb0M3ZzQxU3VLdmMyVDVsTElIT1BUUVMzRlZtSmlPUmR4c0liWUd6TExOLXZJLUJ2bFRZUUNmTUpBaE1wUjNiSUNfWm9OY2hBM0ozQ3ZKbTNaTjJMT0NkT1o4LUM3QTdmb3FLZlNyeXFhenA1dFY2WGpSOE5ESWFrVTVFUHFnVVJ3RHBZUUlTbGJtUC1aQ0t6QnRIOWd1MXN6UQ?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "wallstreetjournaleditorialthistimemrtrumpwintheiranwartheaus",
+   "title": "Wall Street Journal editorial: This time, Mr Trump, win the Iran War - The Australian",
+   "source": "The Australian",
+   "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNVG5SWG9NWmU5WDdubW5EOTVYZk1lUjc0SFB6bkt1Zzl2Ry1DMnFzVkpyZkVSMGEyVTlCb1BhX2ZWeFZQX1NZREY2ajJmR1FvaDBwZlk1ZVRyeFg3UnF1QVJJTzJfakV6VHhCWHZ2SWFDakhpTGtaSTZ1cjhEVi0wRHJ0NlowbGwtaU5xQmk3VEZzN3NtM1JXRG9ZNm92aFNYOTFKck5vajQzWXo4MWJ4cGxuMHFLT2poQWNVUW9qQ2k?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -232,79 +244,67 @@
    "trump": true,
    "trusted": false,
    "pts": 22
-  },
-  {
-   "key": "lookuspresidentdonaldtrumponfridayustimesaidtheusstruckirani",
-   "title": "LOOK: US President Donald Trump on Friday (US time) said the US struck Iran in a missile, aerial, and drone attack, warning that if Iran attacks regional energy, they will be \"simultaneously obliterated.\"\n\n\"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" Trump said in a post on Truth Social. | via Reuters\n\nVisit gmanetwork.com/news for more updates. - Facebook",
-   "source": "Facebook",
-   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdHFEY2pheDIxOXh3dTN1YkFHNmZYUEFfQ3JqU1VDWUo0bzJ4czlDSlhLU0RWajBrQkUyNUFObU1DZnc1bGlPWTRCMjloMUljZGEwZFVRTlhmb2tORVVNeWxJdGhCTGNYd25EMEE2RFBreXBmckllLUFqQkFScXJ3OTlTZE9UYWQyVUx3aGEwWHJKMXJ2MDd1QmRKNG8yLTFmM085THFjeEp1c2xKOThON1FpMXg1TG9ZRzFBNlZLY2ZhbG12aDdpNjgzcXY1RjFYYThNeg?oc=5",
-   "themes": [
-    "defence"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
   }
  ],
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 65
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 92
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 80
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 92
   },
   {
    "sym": "LMT",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 100
   },
   {
    "sym": "RTX",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 92
   },
   {
    "sym": "NOC",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 100
   },
   {
    "sym": "BHP.AX",
-   "why": "stale quote / market closed (last price 2752 min old)",
+   "why": "stale quote / market closed (last price 3153 min old)",
    "score": 77
   },
   {
    "sym": "RIO.AX",
-   "why": "stale quote / market closed (last price 2752 min old)",
+   "why": "stale quote / market closed (last price 3153 min old)",
    "score": 77
   },
   {
    "sym": "FMG.AX",
-   "why": "stale quote / market closed (last price 2747 min old)",
+   "why": "stale quote / market closed (last price 3148 min old)",
    "score": 77
   },
   {
    "sym": "PLS.AX",
-   "why": "stale quote / market closed (last price 2742 min old)",
+   "why": "stale quote / market closed (last price 3143 min old)",
    "score": 92
   },
   {
    "sym": "GDX",
-   "why": "stale quote / market closed (last price 1682 min old)",
+   "why": "stale quote / market closed (last price 2083 min old)",
    "score": 57
   }
  ],
@@ -319,7 +319,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 02 Jan 2027 12:01 PM AEDT",
+  "last_scan": "Sat 02 Jan 2027 06:42 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
