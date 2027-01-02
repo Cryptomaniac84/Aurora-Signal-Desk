@@ -1,6 +1,6 @@
 {
  "mode": "LIVE",
- "generated": "Sat 02 Jan 2027 06:49 AM AEDT",
+ "generated": "Sat 02 Jan 2027 12:01 PM AEDT",
  "fx_audusd": 0.6478,
  "signals": [],
  "events": [
@@ -18,8 +18,8 @@
   },
   {
    "key": "trumpshigherautotariffscreatenewtradedilemmaforcarneybloombe",
-   "title": "Trump\u2019s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg",
-   "source": "Bloomberg",
+   "title": "Trump\u2019s Higher Auto Tariffs Create New Trade Dilemma for Carney - Bloomberg.com",
+   "source": "Bloomberg.com",
    "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNMDRXSDI1STY3OTVqa0NIaUxtSDU4UDRMWC1zRXZzTWc3bzQ2WDF2RG1LdEl3V3MzdUNxb1V2Vl83TG9sc3c4N1pSX0RIejFjX2N4eFh5WkFua0F1YUQxaGctN0ZPelRnRUpmb0FGOURmZUhCVXZnMWlJNXl5VlNBRG9XXzZsTlFFeHJ3eUljNHBqTWVZMnZERzg0Uy1TS1RtVktxanBVQWU1T3lSb3ZBN3dPTXZJdXQ3aHE3ZGEtbEItZlcweDBRSTN3?oc=5",
    "themes": [
     "geopolitics"
@@ -41,10 +41,22 @@
    "pts": 30
   },
   {
-   "key": "trumphikescanadaautotariffsto35cnbc",
-   "title": "Trump hikes Canada auto tariffs to 35% - CNBC",
-   "source": "CNBC",
-   "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1hRlh1QU1OWmF4VmRIaVI1V3dMckpXdTFsb1dVTVNhRk9fcEJpR3NqVHVhbzZBTFVrR0VfSXhUUjF6U1kxaW5JcjIzU0ZQUVh0VmhjaEMwcXJjMG5WdllOOXJUa1ZyWFAyMkJNTlFrd9IBdEFVX3lxTFAxSTQzdmNudFE4SklNOGFRb3dxT2NtYy01VDBXcXc2ZXQxSmEtMEpKdjZ1NnJvM2pDRVZZWXpNWnRHTTIzTUF1WTBpNEctaGdHY0J2MjNqUGR1emdyemJWQWctdmw2c0ZvNTBjYVBKV1l5X2dK?oc=5",
+   "key": "trumpsaysusstruckiraninmissileaerialanddroneattackreuters",
+   "title": "Trump says US struck Iran in missile, aerial and drone attack - Reuters",
+   "source": "Reuters",
+   "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQeGhzNktlaTl1TWk2MS1ITzhhQjBIcGJraTR0SF94aVhuNmwzOHU3VGk4cm4tME1UVW0ya1dnYUhNU0tDSUp1eWhNc0dsY2ZvVmpIYl9JREpmWi1NNHBXNXhhV1hGYjkwY29FX0pyY2xrMWZxdjZxLUZBMFNfZ3FwU0RvU2xoZlR4UjY3SVhPZ25CS0JvaHp1OFUxUnBGdVVoOUUwbGw0M1daU0E?oc=5",
+   "themes": [
+    "defence"
+   ],
+   "trump": true,
+   "trusted": true,
+   "pts": 30
+  },
+  {
+   "key": "trumpraisestariffsoncanadiancarsandautopartsto35abcnewsbreak",
+   "title": "Trump raises tariffs on Canadian cars and auto parts to 35% - ABC News - Breaking News, Latest News and Videos",
+   "source": "ABC News - Breaking News, Latest News and Videos",
+   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNblpSWVZndXQ5cmNnN1o3bTBmdFk0UFE4NFdyUDVTU25Wa285eDdWRS1XQ3BxRVRvTVFqalEzRHVQS0JWWUdXMk1nOWZ3RHdCaWdPNmdJR3BRSlgwWGxMSmFQb0UzLXA1d0ZGUEoyVU83VUpXUktMU1IyMk9BMW52eU1aTTI4aGdFMU9mNU1aMUhiWGlWLUZMSXpMbVrSAaIBQVVfeXFMTkdLU3lENFZlNGlrUDBYVFhCbThQTVdVa3VlaW9aY2FIMVR3eTh2ZXdWZ0ZVQzVsXzlEcW9BTXp5dmk5R0N2Zlp2OUp3NGRrNmhNbU5NTkVYd25QRWhMNVNtcTFSNWpESmZ0Wm5oQzVNVDkzRnJkQ1VWN1dWSjRGVjl3TDZIN1NvSC1DZEhFa0tsTFFwODhma2trd2NTUnQ4REdn?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -65,24 +77,11 @@
    "pts": 22
   },
   {
-   "key": "trumpraisestariffsoncanadiancarsandautopartsto35reignitingtr",
-   "title": "Trump raises tariffs on Canadian cars and auto parts to 35%, reigniting trade war - The Guardian",
-   "source": "The Guardian",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQM1JQc3pBQjZ4cjVXazd4ZFJfUktsMUhyMHZDMDlwVzdBUXZjdjJpT29OQVZLTnlWZ2pKT1pDQW5UX2N2YVdjZDhqdnBpZVVNRC1HeWZEcEZjSE13U0lJSmdRUzhxRmktXy04Zmx0M3hFa2VFM19hWGhEWHQ2cTZJd2ctRkxwNjB1Y1VlQ19MZkNHRHg4Y3c?oc=5",
+   "key": "trumpautotariffincreaseteesupmoretalkswithcanadawsj",
+   "title": "Trump Auto-Tariff Increase Tees Up More Talks With Canada - WSJ",
+   "source": "WSJ",
+   "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPMnpwNjhDbnRUWFZIc2VfQzFaN09laVFvQTZudGRnN2ZXamFvUG5LQnh1OGtGd0FuckxjYWFhMGRPOVpiaGdTM05tYjdocHFodVUtMTkxUFZEMHJIZ3ZUV2FSLVdSMzc5ZTY3akJXZHBDS1hob1Vxc01pVTZYdmNjb0daY1ZRYXRlTF8zM21qc1Y?oc=5",
    "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "copperpricesurgesontrumptariffsasmoremetalduetomovetousminin",
-   "title": "Copper price surges on Trump tariffs as more metal due to move to US - Mining.com.au",
-   "source": "Mining.com.au",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPZWI2bmhERVc5dTB0emcyc096VndFNjhiQnJTaVpRdzQxQ2Z5c0pqVnhnZEVaZC1qQ182c2JmVjZFYzc0YXpqYW1mNUNLUjY3enN0NEhSOTIzQlBjT0FjR0xyNk9JRzFzajB1d2U5TzFWWDBwNFU5ZmZGUnJXTnYwaDZ5UXQ?oc=5",
-   "themes": [
-    "mining",
     "geopolitics"
    ],
    "trump": true,
@@ -96,6 +95,42 @@
    "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxQeWI2VzFDVGE5R214cEs0MGpwOGVzb1VtbE40aFF0U2kybmJHU3lyRFYyLUpXVnlEU0sxR1VXQ3ppMGJKWGduLVYxeXUzbHl0a1NzcFZVR0ZReXJZVWFTajRRVFp6TmFBZFdWS1MzSnpRQVlQNWM0eWd2LWdaMjh0ZFplRXNZRmVEY1ZvbVVUNHg0UmZ2T1N6MGloV1hVeTRSXzMtck0xV1Y4aFY1MWVDajZKSXdCRGx4QktQR3dlaDVjamlh?oc=5",
    "themes": [
     "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "carneyweighspushingbackastrumpescalatestradewarwithcanadathe",
+   "title": "Carney Weighs Pushing Back, as Trump Escalates Trade War With Canada - The New York Times",
+   "source": "The New York Times",
+   "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQNU5kOUNMM1htcVdMRkF5RFRJd0cxU3NpdlRTZTZoNTFLc1pvN2tjRHNfcHFiZ2VOZHpVSnA1U1NqdWdCS0YtMHU5Yks4ZTZvODJibmw3cVZhYnRPLWotTE9fSjRwWGZULXJOMkhlMjU0cXpOV0I3WVYwRmtNZVR3aW1oMVhJbktVMVE?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpshigherautotariffscreatenewtradedilemmaforcanadascarney",
+   "title": "Trump\u2019s higher auto tariffs create new trade dilemma for Canada\u2019s Carney - The Japan Times",
+   "source": "The Japan Times",
+   "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQNFBySW11MURlSndiMmItQnpCOTRCTEFFZkRqYTBfZHVEM0JHaDNEcTlra1lSNkstN0JkVW1hbkRmX0g5NXhYLVZhRWhaVVN1eU51aXpxbVByMFo1SDNXVUNLREJNYVhuNHhLSjNuZzhwTE5UNkZOTDFXY0ZmS0NlazBBdUVLd00?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "democratstocombattariffsincongressbuthavelimitedswayovertrum",
+   "title": "Democrats to combat tariffs in Congress, but have limited sway over Trump's auto rate hikes - CBC",
+   "source": "CBC",
+   "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE52SkJqNHQ1VzVYNkQ3REM4d1hxaTBBUFQ2aERMMXdFcWsyY3lSNFl4Sm50ZkFET1Z5Vm51YmRNUnVVbFh0Sy1rWkdHa1FFNXVmaGNtZVFUUkF5NzJNY2JVRnF1T3FJWmoteEdfV2tNMDc1V3J3VVhES1J4NFVwQQ?oc=5",
+   "themes": [
     "geopolitics"
    ],
    "trump": true,
@@ -127,12 +162,35 @@
    "pts": 22
   },
   {
-   "key": "trumpscoppertariffssendbhprioshareshigherthewestaustralian",
-   "title": "Trump\u2019s copper tariffs send BHP, Rio shares higher - The West Australian",
-   "source": "The West Australian",
-   "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQRm4tSjRST0JOdTRfWE4zbHdBU2ZjMmpXTUFKWTJhU0oycWgwcVVBdUQtM0x4T3RuWjhObVVqeWtNb2M3OUZ6NGpIUXU0S1lWaVNJVWlJaHl3TERtUzRNNXRXTmo1NWNubkowX0FsV09FWFNiaHZyQ3RJVjViRjc4ZmR1bmFidXZFZ2d6YjF5SU9pSG5HQTVYNUdodlZpTXlodjFyWm1PTkRQWDNYUHl0Z2ZDeUNpeEhDWHhPWkc1ZVRIOWpnVW1LUTk1MXI?oc=5",
+   "key": "trumpdoesntblinkaskitchencabinettariffsdoubleto50percentwood",
+   "title": "Trump Doesn\u2019t Blink as Kitchen Cabinet Tariffs Double to 50 Per Cent - Wood Central",
+   "source": "Wood Central",
+   "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5QeVZjY2FUU3dnanZVblZwOUtDX3JySzcza3BoNmJBM3lSMG1odmZ5NG1aY25BeXV1VXlxanJwVmRuVl9vR242ZVJsOGw3ejBoS3JpSldNeTlsY0NmWWNWN05qT1NwQQ?oc=5",
    "themes": [
-    "mining",
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "trumpsnewcanadatariffssparkabacklashonbothsidesoftheborderin",
+   "title": "Trump\u2019s New Canada Tariffs Spark a Backlash on Both Sides of the Border - Inc.com",
+   "source": "Inc.com",
+   "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPcTlUWGtCMElyZHdkTWJRSmE3S0RXcFlMRzhnSWNlM1gwOTRCUDZmcVNHektwaEdjdWlnVVg1c1RxX3VMUGNMa0NadTVOVEdfUE44LVp6V0daVDB3WVBQdHNFazRCMklIWTI1S19pczl6aUZRaWhVV0p2c3ZTTHo4bWswNzA2eGxRb1g3S3dLdVA0TU41N2FacEM3Z2s0WkpUdm85blNOMTNhdzBWbEQ1aHpn?oc=5",
+   "themes": [
+    "geopolitics"
+   ],
+   "trump": true,
+   "trusted": false,
+   "pts": 22
+  },
+  {
+   "key": "ondec31presidentdonaldtrumpsaidheplanstoraisetariffsoncarsan",
+   "title": "On Dec. 31, President Donald Trump said he plans to raise tariffs on cars and car parts from Canada. No date was set, but reaction is strong. See link below \u2b07\ufe0f\n\n\ud83d\udcf8 GEOFF ROBINS, AFP via Getty Images - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxPY2tHV2hvMGN1RDNidV9TOVF1bGVxS1J6aUZmODJ1TWdVWmstbTlnRkpSX1hESTUzbjNYV244blMxcHpQbEZZSTFEcXN6WFRPRGJFdWdjcDY3UmJLRFJWeVZzWVQzcUsyRE9ZZkN1cXRKOGFZT1ZnMDJSTUpZTUdnalRkUklyS2h2elJVbllrRm1rcF9KcG1sZVBURnI5dTRFTTRuV1hyaTQtYkFQS3pWbGtnQ251aWE3Uk40aVliTlJ0MkRuOTNzX0hlQTdqUnpYQnR3cUx6eDJKMFlBTkhB?oc=5",
+   "themes": [
     "geopolitics"
    ],
    "trump": true,
@@ -152,23 +210,10 @@
    "pts": 22
   },
   {
-   "key": "copperpricesoarsinnewyorkastrumpimposestariffonrefinedmetalm",
-   "title": "Copper price soars in New York as Trump imposes tariff on refined metal - Mining.com",
-   "source": "Mining.com",
-   "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNSjA2Q1QwaGtRVS1Gb21OVnRKOEJvVkJvYldCX0tGdVVZbFMwd2RiSGZtV1VHRHI3VVAxaDdQa092SVNHd3FLVGJQQjlhRE40UEZZZWZyelFvUmdvMGZJSml0b3F4RW1vYS1HazNOUmgtUW5UQjZXczc0NGdUaHdYcGNUMkprY0VuaDAySmVQMWwzNTBvMXR4eWNHM0M2SXc?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpraisescanadatariffsto35oncarsescalatingtradetensionsin2",
-   "title": "Trump raises Canada tariffs to 35% on cars, escalating trade tensions in 2027 - AgroLatam",
-   "source": "AgroLatam",
-   "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfclQwb21weW9CbGY5bVZTWjZ2Q0VmZ2NuejhkM1V5aHRZYmRDMF9sUDlsOEdOWFB3U1dqaXh5N2hsaFY1c1daUE9ZajhBMmhIRWJZbXFtWmNKaU1Pd0JGMzNoZXZoZjBmZlAtTlFEZmJzSFkydndHWGYyR2U?oc=5",
+   "key": "trumpthreatensiranobliterationaswarreignitesaxios",
+   "title": "Trump threatens Iran obliteration as war reignites - Axios",
+   "source": "Axios",
+   "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBkcVhES05HN3lHeFBfZWJoQ2UtbHlrS3pOaTI2Qmd3TXpCMVVBRGo0SkNJR3k0ejViY1Y3U2ZTbWxvWXAxbFFKZ21jb2xWd1VkbmlpdTB2cEo1cmNXUE9faHpLdno5SDN1ajdJ?oc=5",
    "themes": [
     "geopolitics"
    ],
@@ -177,10 +222,10 @@
    "pts": 22
   },
   {
-   "key": "trumprevivescommunistcontrolacttotargetdsaovercubadefense",
-   "title": "Trump Revives Communist Control Act to Target DSA Over Cuba Defense - \uc870\uc120\uc77c\ubcf4",
-   "source": "\uc870\uc120\uc77c\ubcf4",
-   "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQkQ0SVdUa1M4b0VxRWE3YThuMkhDUy1ZWlBxQVBSX0QzZVlSc3BTVF9vcEowYkRNMm1Hb0RVQ3FHMmg0Q2QwNE1Ua1lOa3RBcThFN1ljaFBUeTR4UjFEdUwwb1NqNFptOTlUQ0gtOU4yODNZY0tLck4tSWZSc21yWGQ3WEI?oc=5",
+   "key": "uspresidentdonaldtrumpannouncedheavyairstrikesagainstiranwhe",
+   "title": "US President Donald Trump announced heavy air strikes against Iran, where explosions ripped through the capital, Tehran, and other cities, AFP journalists and local state media said.\n \nTrump posted on his Truth Social platform that Iran was being subjected to \"a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era.\" | via Agence France-Presse - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQbmxWTjNkVDl4Y2dRcUs4ZjlMZ0o1M0tSbk4zbGlmaGxNT3oyZlNTazNSd3A2Zkh4Y09hN200blNhOVdPRDdndzBnVkJmZmR5YW9xOEhvQzFzbWZBTkRMYl9jRkhQcnp4NXctVDc0MUU1TWFDRUszSmY1M1F4MjlWaU9IOEswNGJ6UnUxeVdNZ3AtaExJanpGeVh3WldEZ05HNlV6Z0tPWEFMaHhRaEt4QmtCQVdhNUdCTjM2UlJwWkp0VENoV19yOV9QaVdCOE1nQmxDZFdsMGs?oc=5",
    "themes": [
     "defence"
    ],
@@ -189,61 +234,12 @@
    "pts": 22
   },
   {
-   "key": "trumpinvokescoldwareralawtargetingcubaasfreespeechdebateemer",
-   "title": "Trump Invokes Cold War-Era Law Targeting Cuba as Free-Speech Debate Emerges - Newsweek",
-   "source": "Newsweek",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPNWl5WWcwa2lMeVo2ZVdqVDB1NUNlV3l6aHFXYkY0SUlHVW1jbGlhNDhHVTFqUUpuNDdvUzNMdVRuSWw5LW1rWEgtZzhPcmkwRXZtQWs1UDFIbjJxR2xCQTA5b0VzcDhFMUxoN012MFZKaFF5dDlDYVE5S0UtQ3NnR21ucU9PMnh5YnhremZmVGVNdkVHUHVDM05aLXlXS1BZM0lkc1hBMkkwYUJhLUE?oc=5",
+   "key": "lookuspresidentdonaldtrumponfridayustimesaidtheusstruckirani",
+   "title": "LOOK: US President Donald Trump on Friday (US time) said the US struck Iran in a missile, aerial, and drone attack, warning that if Iran attacks regional energy, they will be \"simultaneously obliterated.\"\n\n\"This evening, the United States struck the Islamic Republic of Iran in a missile, aerial, and drone attack, the likes of which has rarely been seen in the Modern Day Military Era,\" Trump said in a post on Truth Social. | via Reuters\n\nVisit gmanetwork.com/news for more updates. - Facebook",
+   "source": "Facebook",
+   "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdHFEY2pheDIxOXh3dTN1YkFHNmZYUEFfQ3JqU1VDWUo0bzJ4czlDSlhLU0RWajBrQkUyNUFObU1DZnc1bGlPWTRCMjloMUljZGEwZFVRTlhmb2tORVVNeWxJdGhCTGNYd25EMEE2RFBreXBmckllLUFqQkFScXJ3OTlTZE9UYWQyVUx3aGEwWHJKMXJ2MDd1QmRKNG8yLTFmM085THFjeEp1c2xKOThON1FpMXg1TG9ZRzFBNlZLY2ZhbG12aDdpNjgzcXY1RjFYYThNeg?oc=5",
    "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptriggerscoldwareraanticommunistlawtotargettiestocubaalj",
-   "title": "Trump triggers Cold War-era anti-communist law to target ties to Cuba - Al Jazeera",
-   "source": "Al Jazeera",
-   "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQaEVmcURNQ2RVTkNzcngwbHRBV0JIakhGbjFETUJPR0djMzVyZjZObTVBX1lnOEtzYW5uZlFRMkxlY3IwWWZPVzFzZ0Y4RmczUjk2dXdsOGg5b0Q5QWZ4T1owWmxLR0JVa0dPZUpPajZmYnhfX1lBMHY4bWE5RkRULTRYSmJFNHFkV2N2bnpMQnZSaVlFU1pqc2JWemVNajVCOWlmR3VNc29JblBWaHfSAbMBQVVfeXFMT1lIRDhZNjVkN3FJamRlcHh0bFdpU0o2eE1ScWtLSjA4N1lkaHo4WUdkNDBXRnl2SGZER04zU2c4NndlM21XU181a3hyX2x5MEVLLU5KdzdfTGxaZ2Z3VUlJbVF0UDdkc1Vlay1pMmRyZzFNbzZnTHVDbWx0UUJNNEJfc19XMWJrUUhsYWhTWWRjaHYzbmZEUVdFbEFVTjBtZEdLemhBRGJBZ0ZpY1VPd2R6X2s?oc=5",
-   "themes": [
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpsigned7billsdec30nasadentalgrantsandgoldmedallawwwwmcgo",
-   "title": "Trump Signed 7 Bills Dec 30: NASA, Dental Grants and Gold Medal Law - www.mcgoo.com.au",
-   "source": "www.mcgoo.com.au",
-   "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPSXNqN3hkWkhlbk00VGZfNS1wdHoza0VaMS1Nam9ZTmxUa0JxaEpvMjVoNXlKNkJQbUxvcDl1T01UN19LUVRyVEs3RGdlREI0dDJwOEFzN2tjMWJRTmtyZ0hSd2RuWWE1RTd0ZUFfc1FFQkk3VDZsZWZ2bTAxVVJ5c3BwS3lGQ0hxVFJ0Y1FpemtUVnFzNFE?oc=5",
-   "themes": [
-    "mining"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumpadministrationannounces15tariffoncopperin2027marketplac",
-   "title": "Trump administration announces 15% tariff on copper in 2027 - Marketplace.org",
-   "source": "Marketplace.org",
-   "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQY3hUUUlDVVdkSXBUWTJnbHRkM2FTVURlTEVfZFpsX2czV25Ea1N5eUVKSEkyai1DQzl3a0V4UXE2a3dpR3FsUnBqTEUzcDJYME9OM0lWY0FkOTBUVDBZUkF0TlJnNWItZl9kZ2I0cjhpYmljeEZIUzlTcVd2bHVucHMtdzd6N0p6eVVZdHo2TWw4VDg5cExVMi1UTQ?oc=5",
-   "themes": [
-    "mining",
-    "geopolitics"
-   ],
-   "trump": true,
-   "trusted": false,
-   "pts": 22
-  },
-  {
-   "key": "trumptoslap35tariffoncanadiancarsandautopartsnbcnews",
-   "title": "Trump to slap 35% tariff on Canadian cars and auto parts - NBC News",
-   "source": "NBC News",
-   "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQQ2ZNNGdobHdHRHFsSGp0YjN4OXRkX2xBcmZhVm5HdWdNazFiOEhwaEFfZ2FtbFI1UjVDY25WM3NuYmtiV0tjRndmMVFXeVNWeUtaNjQxdkJTT3FSVVV3SUVxX0VZUWJXNWt3eDltRmR2S1pvb3Bzcm54c1RsYm0zM0JJbWtfaXdVTFp3bUg5TUt4RnFuYndUb211LUk?oc=5",
-   "themes": [
-    "geopolitics"
+    "defence"
    ],
    "trump": true,
    "trusted": false,
@@ -253,63 +249,63 @@
  "rejected": [
   {
    "sym": "GLD",
-   "why": "stale quote / market closed (last price 1369 min old)",
+   "why": "stale quote / market closed (last price 1682 min old)",
    "score": 65
   },
   {
    "sym": "ITA",
-   "why": "stale quote / market closed (last price 1369 min old)",
+   "why": "stale quote / market closed (last price 1682 min old)",
    "score": 92
   },
   {
    "sym": "XLE",
-   "why": "stale quote / market closed (last price 1369 min old)",
+   "why": "stale quote / market closed (last price 1682 min old)",
    "score": 80
   },
   {
    "sym": "FXI",
-   "why": "stale quote / market closed (last price 1369 min old)",
+   "why": "stale quote / market closed (last price 1682 min old)",
    "score": 92
   },
   {
+   "sym": "LMT",
+   "why": "stale quote / market closed (last price 1682 min old)",
+   "score": 100
+  },
+  {
+   "sym": "RTX",
+   "why": "stale quote / market closed (last price 1682 min old)",
+   "score": 92
+  },
+  {
+   "sym": "NOC",
+   "why": "stale quote / market closed (last price 1682 min old)",
+   "score": 100
+  },
+  {
    "sym": "BHP.AX",
-   "why": "stale quote / market closed (last price 2439 min old)",
+   "why": "stale quote / market closed (last price 2752 min old)",
    "score": 77
   },
   {
    "sym": "RIO.AX",
-   "why": "stale quote / market closed (last price 2439 min old)",
+   "why": "stale quote / market closed (last price 2752 min old)",
    "score": 77
   },
   {
    "sym": "FMG.AX",
-   "why": "stale quote / market closed (last price 2434 min old)",
+   "why": "stale quote / market closed (last price 2747 min old)",
    "score": 77
   },
   {
    "sym": "PLS.AX",
-   "why": "stale quote / market closed (last price 2429 min old)",
+   "why": "stale quote / market closed (last price 2742 min old)",
    "score": 92
   },
   {
    "sym": "GDX",
-   "why": "stale quote / market closed (last price 1369 min old)",
+   "why": "stale quote / market closed (last price 1682 min old)",
    "score": 57
-  },
-  {
-   "sym": "LMT",
-   "why": "stale quote / market closed (last price 1369 min old)",
-   "score": 92
-  },
-  {
-   "sym": "RTX",
-   "why": "stale quote / market closed (last price 1369 min old)",
-   "score": 84
-  },
-  {
-   "sym": "NOC",
-   "why": "stale quote / market closed (last price 1369 min old)",
-   "score": 92
   }
  ],
  "paper": {
@@ -323,7 +319,7 @@
   "closed": []
  },
  "health": {
-  "last_scan": "Sat 02 Jan 2027 06:49 AM AEDT",
+  "last_scan": "Sat 02 Jan 2027 12:01 PM AEDT",
   "news": "ok",
   "telegram": "no new signal",
   "quote_errors": 0
